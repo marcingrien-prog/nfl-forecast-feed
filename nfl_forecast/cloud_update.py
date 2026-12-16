@@ -42,6 +42,9 @@ def main():
         command("nfl_forecast.features", "--from-season", "1999", "--through-season", str(end))
         command("nfl_forecast", "backtest", "--from-season", "1999", "--through-season", str(end))
         command("nfl_forecast.score_backtest", "--through-season", str(end))
+        if forecast_type == "REG":
+            command("nfl_forecast.elo_tuned", "--through-season", str(end))
+            command("nfl_forecast.tuned_model_backtest", "--through-season", str(end))
         command("nfl_forecast.forecast_next" if forecast_type == "REG" else "nfl_forecast.forecast_postseason")
         command("nfl_forecast.export_android")
         exported = ROOT / "data" / "forecasts" / f"import-{season}-{week}.json"
