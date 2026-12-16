@@ -10,6 +10,8 @@ Adres feedu: `https://raw.githubusercontent.com/marcingrien-prog/nfl-forecast-fe
 
 Schemat v2 zachowuje prognozy punktów i szans z v1 oraz dodaje `prob_home_elo` i `preweek_context`. Kontekst zawiera liczniki zagrywek ofensywy i defensywy z tygodni wcześniejszych niż prognozowana kolejka, wraz z jawnym `cutoff`. Są to opisowe profile drużyn, nie przyczynowe wyjaśnienia predykcji. Gdy brakuje próby, aplikacja nie wyświetla procentów jako wartości zerowych.
 
+W sezonie regularnym parametr Elo jest wybierany przed sezonem na podstawie wyników wcześniejszych sezonów. Model sytuacyjny uczy się na danych wcześniejszych lat, a waga połączenia jego szansy z Elo jest dopasowana wyłącznie do prognoz historycznych uzyskanych poza próbą treningową. Plik JSON zawiera też `prob_home_situational` i `blend_weight_situational`, aby wynik był audytowalny. Przy zmianie danych źródłowych lub modelu należy ocenić wyniki ponownie.
+
 Po sezonie regularnym workflow obsługuje także rundy `WC`, `DIV`, `CON` i `SB`, kiedy harmonogram nflverse zawiera już konkretne pary drużyn. Prognozę punktów wyznacza model trenowany wyłącznie na wcześniejszych sezonach REG. Szansa zwycięstwa wynika z rozkładów tych punktów; Elo pozostaje punktem odniesienia. Profile zagrywek w play-offach pochodzą z zakończonego sezonu regularnego. W backteście 243 meczów play-off 2005–2025 model punktowy uzyskał Brier 0,22634 dla zwycięzcy, a Elo 0,22785; to mała różnica na ograniczonej próbie. Super Bowl nie otrzymuje przewagi gospodarza, bo rozgrywa się na neutralnym stadionie.
 
 ## Ograniczenia
