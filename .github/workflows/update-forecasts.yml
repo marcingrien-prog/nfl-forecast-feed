@@ -30,3 +30,13 @@ jobs:
             git commit -m "Update public NFL forecasts"
             git push
           fi
+      - name: Record and evaluate experimental forecasts
+        run: python -m nfl_forecast.shadow_update
+      - name: Publish the separate experiment archive
+        run: |
+          git add public/experiments/shadow-v1
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NFL shadow forecast experiment"
+            git push
+          fi
+
