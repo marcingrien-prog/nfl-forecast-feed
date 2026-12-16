@@ -20,3 +20,11 @@ W trakcie offseason zachowuje ostatni plik prognoz i aktualizuje `status.json`. 
 
 PBP i inne dane nflverse są na ogół [CC BY 4.0](https://github.com/nflverse), a FTN ma CC BY-SA 4.0. Ten feed używa PBP i harmonogramu, nie FTN. Źródło: nflverse i Lee Sharpe; prognozy są przekształceniem tych danych.
 
+## Równoległy test prognoz sezonu regularnego
+
+Po publikacji `public/forecast.json` workflow uruchamia dwa warianty badawcze. Wariant punktowy łączy aktualną średnią punktów z oceną ofensywy i defensywy opartą na wynikach wcześniejszych tygodni. Wariant zwycięzcy koryguje bieżącą szansę na podstawie efektywności wcześniejszych serii ofensywnych po uwzględnieniu przeciwnika, czasu i pola. Aplikacja korzysta z głównego feedu.
+
+`public/experiments/shadow-v1/forecasts.jsonl` zawiera pierwszy zapis porównawczy dla każdego meczu. Prognozy obu wariantów i wartości odniesienia zapisujemy razem przed pierwszym zaplanowanym kickoffem kolejki. Po odcięciu kolejka bez zapisu nie trafia do badania. Źródła i rewizję kodu można odtworzyć po zapisanych identyfikatorach. Ewentualna zmiana algorytmu porównania powinna rozpocząć osobną serię wyników.
+
+`public/experiments/shadow-v1/scorecard.json` ocenia pary po pojawieniu się wyników w harmonogramie. MAE opisuje błąd punktów na drużynę, CRPS ocenia rozkłady normalne, a osobne metryki opisują pokrycie i szerokość przedziałów 80%. Brier i log loss oceniają prawdopodobieństwa, a odsetek poprawnych typów uwzględnia mecze rozstrzygnięte. Porównanie ma sens na wspólnych meczach i po zebraniu kilku pełnych kolejek. Gdy nie ma jeszcze rozegranych spotkań z zapisaną prognozą, wynik porównania pozostaje pusty.
+
