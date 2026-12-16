@@ -10,9 +10,11 @@ Adres feedu: `https://raw.githubusercontent.com/marcingrien-prog/nfl-forecast-fe
 
 Schemat v2 zachowuje prognozy punktów i szans z v1 oraz dodaje `prob_home_elo` i `preweek_context`. Kontekst zawiera liczniki zagrywek ofensywy i defensywy z tygodni wcześniejszych niż prognozowana kolejka, wraz z jawnym `cutoff`. Są to opisowe profile drużyn, nie przyczynowe wyjaśnienia predykcji. Gdy brakuje próby, aplikacja nie wyświetla procentów jako wartości zerowych.
 
+Po sezonie regularnym workflow obsługuje także rundy `WC`, `DIV`, `CON` i `SB`, kiedy harmonogram nflverse zawiera już konkretne pary drużyn. Prognozę punktów wyznacza model trenowany wyłącznie na wcześniejszych sezonach REG. Szansa zwycięstwa wynika z rozkładów tych punktów; Elo pozostaje punktem odniesienia. Profile zagrywek w play-offach pochodzą z zakończonego sezonu regularnego. W backteście 243 meczów play-off 2005–2025 model punktowy uzyskał Brier 0,22634 dla zwycięzcy, a Elo 0,22785; to mała różnica na ograniczonej próbie. Super Bowl nie otrzymuje przewagi gospodarza, bo rozgrywa się na neutralnym stadionie.
+
 ## Ograniczenia
 
-Workflow prognozuje tylko mecze sezonu regularnego. W trakcie offseason zachowuje ostatni plik prognoz i aktualizuje `status.json`. Harmonogram GitHub Actions może się opóźniać; według dokumentacji GitHuba zadania planowane w publicznym repozytorium mogą wyłączyć się po 60 dniach bez aktywności. Codzienne zmiany `status.json` mają utrzymać aktywność, ale nie są gwarancją wykonania. Należy okresowo sprawdzić historię workflow. Dane źródłowe mogą być korygowane po czasie, więc daty i SHA-256 źródeł są zapisywane przy prognozie.
+W trakcie offseason zachowuje ostatni plik prognoz i aktualizuje `status.json`. Gdy harmonogram play-off zawiera jeszcze miejsca bez wskazanych drużyn, workflow czeka na konkretne pary. Harmonogram GitHub Actions może się opóźniać; według dokumentacji GitHuba zadania planowane w publicznym repozytorium mogą wyłączyć się po 60 dniach bez aktywności. Regularne zmiany `status.json` mają utrzymać aktywność, ale nie są gwarancją wykonania. Należy okresowo sprawdzić historię workflow. Dane źródłowe mogą być korygowane po czasie, więc daty i SHA-256 źródeł są zapisywane przy prognozie.
 
 PBP i inne dane nflverse są na ogół [CC BY 4.0](https://github.com/nflverse), a FTN ma CC BY-SA 4.0. Ten feed używa PBP i harmonogramu, nie FTN. Źródło: nflverse i Lee Sharpe; prognozy są przekształceniem tych danych.
 
