@@ -6,10 +6,13 @@ Publiczny plik prognoz NFL dla prywatnej aplikacji Android. Repozytorium zawiera
 
 Workflow `.github/workflows/update-forecasts.yml` działa w poniedziałki, wtorki i piątki o 09:27 UTC oraz po ręcznym uruchomieniu. Pobiera publiczny harmonogram i play-by-play z [nflverse](https://github.com/nflverse/nflverse-data/releases), odtwarza dane treningowe i prognozy w chronologicznym porządku, a następnie aktualizuje tylko małe pliki JSON. Nie korzysta z komputera użytkownika ani z płatnego API. Właściciel repozytorium musi mieć włączone GitHub Actions oraz prawo `contents: write` dla workflow. Przed każdą aktualizacją repozytorium powinno być publiczne, aby standardowy runner pozostawał bezpłatny.
 
-Adres do wpisania w aplikacji Android: `https://raw.githubusercontent.com/OWNER/REPOSITORY/main/public/forecast.json` po zastąpieniu `OWNER/REPOSITORY` nazwą utworzonego repozytorium.
+Adres feedu: `https://raw.githubusercontent.com/marcingrien-prog/nfl-forecast-feed/main/public/forecast.json`. Aplikacja ma go wpisanego domyślnie.
+
+Schemat v2 zachowuje prognozy punktów i szans z v1 oraz dodaje `prob_home_elo` i `preweek_context`. Kontekst zawiera liczniki zagrywek ofensywy i defensywy z tygodni wcześniejszych niż prognozowana kolejka, wraz z jawnym `cutoff`. Są to opisowe profile drużyn, nie przyczynowe wyjaśnienia predykcji. Gdy brakuje próby, aplikacja nie wyświetla procentów jako wartości zerowych.
 
 ## Ograniczenia
 
 Workflow prognozuje tylko mecze sezonu regularnego. W trakcie offseason zachowuje ostatni plik prognoz i aktualizuje `status.json`. Harmonogram GitHub Actions może się opóźniać; według dokumentacji GitHuba zadania planowane w publicznym repozytorium mogą wyłączyć się po 60 dniach bez aktywności. Codzienne zmiany `status.json` mają utrzymać aktywność, ale nie są gwarancją wykonania. Należy okresowo sprawdzić historię workflow. Dane źródłowe mogą być korygowane po czasie, więc daty i SHA-256 źródeł są zapisywane przy prognozie.
 
 PBP i inne dane nflverse są na ogół [CC BY 4.0](https://github.com/nflverse), a FTN ma CC BY-SA 4.0. Ten feed używa PBP i harmonogramu, nie FTN. Źródło: nflverse i Lee Sharpe; prognozy są przekształceniem tych danych.
+
