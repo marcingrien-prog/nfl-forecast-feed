@@ -20,6 +20,10 @@ def main():
             game["game_type"] = r["game_type"]
         if r.get("prob_home_elo"):
             game["prob_home_elo"] = float(r["prob_home_elo"])
+        if r.get("prob_home_situational"):
+            game["prob_home_situational"] = float(r["prob_home_situational"])
+        if r.get("blend_weight_situational"):
+            game["blend_weight_situational"] = float(r["blend_weight_situational"])
         if r.get("preweek_context"):
             game["preweek_context"] = json.loads(r["preweek_context"])
         games.append(game)
