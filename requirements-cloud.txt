@@ -1,3 +1,6 @@
 polars>=1.0,<3
 numpy>=1.26,<3
 scikit-learn>=1.10,<1.11
+scipy>=1.11,<2
+tzdata; platform_system == "Windows"
+
