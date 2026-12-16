@@ -1,0 +1,234 @@
+"""Freeze paired regular-season forecasts before kickoff and score final results."""
+
+import csv
+import hashlib
+import json
+import math
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+from statistics import NormalDist
+from tempfile import NamedTemporaryFile
+from zoneinfo import ZoneInfo
+
+EASTERN = ZoneInfo("America/New_York")
+DIRECTORY = Path("public/experiments/shadow-v1")
+LOG_EPSILON = 1e-15
+NORMAL_80 = NormalDist().inv_cdf(0.9)
+
+
+def _schedule(source):
+    with Path(source).open(newline="", encoding="utf-8-sig") as handle:
+        return {r["game_id"]: r for r in csv.DictReader(handle) if r["game_type"] == "REG"}
+
+
+def _archive(root):
+    path = Path(root) / DIRECTORY / "forecasts.jsonl"
+    if not path.exists():
+        return path, b"", []
+    data = path.read_bytes()
+    if data and not data.endswith(b"\n"):
+        raise ValueError(f"Incomplete final forecast row in {path}")
+    rows = [json.loads(line) for line in data.splitlines()]
+    if len({r["game_id"] for r in rows}) != len(rows):
+        raise ValueError(f"Duplicate game IDs in {path}")
+    return path, data, rows
+
+
+def _eligible_week(schedule, archived, season, week, now):
+    target = {
+        game_id: row for game_id, row in schedule.items()
+        if (row["season"], row["week"]) == (str(season), str(week))
+    }
+    if not target or set(target) & {r["game_id"] for r in archived}:
+        return {}, None
+    if any(row["home_score"] or row["away_score"] for row in target.values()):
+        return {}, None
+    try:
+        kickoff = min(datetime.strptime(f"{row['gameday']} {row['gametime']}", "%Y-%m-%d %H:%M")
+                      .replace(tzinfo=EASTERN).astimezone(timezone.utc) for row in target.values())
+    except ValueError:
+        # A missing kickoff could hide an earlier start. Wait for a complete schedule.
+        return {}, None
+    if now >= kickoff:
+        return {}, None
+    return target, kickoff
+
+
+def _utc(now):
+    if now is None:
+        return datetime.now(timezone.utc)
+    if now.utcoffset() is None:
+        raise ValueError("now must carry a timezone")
+    return now.astimezone(timezone.utc)
+
+
+def eligible(root, source, season, week, *, now=None):
+    """Return whether the entire week can still be frozen as one batch."""
+    _, _, archived = _archive(root)
+    target, _ = _eligible_week(_schedule(source), archived, season, week, _utc(now))
+    return bool(target)
+
+
+def _json(obj):
+    return json.dumps(obj, ensure_ascii=False, allow_nan=False, sort_keys=True)
+
+
+def _write(path, data):
+    """Replace only when content differs; do not expose a partial file."""
+    if path.exists() and path.read_bytes() == data:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(mode="wb", dir=path.parent, delete=False) as handle:
+        temp = Path(handle.name)
+        handle.write(data)
+    try:
+        os.replace(temp, path)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
+def _number(value, *, probability=False):
+    value = float(value)
+    if not math.isfinite(value) or value < 0 or (probability and value > 1):
+        raise ValueError(f"Invalid shadow forecast value: {value}")
+    return value
+
+
+def _point_fields(values):
+    result = {f"{side}_points": _number(values[f"{side}_points"]) for side in ("home", "away")}
+    for side in ("home", "away"):
+        low, high = (f"{side}_points_80_{bound}" for bound in ("low", "high"))
+        if low in values and high in values:
+            result[low], result[high] = _number(values[low]), _number(values[high])
+            if result[low] > result[high]:
+                raise ValueError(f"Invalid {side} points interval")
+    return result
+
+
+def record(root, source, season, week, forecasts, points, drives, *, now=None, provenance=None):
+    """Freeze paired forecasts once, then score the archive using this schedule."""
+    source = Path(source)
+    schedule = _schedule(source)
+    path, original, archived = _archive(root)
+    recorded_at = _utc(now)
+    target, kickoff = _eligible_week(schedule, archived, season, week, recorded_at)
+    if not target:
+        _scorecard(root, schedule, archived)
+        return 0
+
+    baseline = {r["game_id"]: r for r in forecasts}
+    if (len(baseline) != len(forecasts) or set(baseline) != set(target)
+            or set(points) != set(target) or set(drives) != set(target)):
+        raise ValueError("Every scheduled game must have exactly one paired forecast")
+    digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    rows = []
+    for game_id, game in sorted(target.items()):
+        row = baseline[game_id]
+        if (row["home_team"], row["away_team"]) != (game["home_team"], game["away_team"]):
+            raise ValueError(f"Forecast team order differs from schedule for {game_id}")
+        if row.get("source_sha256", digest) != digest:
+            raise ValueError(f"Forecast source differs from schedule for {game_id}")
+        rows.append({
+            "game_id": game_id, "season": season, "week": week,
+            "home_team": game["home_team"], "away_team": game["away_team"],
+            "recorded_utc": recorded_at.isoformat(),
+            "week_first_kickoff_utc": kickoff.isoformat(),
+            "source_sha256": digest,
+            "baseline": {"prob_home": _number(row["prob_home"], probability=True), **_point_fields(row)},
+            "candidate_points": _point_fields(points[game_id]),
+            "candidate_drives": {"prob_home": _number(drives[game_id], probability=True)},
+        })
+        if provenance is not None:
+            rows[-1]["provenance"] = provenance
+    if _utc(now) >= kickoff:
+        _scorecard(root, schedule, archived)
+        return 0
+    appended = "".join(_json(row) + "\n" for row in rows).encode("utf-8")
+    _write(path, original + appended)
+    _scorecard(root, schedule, archived + rows)
+    return len(rows)
+
+
+def refresh(root, source):
+    """Update paired metrics after more results arrive, including after REG ends."""
+    _, _, rows = _archive(root)
+    _scorecard(root, _schedule(source), rows)
+
+
+def _winner_metrics(games, model):
+    errors = []
+    losses = []
+    hits = []
+    for row, home, away in games:
+        truth = 1.0 if home > away else 0.0 if home < away else 0.5
+        p = row[model]["prob_home"]
+        log_p = min(1 - LOG_EPSILON, max(LOG_EPSILON, p))
+        errors.append((p - truth) ** 2)
+        losses.append(-truth * math.log(log_p) - (1 - truth) * math.log1p(-log_p))
+        if truth != 0.5:
+            hits.append(int((p >= 0.5) == truth))
+    return {"brier": _mean(errors), "log_loss": _mean(losses), "accuracy": _mean(hits)}
+
+
+def _points_metrics(games, model):
+    home_errors = []
+    away_errors = []
+    covered = []
+    widths = []
+    crps = []
+    for row, home, away in games:
+        values = row[model]
+        home_errors.append(abs(values["home_points"] - home))
+        away_errors.append(abs(values["away_points"] - away))
+        for side, actual in (("home", home), ("away", away)):
+            low, high = (f"{side}_points_80_{bound}" for bound in ("low", "high"))
+            if low in values and high in values:
+                covered.append(int(values[low] <= actual <= values[high]))
+                widths.append(values[high] - values[low])
+                # The upper endpoint preserves the model's normal scale even
+                # when the lower endpoint has been clipped to zero.
+                mean = values[f"{side}_points"]
+                scale = (values[high] - mean) / NORMAL_80
+                if scale > 0:
+                    z = (actual - mean) / scale
+                    crps.append(scale * (z * math.erf(z / math.sqrt(2))
+                                         + math.sqrt(2 / math.pi) * math.exp(-z * z / 2)
+                                         - 1 / math.sqrt(math.pi)))
+    return {
+        "home_mae": _mean(home_errors), "away_mae": _mean(away_errors),
+        "per_team_mae": _mean(home_errors + away_errors),
+        "coverage80": _mean(covered), "intervals": len(covered),
+        "mean_width80": _mean(widths), "crps_normal": _mean(crps), "crps_scores": len(crps),
+    }
+
+
+def _mean(values):
+    return math.fsum(values) / len(values) if values else None
+
+
+def _scorecard(root, schedule, rows):
+    completed = []
+    unmatchable = []
+    for row in rows:
+        result = schedule.get(row["game_id"])
+        if result is None or any(row[key] != result[key] for key in ("home_team", "away_team")):
+            unmatchable.append(row["game_id"])
+            continue
+        if result["home_score"] and result["away_score"]:
+            completed.append((row, _number(result["home_score"]), _number(result["away_score"])))
+    scores = {
+        "schema_version": 1,
+        "forecast_games": len(rows),
+        "completed_games": len(completed),
+        "pending_games": len(rows) - len(completed) - len(unmatchable),
+        "unmatched_game_ids": sorted(unmatchable),
+        "decisive_games": sum(home != away for _, home, away in completed),
+        "ties": sum(home == away for _, home, away in completed),
+        "winner": {"baseline": _winner_metrics(completed, "baseline"),
+                   "candidate": _winner_metrics(completed, "candidate_drives")},
+        "points": {"baseline": _points_metrics(completed, "baseline"),
+                   "candidate": _points_metrics(completed, "candidate_points")},
+    }
+    _write(Path(root) / DIRECTORY / "scorecard.json", (_json(scores) + "\n").encode("utf-8"))
+
