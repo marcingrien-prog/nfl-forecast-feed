@@ -16,6 +16,8 @@ def main():
     games = []
     for r in rows:
         game = {"game_id": r["game_id"], "season": int(r["season"]), "week": int(r["week"]), "gameday": r["gameday"], "home_team": r["home_team"], "away_team": r["away_team"], "prob_home": float(r["prob_home"]), "home_points": float(r["home_points"]), "away_points": float(r["away_points"]), "home_points_80_low": float(r["home_points_80_low"]), "home_points_80_high": float(r["home_points_80_high"]), "away_points_80_low": float(r["away_points_80_low"]), "away_points_80_high": float(r["away_points_80_high"])}
+        if r.get("game_type"):
+            game["game_type"] = r["game_type"]
         if r.get("prob_home_elo"):
             game["prob_home_elo"] = float(r["prob_home_elo"])
         if r.get("preweek_context"):
