@@ -1,6 +1,7 @@
 {
-  "checked_utc": "2026-12-16T13:46:09.112998+00:00",
-  "source_file": "games-4e7533ea7d577449.csv",
-  "upcoming_regular_season_games": 64,
+  "checked_utc": "2026-12-16T15:15:20.175466+00:00",
+  "source_file": "games-c88c5eeb39bfe3bc.csv",
+  "upcoming_games_with_known_teams": 64,
+  "forecast_game_type": "REG",
   "forecast_published": true
 }
