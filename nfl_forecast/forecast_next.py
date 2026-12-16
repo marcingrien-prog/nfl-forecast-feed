@@ -1,9 +1,7 @@
 """Forecast next unplayed regular-season week from a frozen local snapshot."""
 import csv
 import json
-import math
 from collections import defaultdict
-from datetime import datetime, timezone
 
 import numpy as np
 from sklearn.linear_model import LogisticRegression
@@ -14,6 +12,21 @@ from sklearn.preprocessing import StandardScaler
 from .__main__ import ROOT, RAW, load_games
 from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
+from .elo_tuned import probability, ratings_before
+
+
+def blend_weight(end):
+    """Fit the convex model/Elo blend using previous out-of-sample seasons."""
+    path = ROOT / "data" / "runs" / f"tuned-situational-2005-{end}" / "predictions.csv"
+    with path.open(newline="", encoding="utf-8") as handle:
+        rows = [r for r in csv.DictReader(handle) if r["outcome_home"] in ("0.0", "1.0")]
+    if len(rows) < 500:
+        return 0.5
+    errors = [(float(r["outcome_home"]) - float(r["prob_elo"]),
+               float(r["prob_home"]) - float(r["prob_elo"])) for r in rows]
+    numerator = sum(error * delta for error, delta in errors)
+    denominator = sum(delta * delta for _, delta in errors)
+    return min(1.0, max(0.0, numerator / denominator)) if denominator else 0.0
 
 
 def main():
@@ -27,28 +40,13 @@ def main():
     season, week = min((int(r["season"]), int(r["week"])) for r in upcoming)
     target = [r for r in upcoming if (int(r["season"]), int(r["week"])) == (season, week)]
     completed = [g for g in load_games(source) if (g["season"], g["week"]) < (season, week)]
-    ratings = defaultdict(lambda: 1500.0)
-    by_week = defaultdict(list)
-    for game in completed:
-        by_week[(game["season"], game["week"])].append(game)
-    previous_season = None
-    for (s, w), batch in sorted(by_week.items()):
-        if previous_season is not None and s != previous_season:
-            for club in ratings:
-                ratings[club] = 1500 + (ratings[club] - 1500) * (2 / 3)
-        previous_season = s
-        pending = []
-        for g in batch:
-            h, a = g["home_team"], g["away_team"]
-            p = 1 / (1 + 10 ** (-(ratings[h] + 65 - ratings[a]) / 400))
-            y = 1.0 if g["home_score"] > g["away_score"] else 0.0 if g["home_score"] < g["away_score"] else 0.5
-            pending.append((h, a, 20 * (y - p)))
-        for h, a, delta in pending:
-            ratings[h] += delta
-            ratings[a] -= delta
-    if previous_season != season:
-        for club in ratings:
-            ratings[club] = 1500 + (ratings[club] - 1500) * (2 / 3)
+    elo_runs = list((ROOT / "data" / "runs").glob(f"tuned-elo-*-1999-{season - 1}"))
+    if len(elo_runs) != 1:
+        raise ValueError(f"Expected one tuned Elo run through {season - 1}, found {len(elo_runs)}")
+    elo_run = elo_runs[0]
+    params = json.loads((elo_run / "report.json").read_text(encoding="utf-8"))["next_season_params"]
+    ratings = ratings_before(schedule, season, week, params)
+    weight = blend_weight(season - 1)
     # Current-season play fingerprints are updated only through earlier weeks.
     prior = {g["game_id"] for g in completed if g["season"] == season}
     aggregates = game_plays(ROOT / "data" / "archive" / "pbp" / f"play_by_play_{season}.parquet", prior)
@@ -69,7 +67,7 @@ def main():
             group[context] = {"home_off_plays": ho[0], "home_off_pass_rate": rate(ho[1], ho[0]), "home_off_success_rate": rate(ho[2], ho[0]), "away_def_plays": ad[0], "away_def_pass_faced_rate": rate(ad[1], ad[0]), "away_def_success_allowed_rate": rate(ad[2], ad[0]), "away_off_plays": ao[0], "away_off_pass_rate": rate(ao[1], ao[0]), "away_off_success_rate": rate(ao[2], ao[0]), "home_def_plays": hd[0], "home_def_pass_faced_rate": rate(hd[1], hd[0]), "home_def_success_allowed_rate": rate(hd[2], hd[0])}
         feature_rows[g["game_id"]] = group
     historical = load_rows(ROOT / "data" / "features" / f"situations-1999-{season - 1}.csv")
-    elo_file = sorted((ROOT / "data" / "runs").glob(f"*-1999-{season - 1}"))[-1] / "predictions.csv"
+    elo_file = elo_run / "predictions.csv"
     train_x, train_y = [], []
     with elo_file.open(encoding="utf-8", newline="") as handle:
         for r in csv.DictReader(handle):
@@ -92,9 +90,10 @@ def main():
     sigmas = [max(1.0, float(np.std([float(r[f"{side}_pred"]) - float(r[f"{side}_score"]) for r in previous], ddof=1))) for side in ("home", "away")]
     output = []
     for g in target:
-        p_elo = 1 / (1 + 10 ** (-(ratings[g["home_team"]] + 65 - ratings[g["away_team"]]) / 400))
+        p_elo = probability(ratings, g, params[0])
         x = np.array([vector(feature_rows[g["game_id"]], p_elo)])
-        p = float(model.predict_proba(x)[0, 1])
+        p_model = float(model.predict_proba(x)[0, 1])
+        p = (1 - weight) * p_elo + weight * p_model
         points = np.maximum(0, point_model.predict(x)[0])
         def profile(club):
             offense = {}
@@ -106,7 +105,7 @@ def main():
                 defense[context] = {"plays_faced": deff[0], "pass_plays_faced": deff[1], "successful_plays_allowed": deff[2]}
             return {"offense": offense, "defense": defense}
         preweek = {"cutoff": f"before_{season}_week_{week}", "home": profile(g["home_team"]), "away": profile(g["away_team"])}
-        output.append({"game_id": g["game_id"], "season": season, "week": week, "gameday": g["gameday"], "home_team": g["home_team"], "away_team": g["away_team"], "prob_home": p, "prob_away": 1 - p, "prob_home_elo": p_elo, "home_points": float(points[0]), "away_points": float(points[1]), "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])), "home_points_80_high": float(points[0] + 1.2815515655446004 * sigmas[0]), "away_points_80_low": max(0, float(points[1] - 1.2815515655446004 * sigmas[1])), "away_points_80_high": float(points[1] + 1.2815515655446004 * sigmas[1]), "preweek_context": json.dumps(preweek, separators=(",", ":")), "source_sha256": manifest["sha256"], "source_retrieved_utc": manifest["retrieved_utc"]})
+        output.append({"game_id": g["game_id"], "season": season, "week": week, "gameday": g["gameday"], "home_team": g["home_team"], "away_team": g["away_team"], "prob_home": p, "prob_away": 1 - p, "prob_home_elo": p_elo, "prob_home_situational": p_model, "blend_weight_situational": weight, "home_points": float(points[0]), "away_points": float(points[1]), "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])), "home_points_80_high": float(points[0] + 1.2815515655446004 * sigmas[0]), "away_points_80_low": max(0, float(points[1] - 1.2815515655446004 * sigmas[1])), "away_points_80_high": float(points[1] + 1.2815515655446004 * sigmas[1]), "preweek_context": json.dumps(preweek, separators=(",", ":")), "source_sha256": manifest["sha256"], "source_retrieved_utc": manifest["retrieved_utc"]})
     folder = ROOT / "data" / "forecasts"
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"week-{season}-{week}-{manifest['sha256'][:16]}.csv"
@@ -114,7 +113,7 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=list(output[0]))
         writer.writeheader()
         writer.writerows(output)
-    print(json.dumps({"file": str(path), "games": len(output), "season": season, "week": week, "snapshot_utc": manifest["retrieved_utc"]}, indent=2))
+    print(json.dumps({"file": str(path), "games": len(output), "season": season, "week": week, "snapshot_utc": manifest["retrieved_utc"], "elo_params": params, "blend_weight_situational": weight}, indent=2))
 
 
 if __name__ == "__main__":
