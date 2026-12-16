@@ -1,217 +1,2105 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "season": 2026,
   "week": 15,
-  "source_sha256": "b6b44d8ceb1cadf1101cde056332c484f055aebb40b81d1f429b0e3c4b9e1b28",
-  "source_retrieved_utc": "2026-12-16T09:56:37.876181+00:00",
+  "source_sha256": "4e7533ea7d5774491e9867cadb16ded6e0344dbdb1709ada7aaf161d0c9f9115",
+  "source_retrieved_utc": "2026-12-16T13:45:36.334250+00:00",
   "games": [
     {
       "game_id": "2026_15_SF_LAC",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-17",
       "home_team": "LAC",
       "away_team": "SF",
-      "prob_home": 0.16627049842980077,
-      "home_points": 17.400567801260973,
-      "away_points": 28.604753065371593,
-      "home_points_80_low": 4.79177980587429,
-      "home_points_80_high": 30.009355796647654,
-      "away_points_80_low": 16.297027532173537,
-      "away_points_80_high": 40.91247859856965
+      "prob_home": 0.16628036834901136,
+      "home_points": 17.400567801261065,
+      "away_points": 28.604753065371643,
+      "home_points_80_low": 4.791779805874382,
+      "home_points_80_high": 30.009355796647746,
+      "away_points_80_low": 16.297027532173587,
+      "away_points_80_high": 40.9124785985697,
+      "prob_home_elo": 0.3583006260744713,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 779,
+              "pass_plays": 413,
+              "successful_plays": 319
+            },
+            "early_down": {
+              "plays": 579,
+              "pass_plays": 261,
+              "successful_plays": 241
+            },
+            "third_short": {
+              "plays": 38,
+              "pass_plays": 17,
+              "successful_plays": 25
+            },
+            "third_long": {
+              "plays": 83,
+              "pass_plays": 68,
+              "successful_plays": 18
+            },
+            "red_zone": {
+              "plays": 105,
+              "pass_plays": 50,
+              "successful_plays": 40
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 794,
+              "pass_plays_faced": 423,
+              "successful_plays_allowed": 384
+            },
+            "early_down": {
+              "plays_faced": 617,
+              "pass_plays_faced": 299,
+              "successful_plays_allowed": 305
+            },
+            "third_short": {
+              "plays_faced": 43,
+              "pass_plays_faced": 19,
+              "successful_plays_allowed": 22
+            },
+            "third_long": {
+              "plays_faced": 66,
+              "pass_plays_faced": 57,
+              "successful_plays_allowed": 22
+            },
+            "red_zone": {
+              "plays_faced": 133,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 58
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 762,
+              "pass_plays": 405,
+              "successful_plays": 435
+            },
+            "early_down": {
+              "plays": 606,
+              "pass_plays": 297,
+              "successful_plays": 351
+            },
+            "third_short": {
+              "plays": 60,
+              "pass_plays": 32,
+              "successful_plays": 39
+            },
+            "third_long": {
+              "plays": 43,
+              "pass_plays": 33,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 139,
+              "pass_plays": 67,
+              "successful_plays": 78
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 792,
+              "pass_plays_faced": 496,
+              "successful_plays_allowed": 360
+            },
+            "early_down": {
+              "plays_faced": 603,
+              "pass_plays_faced": 348,
+              "successful_plays_allowed": 279
+            },
+            "third_short": {
+              "plays_faced": 43,
+              "pass_plays_faced": 24,
+              "successful_plays_allowed": 30
+            },
+            "third_long": {
+              "plays_faced": 68,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 115,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 44
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_SEA_PHI",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-19",
       "home_team": "PHI",
       "away_team": "SEA",
-      "prob_home": 0.31069351557235847,
-      "home_points": 19.757112719432826,
-      "away_points": 25.440220783862806,
-      "home_points_80_low": 7.148324724046143,
+      "prob_home": 0.31071067618333736,
+      "home_points": 19.75711271943283,
+      "away_points": 25.440220783862877,
+      "home_points_80_low": 7.148324724046146,
       "home_points_80_high": 32.36590071481951,
-      "away_points_80_low": 13.132495250664752,
-      "away_points_80_high": 37.74794631706086
+      "away_points_80_low": 13.132495250664823,
+      "away_points_80_high": 37.74794631706093,
+      "prob_home_elo": 0.4715899712043579,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 741,
+              "pass_plays": 451,
+              "successful_plays": 299
+            },
+            "early_down": {
+              "plays": 551,
+              "pass_plays": 299,
+              "successful_plays": 235
+            },
+            "third_short": {
+              "plays": 31,
+              "pass_plays": 12,
+              "successful_plays": 14
+            },
+            "third_long": {
+              "plays": 83,
+              "pass_plays": 76,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 78,
+              "pass_plays": 27,
+              "successful_plays": 38
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 866,
+              "pass_plays_faced": 457,
+              "successful_plays_allowed": 403
+            },
+            "early_down": {
+              "plays_faced": 651,
+              "pass_plays_faced": 316,
+              "successful_plays_allowed": 307
+            },
+            "third_short": {
+              "plays_faced": 61,
+              "pass_plays_faced": 27,
+              "successful_plays_allowed": 41
+            },
+            "third_long": {
+              "plays_faced": 85,
+              "pass_plays_faced": 65,
+              "successful_plays_allowed": 22
+            },
+            "red_zone": {
+              "plays_faced": 156,
+              "pass_plays_faced": 71,
+              "successful_plays_allowed": 73
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 777,
+              "pass_plays": 397,
+              "successful_plays": 366
+            },
+            "early_down": {
+              "plays": 605,
+              "pass_plays": 274,
+              "successful_plays": 293
+            },
+            "third_short": {
+              "plays": 40,
+              "pass_plays": 19,
+              "successful_plays": 24
+            },
+            "third_long": {
+              "plays": 66,
+              "pass_plays": 51,
+              "successful_plays": 23
+            },
+            "red_zone": {
+              "plays": 126,
+              "pass_plays": 53,
+              "successful_plays": 60
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 762,
+              "pass_plays_faced": 434,
+              "successful_plays_allowed": 323
+            },
+            "early_down": {
+              "plays_faced": 566,
+              "pass_plays_faced": 288,
+              "successful_plays_allowed": 248
+            },
+            "third_short": {
+              "plays_faced": 53,
+              "pass_plays_faced": 28,
+              "successful_plays_allowed": 24
+            },
+            "third_long": {
+              "plays_faced": 68,
+              "pass_plays_faced": 55,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 93,
+              "pass_plays_faced": 45,
+              "successful_plays_allowed": 49
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_CHI_BUF",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-19",
       "home_team": "BUF",
       "away_team": "CHI",
-      "prob_home": 0.6177847290708176,
-      "home_points": 25.371104490643724,
-      "away_points": 21.16065404514438,
-      "home_points_80_low": 12.762316495257041,
-      "home_points_80_high": 37.97989248603041,
-      "away_points_80_low": 8.852928511946326,
-      "away_points_80_high": 33.468379578342436
+      "prob_home": 0.6177823563063779,
+      "home_points": 25.371104490643795,
+      "away_points": 21.160654045144437,
+      "home_points_80_low": 12.762316495257112,
+      "home_points_80_high": 37.97989248603048,
+      "away_points_80_low": 8.852928511946383,
+      "away_points_80_high": 33.46837957834249,
+      "prob_home_elo": 0.6486620340929578,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 811,
+              "pass_plays": 412,
+              "successful_plays": 421
+            },
+            "early_down": {
+              "plays": 641,
+              "pass_plays": 296,
+              "successful_plays": 336
+            },
+            "third_short": {
+              "plays": 46,
+              "pass_plays": 15,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 59,
+              "pass_plays": 52,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 157,
+              "pass_plays": 64,
+              "successful_plays": 71
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 792,
+              "pass_plays_faced": 492,
+              "successful_plays_allowed": 379
+            },
+            "early_down": {
+              "plays_faced": 610,
+              "pass_plays_faced": 350,
+              "successful_plays_allowed": 309
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 25,
+              "successful_plays_allowed": 26
+            },
+            "third_long": {
+              "plays_faced": 64,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 118,
+              "pass_plays_faced": 72,
+              "successful_plays_allowed": 58
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 866,
+              "pass_plays": 465,
+              "successful_plays": 428
+            },
+            "early_down": {
+              "plays": 663,
+              "pass_plays": 325,
+              "successful_plays": 334
+            },
+            "third_short": {
+              "plays": 58,
+              "pass_plays": 25,
+              "successful_plays": 33
+            },
+            "third_long": {
+              "plays": 56,
+              "pass_plays": 49,
+              "successful_plays": 14
+            },
+            "red_zone": {
+              "plays": 159,
+              "pass_plays": 68,
+              "successful_plays": 80
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 744,
+              "pass_plays_faced": 454,
+              "successful_plays_allowed": 326
+            },
+            "early_down": {
+              "plays_faced": 566,
+              "pass_plays_faced": 312,
+              "successful_plays_allowed": 275
+            },
+            "third_short": {
+              "plays_faced": 33,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 15
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 10
+            },
+            "red_zone": {
+              "plays_faced": 105,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 48
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_CIN_CAR",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "CAR",
       "away_team": "CIN",
-      "prob_home": 0.42993905637327673,
-      "home_points": 23.244140342553713,
-      "away_points": 25.101155272520177,
-      "home_points_80_low": 10.63535234716703,
-      "home_points_80_high": 35.8529283379404,
-      "away_points_80_low": 12.793429739322123,
-      "away_points_80_high": 37.40888080571823
+      "prob_home": 0.42994209949315776,
+      "home_points": 23.244140342553738,
+      "away_points": 25.10115527252023,
+      "home_points_80_low": 10.635352347167055,
+      "home_points_80_high": 35.85292833794042,
+      "away_points_80_low": 12.793429739322177,
+      "away_points_80_high": 37.40888080571828,
+      "prob_home_elo": 0.5315482632073882,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 835,
+              "pass_plays": 507,
+              "successful_plays": 403
+            },
+            "early_down": {
+              "plays": 644,
+              "pass_plays": 371,
+              "successful_plays": 326
+            },
+            "third_short": {
+              "plays": 48,
+              "pass_plays": 24,
+              "successful_plays": 23
+            },
+            "third_long": {
+              "plays": 74,
+              "pass_plays": 65,
+              "successful_plays": 21
+            },
+            "red_zone": {
+              "plays": 149,
+              "pass_plays": 79,
+              "successful_plays": 72
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 835,
+              "pass_plays_faced": 500,
+              "successful_plays_allowed": 405
+            },
+            "early_down": {
+              "plays_faced": 644,
+              "pass_plays_faced": 356,
+              "successful_plays_allowed": 312
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 19,
+              "successful_plays_allowed": 31
+            },
+            "third_long": {
+              "plays_faced": 64,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 129,
+              "pass_plays_faced": 68,
+              "successful_plays_allowed": 67
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 787,
+              "pass_plays": 503,
+              "successful_plays": 416
+            },
+            "early_down": {
+              "plays": 625,
+              "pass_plays": 380,
+              "successful_plays": 338
+            },
+            "third_short": {
+              "plays": 52,
+              "pass_plays": 27,
+              "successful_plays": 33
+            },
+            "third_long": {
+              "plays": 53,
+              "pass_plays": 45,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 127,
+              "pass_plays": 72,
+              "successful_plays": 75
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 787,
+              "pass_plays_faced": 463,
+              "successful_plays_allowed": 378
+            },
+            "early_down": {
+              "plays_faced": 608,
+              "pass_plays_faced": 328,
+              "successful_plays_allowed": 300
+            },
+            "third_short": {
+              "plays_faced": 44,
+              "pass_plays_faced": 16,
+              "successful_plays_allowed": 31
+            },
+            "third_long": {
+              "plays_faced": 72,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 21
+            },
+            "red_zone": {
+              "plays_faced": 130,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 44
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_MIA_GB",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "GB",
       "away_team": "MIA",
-      "prob_home": 0.8365600285132915,
-      "home_points": 27.74044696710211,
-      "away_points": 16.582246770448286,
-      "home_points_80_low": 15.131658971715426,
-      "home_points_80_high": 40.349234962488794,
-      "away_points_80_low": 4.274521237250232,
-      "away_points_80_high": 28.88997230364634
+      "prob_home": 0.8365733883929205,
+      "home_points": 27.740446967102073,
+      "away_points": 16.582246770448226,
+      "home_points_80_low": 15.13165897171539,
+      "home_points_80_high": 40.34923496248876,
+      "away_points_80_low": 4.2745212372501715,
+      "away_points_80_high": 28.88997230364628,
+      "prob_home_elo": 0.7552381991659997,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 770,
+              "pass_plays": 493,
+              "successful_plays": 352
+            },
+            "early_down": {
+              "plays": 592,
+              "pass_plays": 342,
+              "successful_plays": 280
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 28,
+              "successful_plays": 26
+            },
+            "third_long": {
+              "plays": 63,
+              "pass_plays": 59,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 129,
+              "pass_plays": 65,
+              "successful_plays": 55
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 853,
+              "pass_plays_faced": 469,
+              "successful_plays_allowed": 424
+            },
+            "early_down": {
+              "plays_faced": 658,
+              "pass_plays_faced": 330,
+              "successful_plays_allowed": 334
+            },
+            "third_short": {
+              "plays_faced": 52,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 36
+            },
+            "third_long": {
+              "plays_faced": 68,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 18
+            },
+            "red_zone": {
+              "plays_faced": 149,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 72
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 748,
+              "pass_plays": 420,
+              "successful_plays": 283
+            },
+            "early_down": {
+              "plays": 556,
+              "pass_plays": 287,
+              "successful_plays": 216
+            },
+            "third_short": {
+              "plays": 34,
+              "pass_plays": 14,
+              "successful_plays": 21
+            },
+            "third_long": {
+              "plays": 88,
+              "pass_plays": 67,
+              "successful_plays": 14
+            },
+            "red_zone": {
+              "plays": 92,
+              "pass_plays": 40,
+              "successful_plays": 32
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 756,
+              "pass_plays_faced": 385,
+              "successful_plays_allowed": 396
+            },
+            "early_down": {
+              "plays_faced": 581,
+              "pass_plays_faced": 265,
+              "successful_plays_allowed": 309
+            },
+            "third_short": {
+              "plays_faced": 58,
+              "pass_plays_faced": 29,
+              "successful_plays_allowed": 41
+            },
+            "third_long": {
+              "plays_faced": 55,
+              "pass_plays_faced": 44,
+              "successful_plays_allowed": 11
+            },
+            "red_zone": {
+              "plays_faced": 143,
+              "pass_plays_faced": 73,
+              "successful_plays_allowed": 77
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_JAX_HOU",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "HOU",
       "away_team": "JAX",
-      "prob_home": 0.4035662902166646,
-      "home_points": 21.78926056537653,
-      "away_points": 23.99259418995262,
-      "home_points_80_low": 9.180472569989847,
-      "home_points_80_high": 34.398048560763215,
-      "away_points_80_low": 11.684868656754565,
-      "away_points_80_high": 36.30031972315067
+      "prob_home": 0.40357528648350405,
+      "home_points": 21.789260565376484,
+      "away_points": 23.992594189952662,
+      "home_points_80_low": 9.180472569989801,
+      "home_points_80_high": 34.398048560763165,
+      "away_points_80_low": 11.684868656754608,
+      "away_points_80_high": 36.300319723150714,
+      "prob_home_elo": 0.5216829530541932,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 827,
+              "pass_plays": 505,
+              "successful_plays": 383
+            },
+            "early_down": {
+              "plays": 638,
+              "pass_plays": 357,
+              "successful_plays": 302
+            },
+            "third_short": {
+              "plays": 50,
+              "pass_plays": 27,
+              "successful_plays": 31
+            },
+            "third_long": {
+              "plays": 79,
+              "pass_plays": 72,
+              "successful_plays": 23
+            },
+            "red_zone": {
+              "plays": 119,
+              "pass_plays": 69,
+              "successful_plays": 48
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 793,
+              "pass_plays_faced": 455,
+              "successful_plays_allowed": 359
+            },
+            "early_down": {
+              "plays_faced": 605,
+              "pass_plays_faced": 313,
+              "successful_plays_allowed": 284
+            },
+            "third_short": {
+              "plays_faced": 40,
+              "pass_plays_faced": 14,
+              "successful_plays_allowed": 28
+            },
+            "third_long": {
+              "plays_faced": 67,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 110,
+              "pass_plays_faced": 47,
+              "successful_plays_allowed": 48
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 781,
+              "pass_plays": 424,
+              "successful_plays": 380
+            },
+            "early_down": {
+              "plays": 601,
+              "pass_plays": 305,
+              "successful_plays": 300
+            },
+            "third_short": {
+              "plays": 44,
+              "pass_plays": 16,
+              "successful_plays": 27
+            },
+            "third_long": {
+              "plays": 65,
+              "pass_plays": 56,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 148,
+              "pass_plays": 75,
+              "successful_plays": 70
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 765,
+              "pass_plays_faced": 463,
+              "successful_plays_allowed": 326
+            },
+            "early_down": {
+              "plays_faced": 578,
+              "pass_plays_faced": 327,
+              "successful_plays_allowed": 263
+            },
+            "third_short": {
+              "plays_faced": 44,
+              "pass_plays_faced": 20,
+              "successful_plays_allowed": 19
+            },
+            "third_long": {
+              "plays_faced": 70,
+              "pass_plays_faced": 63,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 85,
+              "pass_plays_faced": 44,
+              "successful_plays_allowed": 31
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_CLE_NYG",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "NYG",
       "away_team": "CLE",
-      "prob_home": 0.47923429488897,
-      "home_points": 21.430998931781044,
-      "away_points": 22.411334507723918,
-      "home_points_80_low": 8.822210936394361,
-      "home_points_80_high": 34.039786927167725,
-      "away_points_80_low": 10.103608974525864,
-      "away_points_80_high": 34.719060040921974
+      "prob_home": 0.4792328787667222,
+      "home_points": 21.43099893178109,
+      "away_points": 22.41133450772395,
+      "home_points_80_low": 8.822210936394407,
+      "home_points_80_high": 34.039786927167775,
+      "away_points_80_low": 10.103608974525896,
+      "away_points_80_high": 34.719060040922,
+      "prob_home_elo": 0.5642206834283882,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 807,
+              "pass_plays": 464,
+              "successful_plays": 357
+            },
+            "early_down": {
+              "plays": 621,
+              "pass_plays": 330,
+              "successful_plays": 278
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 11,
+              "successful_plays": 24
+            },
+            "third_long": {
+              "plays": 80,
+              "pass_plays": 72,
+              "successful_plays": 20
+            },
+            "red_zone": {
+              "plays": 99,
+              "pass_plays": 48,
+              "successful_plays": 45
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 777,
+              "pass_plays_faced": 434,
+              "successful_plays_allowed": 359
+            },
+            "early_down": {
+              "plays_faced": 603,
+              "pass_plays_faced": 308,
+              "successful_plays_allowed": 288
+            },
+            "third_short": {
+              "plays_faced": 44,
+              "pass_plays_faced": 17,
+              "successful_plays_allowed": 32
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 124,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 53
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 797,
+              "pass_plays": 461,
+              "successful_plays": 370
+            },
+            "early_down": {
+              "plays": 607,
+              "pass_plays": 330,
+              "successful_plays": 298
+            },
+            "third_short": {
+              "plays": 44,
+              "pass_plays": 14,
+              "successful_plays": 28
+            },
+            "third_long": {
+              "plays": 66,
+              "pass_plays": 55,
+              "successful_plays": 11
+            },
+            "red_zone": {
+              "plays": 93,
+              "pass_plays": 42,
+              "successful_plays": 43
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 796,
+              "pass_plays_faced": 475,
+              "successful_plays_allowed": 353
+            },
+            "early_down": {
+              "plays_faced": 610,
+              "pass_plays_faced": 337,
+              "successful_plays_allowed": 285
+            },
+            "third_short": {
+              "plays_faced": 47,
+              "pass_plays_faced": 22,
+              "successful_plays_allowed": 28
+            },
+            "third_long": {
+              "plays_faced": 85,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 17
+            },
+            "red_zone": {
+              "plays_faced": 114,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 49
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_BAL_PIT",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "PIT",
       "away_team": "BAL",
-      "prob_home": 0.6391010537375975,
-      "home_points": 24.195128068841644,
-      "away_points": 19.157866070517453,
-      "home_points_80_low": 11.586340073454961,
-      "home_points_80_high": 36.803916064228325,
-      "away_points_80_low": 6.850140537319399,
-      "away_points_80_high": 31.46559160371551
+      "prob_home": 0.6391066265140711,
+      "home_points": 24.195128068841672,
+      "away_points": 19.157866070517425,
+      "home_points_80_low": 11.58634007345499,
+      "home_points_80_high": 36.80391606422835,
+      "away_points_80_low": 6.850140537319371,
+      "away_points_80_high": 31.46559160371548,
+      "prob_home_elo": 0.7000796685704934,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 772,
+              "pass_plays": 470,
+              "successful_plays": 333
+            },
+            "early_down": {
+              "plays": 585,
+              "pass_plays": 330,
+              "successful_plays": 258
+            },
+            "third_short": {
+              "plays": 50,
+              "pass_plays": 25,
+              "successful_plays": 33
+            },
+            "third_long": {
+              "plays": 63,
+              "pass_plays": 56,
+              "successful_plays": 19
+            },
+            "red_zone": {
+              "plays": 100,
+              "pass_plays": 67,
+              "successful_plays": 35
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 786,
+              "pass_plays_faced": 484,
+              "successful_plays_allowed": 363
+            },
+            "early_down": {
+              "plays_faced": 607,
+              "pass_plays_faced": 343,
+              "successful_plays_allowed": 295
+            },
+            "third_short": {
+              "plays_faced": 38,
+              "pass_plays_faced": 19,
+              "successful_plays_allowed": 21
+            },
+            "third_long": {
+              "plays_faced": 77,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 90,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 38
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 764,
+              "pass_plays": 414,
+              "successful_plays": 376
+            },
+            "early_down": {
+              "plays": 599,
+              "pass_plays": 291,
+              "successful_plays": 313
+            },
+            "third_short": {
+              "plays": 38,
+              "pass_plays": 17,
+              "successful_plays": 18
+            },
+            "third_long": {
+              "plays": 64,
+              "pass_plays": 59,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 122,
+              "pass_plays": 52,
+              "successful_plays": 58
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 817,
+              "pass_plays_faced": 458,
+              "successful_plays_allowed": 386
+            },
+            "early_down": {
+              "plays_faced": 620,
+              "pass_plays_faced": 313,
+              "successful_plays_allowed": 306
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 23
+            },
+            "third_long": {
+              "plays_faced": 66,
+              "pass_plays_faced": 56,
+              "successful_plays_allowed": 19
+            },
+            "red_zone": {
+              "plays_faced": 139,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 66
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_NO_TB",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "TB",
       "away_team": "NO",
-      "prob_home": 0.7267702215741891,
-      "home_points": 25.337301891720436,
-      "away_points": 18.084182041330507,
-      "home_points_80_low": 12.728513896333753,
-      "home_points_80_high": 37.94608988710712,
-      "away_points_80_low": 5.776456508132453,
-      "away_points_80_high": 30.39190757452856
+      "prob_home": 0.7267681395257889,
+      "home_points": 25.33730189172039,
+      "away_points": 18.08418204133043,
+      "home_points_80_low": 12.728513896333707,
+      "home_points_80_high": 37.94608988710707,
+      "away_points_80_low": 5.776456508132375,
+      "away_points_80_high": 30.39190757452848,
+      "prob_home_elo": 0.681787605957887,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 824,
+              "pass_plays": 435,
+              "successful_plays": 391
+            },
+            "early_down": {
+              "plays": 619,
+              "pass_plays": 293,
+              "successful_plays": 305
+            },
+            "third_short": {
+              "plays": 59,
+              "pass_plays": 27,
+              "successful_plays": 41
+            },
+            "third_long": {
+              "plays": 77,
+              "pass_plays": 61,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 141,
+              "pass_plays": 64,
+              "successful_plays": 76
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 732,
+              "pass_plays_faced": 442,
+              "successful_plays_allowed": 335
+            },
+            "early_down": {
+              "plays_faced": 562,
+              "pass_plays_faced": 317,
+              "successful_plays_allowed": 269
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 24,
+              "successful_plays_allowed": 27
+            },
+            "third_long": {
+              "plays_faced": 56,
+              "pass_plays_faced": 49,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 115,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 51
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 850,
+              "pass_plays": 520,
+              "successful_plays": 382
+            },
+            "early_down": {
+              "plays": 640,
+              "pass_plays": 358,
+              "successful_plays": 286
+            },
+            "third_short": {
+              "plays": 49,
+              "pass_plays": 19,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 65,
+              "pass_plays": 61,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 133,
+              "pass_plays": 69,
+              "successful_plays": 68
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 807,
+              "pass_plays_faced": 421,
+              "successful_plays_allowed": 402
+            },
+            "early_down": {
+              "plays_faced": 629,
+              "pass_plays_faced": 305,
+              "successful_plays_allowed": 319
+            },
+            "third_short": {
+              "plays_faced": 52,
+              "pass_plays_faced": 16,
+              "successful_plays_allowed": 35
+            },
+            "third_long": {
+              "plays_faced": 54,
+              "pass_plays_faced": 47,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 158,
+              "pass_plays_faced": 71,
+              "successful_plays_allowed": 75
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_IND_TEN",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "TEN",
       "away_team": "IND",
-      "prob_home": 0.33480042210051614,
-      "home_points": 18.92287459536718,
-      "away_points": 24.30224858124912,
-      "home_points_80_low": 6.314086599980497,
-      "home_points_80_high": 31.53166259075386,
-      "away_points_80_low": 11.994523048051066,
-      "away_points_80_high": 36.609974114447176
+      "prob_home": 0.3348076887073768,
+      "home_points": 18.922874595367205,
+      "away_points": 24.30224858124918,
+      "home_points_80_low": 6.314086599980522,
+      "home_points_80_high": 31.53166259075389,
+      "away_points_80_low": 11.994523048051127,
+      "away_points_80_high": 36.60997411444723,
+      "prob_home_elo": 0.4766524047005809,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 771,
+              "pass_plays": 444,
+              "successful_plays": 356
+            },
+            "early_down": {
+              "plays": 584,
+              "pass_plays": 304,
+              "successful_plays": 280
+            },
+            "third_short": {
+              "plays": 42,
+              "pass_plays": 16,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 62,
+              "pass_plays": 57,
+              "successful_plays": 10
+            },
+            "red_zone": {
+              "plays": 120,
+              "pass_plays": 54,
+              "successful_plays": 51
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 826,
+              "pass_plays_faced": 457,
+              "successful_plays_allowed": 451
+            },
+            "early_down": {
+              "plays_faced": 661,
+              "pass_plays_faced": 335,
+              "successful_plays_allowed": 374
+            },
+            "third_short": {
+              "plays_faced": 40,
+              "pass_plays_faced": 16,
+              "successful_plays_allowed": 23
+            },
+            "third_long": {
+              "plays_faced": 63,
+              "pass_plays_faced": 56,
+              "successful_plays_allowed": 19
+            },
+            "red_zone": {
+              "plays_faced": 148,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 86
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 813,
+              "pass_plays": 440,
+              "successful_plays": 375
+            },
+            "early_down": {
+              "plays": 620,
+              "pass_plays": 308,
+              "successful_plays": 301
+            },
+            "third_short": {
+              "plays": 52,
+              "pass_plays": 17,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 68,
+              "pass_plays": 56,
+              "successful_plays": 11
+            },
+            "red_zone": {
+              "plays": 108,
+              "pass_plays": 42,
+              "successful_plays": 53
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 746,
+              "pass_plays_faced": 402,
+              "successful_plays_allowed": 340
+            },
+            "early_down": {
+              "plays_faced": 576,
+              "pass_plays_faced": 273,
+              "successful_plays_allowed": 283
+            },
+            "third_short": {
+              "plays_faced": 30,
+              "pass_plays_faced": 17,
+              "successful_plays_allowed": 14
+            },
+            "third_long": {
+              "plays_faced": 64,
+              "pass_plays_faced": 55,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 90,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 36
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_ATL_WAS",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "WAS",
       "away_team": "ATL",
-      "prob_home": 0.6783182976547343,
-      "home_points": 24.3039620436938,
-      "away_points": 18.726257408370273,
-      "home_points_80_low": 11.695174048307118,
-      "home_points_80_high": 36.912750039080485,
-      "away_points_80_low": 6.418531875172219,
-      "away_points_80_high": 31.033982941568325
+      "prob_home": 0.678319920367355,
+      "home_points": 24.30396204369376,
+      "away_points": 18.726257408370227,
+      "home_points_80_low": 11.695174048307075,
+      "home_points_80_high": 36.91275003908044,
+      "away_points_80_low": 6.418531875172173,
+      "away_points_80_high": 31.033982941568283,
+      "prob_home_elo": 0.6603985027473585,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 780,
+              "pass_plays": 435,
+              "successful_plays": 363
+            },
+            "early_down": {
+              "plays": 599,
+              "pass_plays": 303,
+              "successful_plays": 298
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 19,
+              "successful_plays": 25
+            },
+            "third_long": {
+              "plays": 66,
+              "pass_plays": 52,
+              "successful_plays": 13
+            },
+            "red_zone": {
+              "plays": 102,
+              "pass_plays": 45,
+              "successful_plays": 49
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 843,
+              "pass_plays_faced": 498,
+              "successful_plays_allowed": 406
+            },
+            "early_down": {
+              "plays_faced": 640,
+              "pass_plays_faced": 351,
+              "successful_plays_allowed": 312
+            },
+            "third_short": {
+              "plays_faced": 63,
+              "pass_plays_faced": 29,
+              "successful_plays_allowed": 37
+            },
+            "third_long": {
+              "plays_faced": 65,
+              "pass_plays_faced": 57,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 133,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 70
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 762,
+              "pass_plays": 425,
+              "successful_plays": 340
+            },
+            "early_down": {
+              "plays": 583,
+              "pass_plays": 291,
+              "successful_plays": 281
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 19,
+              "successful_plays": 25
+            },
+            "third_long": {
+              "plays": 64,
+              "pass_plays": 61,
+              "successful_plays": 13
+            },
+            "red_zone": {
+              "plays": 113,
+              "pass_plays": 61,
+              "successful_plays": 48
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 820,
+              "pass_plays_faced": 467,
+              "successful_plays_allowed": 408
+            },
+            "early_down": {
+              "plays_faced": 634,
+              "pass_plays_faced": 332,
+              "successful_plays_allowed": 328
+            },
+            "third_short": {
+              "plays_faced": 54,
+              "pass_plays_faced": 27,
+              "successful_plays_allowed": 38
+            },
+            "third_long": {
+              "plays_faced": 57,
+              "pass_plays_faced": 47,
+              "successful_plays_allowed": 13
+            },
+            "red_zone": {
+              "plays_faced": 137,
+              "pass_plays_faced": 74,
+              "successful_plays_allowed": 71
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_NYJ_ARI",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "ARI",
       "away_team": "NYJ",
-      "prob_home": 0.5250739883823772,
-      "home_points": 24.124681872080785,
-      "away_points": 22.55041788547973,
-      "home_points_80_low": 11.515893876694102,
-      "home_points_80_high": 36.73346986746747,
-      "away_points_80_low": 10.242692352281678,
-      "away_points_80_high": 34.858143418677784
+      "prob_home": 0.525096140832372,
+      "home_points": 24.124681872080746,
+      "away_points": 22.550417885479675,
+      "home_points_80_low": 11.515893876694063,
+      "home_points_80_high": 36.73346986746743,
+      "away_points_80_low": 10.24269235228162,
+      "away_points_80_high": 34.85814341867773,
+      "prob_home_elo": 0.6071933666455984,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 817,
+              "pass_plays": 490,
+              "successful_plays": 396
+            },
+            "early_down": {
+              "plays": 618,
+              "pass_plays": 338,
+              "successful_plays": 318
+            },
+            "third_short": {
+              "plays": 63,
+              "pass_plays": 35,
+              "successful_plays": 37
+            },
+            "third_long": {
+              "plays": 61,
+              "pass_plays": 54,
+              "successful_plays": 10
+            },
+            "red_zone": {
+              "plays": 144,
+              "pass_plays": 85,
+              "successful_plays": 57
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 782,
+              "pass_plays_faced": 405,
+              "successful_plays_allowed": 381
+            },
+            "early_down": {
+              "plays_faced": 609,
+              "pass_plays_faced": 290,
+              "successful_plays_allowed": 303
+            },
+            "third_short": {
+              "plays_faced": 42,
+              "pass_plays_faced": 13,
+              "successful_plays_allowed": 26
+            },
+            "third_long": {
+              "plays_faced": 59,
+              "pass_plays_faced": 46,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 140,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 62
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 769,
+              "pass_plays": 428,
+              "successful_plays": 384
+            },
+            "early_down": {
+              "plays": 591,
+              "pass_plays": 299,
+              "successful_plays": 318
+            },
+            "third_short": {
+              "plays": 46,
+              "pass_plays": 19,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 63,
+              "pass_plays": 59,
+              "successful_plays": 11
+            },
+            "red_zone": {
+              "plays": 110,
+              "pass_plays": 54,
+              "successful_plays": 41
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 796,
+              "pass_plays_faced": 426,
+              "successful_plays_allowed": 406
+            },
+            "early_down": {
+              "plays_faced": 620,
+              "pass_plays_faced": 309,
+              "successful_plays_allowed": 333
+            },
+            "third_short": {
+              "plays_faced": 60,
+              "pass_plays_faced": 27,
+              "successful_plays_allowed": 34
+            },
+            "third_long": {
+              "plays_faced": 51,
+              "pass_plays_faced": 45,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 143,
+              "pass_plays_faced": 63,
+              "successful_plays_allowed": 69
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_DAL_LA",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "LA",
       "away_team": "DAL",
-      "prob_home": 0.6767475624288118,
-      "home_points": 27.139852442141553,
-      "away_points": 20.11707342273231,
-      "home_points_80_low": 14.53106444675487,
-      "home_points_80_high": 39.74864043752824,
-      "away_points_80_low": 7.809347889534257,
-      "away_points_80_high": 32.42479895593036
+      "prob_home": 0.6767431133241877,
+      "home_points": 27.139852442141525,
+      "away_points": 20.117073422732282,
+      "home_points_80_low": 14.531064446754842,
+      "home_points_80_high": 39.74864043752821,
+      "away_points_80_low": 7.809347889534228,
+      "away_points_80_high": 32.424798955930335,
+      "prob_home_elo": 0.69894065198611,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 842,
+              "pass_plays": 473,
+              "successful_plays": 448
+            },
+            "early_down": {
+              "plays": 671,
+              "pass_plays": 355,
+              "successful_plays": 373
+            },
+            "third_short": {
+              "plays": 48,
+              "pass_plays": 20,
+              "successful_plays": 35
+            },
+            "third_long": {
+              "plays": 49,
+              "pass_plays": 40,
+              "successful_plays": 9
+            },
+            "red_zone": {
+              "plays": 136,
+              "pass_plays": 68,
+              "successful_plays": 74
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 747,
+              "pass_plays_faced": 431,
+              "successful_plays_allowed": 345
+            },
+            "early_down": {
+              "plays_faced": 574,
+              "pass_plays_faced": 293,
+              "successful_plays_allowed": 284
+            },
+            "third_short": {
+              "plays_faced": 48,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 27
+            },
+            "third_long": {
+              "plays_faced": 50,
+              "pass_plays_faced": 48,
+              "successful_plays_allowed": 7
+            },
+            "red_zone": {
+              "plays_faced": 103,
+              "pass_plays_faced": 52,
+              "successful_plays_allowed": 42
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 842,
+              "pass_plays": 495,
+              "successful_plays": 436
+            },
+            "early_down": {
+              "plays": 655,
+              "pass_plays": 353,
+              "successful_plays": 344
+            },
+            "third_short": {
+              "plays": 58,
+              "pass_plays": 34,
+              "successful_plays": 37
+            },
+            "third_long": {
+              "plays": 54,
+              "pass_plays": 45,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 158,
+              "pass_plays": 80,
+              "successful_plays": 73
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 800,
+              "pass_plays_faced": 426,
+              "successful_plays_allowed": 412
+            },
+            "early_down": {
+              "plays_faced": 632,
+              "pass_plays_faced": 303,
+              "successful_plays_allowed": 332
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 22,
+              "successful_plays_allowed": 28
+            },
+            "third_long": {
+              "plays_faced": 60,
+              "pass_plays_faced": 55,
+              "successful_plays_allowed": 18
+            },
+            "red_zone": {
+              "plays_faced": 143,
+              "pass_plays_faced": 54,
+              "successful_plays_allowed": 77
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_DEN_LV",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "LV",
       "away_team": "DEN",
-      "prob_home": 0.251013179864337,
-      "home_points": 16.92316662452844,
-      "away_points": 25.99223506848551,
-      "home_points_80_low": 4.314378629141759,
-      "home_points_80_high": 29.531954619915126,
-      "away_points_80_low": 13.684509535287456,
-      "away_points_80_high": 38.299960601683566
+      "prob_home": 0.25102677225457065,
+      "home_points": 16.92316662452848,
+      "away_points": 25.992235068485513,
+      "home_points_80_low": 4.314378629141798,
+      "home_points_80_high": 29.53195461991516,
+      "away_points_80_low": 13.684509535287459,
+      "away_points_80_high": 38.299960601683566,
+      "prob_home_elo": 0.3291963675786772,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 799,
+              "pass_plays": 483,
+              "successful_plays": 354
+            },
+            "early_down": {
+              "plays": 600,
+              "pass_plays": 334,
+              "successful_plays": 269
+            },
+            "third_short": {
+              "plays": 42,
+              "pass_plays": 20,
+              "successful_plays": 26
+            },
+            "third_long": {
+              "plays": 83,
+              "pass_plays": 70,
+              "successful_plays": 24
+            },
+            "red_zone": {
+              "plays": 123,
+              "pass_plays": 67,
+              "successful_plays": 45
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 790,
+              "pass_plays_faced": 423,
+              "successful_plays_allowed": 424
+            },
+            "early_down": {
+              "plays_faced": 624,
+              "pass_plays_faced": 300,
+              "successful_plays_allowed": 342
+            },
+            "third_short": {
+              "plays_faced": 58,
+              "pass_plays_faced": 31,
+              "successful_plays_allowed": 36
+            },
+            "third_long": {
+              "plays_faced": 53,
+              "pass_plays_faced": 46,
+              "successful_plays_allowed": 18
+            },
+            "red_zone": {
+              "plays_faced": 131,
+              "pass_plays_faced": 63,
+              "successful_plays_allowed": 74
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 775,
+              "pass_plays": 447,
+              "successful_plays": 346
+            },
+            "early_down": {
+              "plays": 602,
+              "pass_plays": 318,
+              "successful_plays": 283
+            },
+            "third_short": {
+              "plays": 46,
+              "pass_plays": 21,
+              "successful_plays": 26
+            },
+            "third_long": {
+              "plays": 58,
+              "pass_plays": 53,
+              "successful_plays": 9
+            },
+            "red_zone": {
+              "plays": 103,
+              "pass_plays": 54,
+              "successful_plays": 47
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 836,
+              "pass_plays_faced": 490,
+              "successful_plays_allowed": 359
+            },
+            "early_down": {
+              "plays_faced": 629,
+              "pass_plays_faced": 344,
+              "successful_plays_allowed": 274
+            },
+            "third_short": {
+              "plays_faced": 56,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 35
+            },
+            "third_long": {
+              "plays_faced": 76,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 22
+            },
+            "red_zone": {
+              "plays_faced": 102,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 38
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_DET_MIN",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-20",
       "home_team": "MIN",
       "away_team": "DET",
-      "prob_home": 0.5189920187649788,
-      "home_points": 23.05647161806961,
-      "away_points": 21.96951521477827,
-      "home_points_80_low": 10.447683622682929,
-      "home_points_80_high": 35.66525961345629,
-      "away_points_80_low": 9.661789681580215,
-      "away_points_80_high": 34.27724074797632
+      "prob_home": 0.5189953666210679,
+      "home_points": 23.05647161806954,
+      "away_points": 21.969515214778216,
+      "home_points_80_low": 10.447683622682858,
+      "home_points_80_high": 35.66525961345622,
+      "away_points_80_low": 9.661789681580162,
+      "away_points_80_high": 34.27724074797627,
+      "prob_home_elo": 0.6009262542020095,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 763,
+              "pass_plays": 437,
+              "successful_plays": 341
+            },
+            "early_down": {
+              "plays": 577,
+              "pass_plays": 290,
+              "successful_plays": 268
+            },
+            "third_short": {
+              "plays": 44,
+              "pass_plays": 27,
+              "successful_plays": 28
+            },
+            "third_long": {
+              "plays": 66,
+              "pass_plays": 57,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 96,
+              "pass_plays": 60,
+              "successful_plays": 37
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 758,
+              "pass_plays_faced": 428,
+              "successful_plays_allowed": 319
+            },
+            "early_down": {
+              "plays_faced": 575,
+              "pass_plays_faced": 292,
+              "successful_plays_allowed": 256
+            },
+            "third_short": {
+              "plays_faced": 41,
+              "pass_plays_faced": 18,
+              "successful_plays_allowed": 19
+            },
+            "third_long": {
+              "plays_faced": 71,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 10
+            },
+            "red_zone": {
+              "plays_faced": 84,
+              "pass_plays_faced": 43,
+              "successful_plays_allowed": 36
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 829,
+              "pass_plays": 458,
+              "successful_plays": 445
+            },
+            "early_down": {
+              "plays": 655,
+              "pass_plays": 326,
+              "successful_plays": 370
+            },
+            "third_short": {
+              "plays": 44,
+              "pass_plays": 22,
+              "successful_plays": 24
+            },
+            "third_long": {
+              "plays": 59,
+              "pass_plays": 51,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 160,
+              "pass_plays": 80,
+              "successful_plays": 79
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 835,
+              "pass_plays_faced": 540,
+              "successful_plays_allowed": 398
+            },
+            "early_down": {
+              "plays_faced": 635,
+              "pass_plays_faced": 378,
+              "successful_plays_allowed": 306
+            },
+            "third_short": {
+              "plays_faced": 53,
+              "pass_plays_faced": 26,
+              "successful_plays_allowed": 37
+            },
+            "third_long": {
+              "plays_faced": 71,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 13
+            },
+            "red_zone": {
+              "plays_faced": 122,
+              "pass_plays_faced": 73,
+              "successful_plays_allowed": 60
+            }
+          }
+        }
+      }
     },
     {
       "game_id": "2026_15_NE_KC",
+      "season": 2026,
+      "week": 15,
       "gameday": "2026-12-21",
       "home_team": "KC",
       "away_team": "NE",
-      "prob_home": 0.6177214400122403,
-      "home_points": 25.852579046751494,
-      "away_points": 21.401194007656816,
-      "home_points_80_low": 13.243791051364811,
-      "home_points_80_high": 38.46136704213818,
-      "away_points_80_low": 9.093468474458762,
-      "away_points_80_high": 33.70891954085487
+      "prob_home": 0.6177271784983522,
+      "home_points": 25.85257904675145,
+      "away_points": 21.40119400765688,
+      "home_points_80_low": 13.243791051364768,
+      "home_points_80_high": 38.461367042138136,
+      "away_points_80_low": 9.093468474458826,
+      "away_points_80_high": 33.708919540854936,
+      "prob_home_elo": 0.6134464084336607,
+      "preweek_context": {
+        "cutoff": "before_2026_week_15",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 792,
+              "pass_plays": 458,
+              "successful_plays": 413
+            },
+            "early_down": {
+              "plays": 613,
+              "pass_plays": 331,
+              "successful_plays": 331
+            },
+            "third_short": {
+              "plays": 56,
+              "pass_plays": 26,
+              "successful_plays": 32
+            },
+            "third_long": {
+              "plays": 56,
+              "pass_plays": 51,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 124,
+              "pass_plays": 69,
+              "successful_plays": 63
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 801,
+              "pass_plays_faced": 448,
+              "successful_plays_allowed": 360
+            },
+            "early_down": {
+              "plays_faced": 601,
+              "pass_plays_faced": 299,
+              "successful_plays_allowed": 283
+            },
+            "third_short": {
+              "plays_faced": 34,
+              "pass_plays_faced": 10,
+              "successful_plays_allowed": 22
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 109,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 35
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 768,
+              "pass_plays": 424,
+              "successful_plays": 360
+            },
+            "early_down": {
+              "plays": 598,
+              "pass_plays": 301,
+              "successful_plays": 286
+            },
+            "third_short": {
+              "plays": 48,
+              "pass_plays": 21,
+              "successful_plays": 33
+            },
+            "third_long": {
+              "plays": 56,
+              "pass_plays": 50,
+              "successful_plays": 10
+            },
+            "red_zone": {
+              "plays": 97,
+              "pass_plays": 58,
+              "successful_plays": 44
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 786,
+              "pass_plays_faced": 450,
+              "successful_plays_allowed": 381
+            },
+            "early_down": {
+              "plays_faced": 610,
+              "pass_plays_faced": 323,
+              "successful_plays_allowed": 313
+            },
+            "third_short": {
+              "plays_faced": 46,
+              "pass_plays_faced": 19,
+              "successful_plays_allowed": 27
+            },
+            "third_long": {
+              "plays_faced": 60,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 119,
+              "pass_plays_faced": 55,
+              "successful_plays_allowed": 48
+            }
+          }
+        }
+      }
     }
   ]
 }
