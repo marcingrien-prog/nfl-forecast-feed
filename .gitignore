@@ -1,0 +1,4 @@
+data/
+android/
+__pycache__/
+*.pyc
