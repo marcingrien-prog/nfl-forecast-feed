@@ -2,6 +2,7 @@
 import csv
 import json
 from collections import defaultdict
+from datetime import datetime, timezone
 
 import numpy as np
 from sklearn.linear_model import LogisticRegression
@@ -13,6 +14,7 @@ from .__main__ import ROOT, RAW, load_games
 from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
 from .elo_tuned import probability, ratings_before
+from .game_analysis import build as build_analysis
 
 
 def blend_weight(end):
@@ -89,12 +91,15 @@ def main():
         previous = list(csv.DictReader(handle))
     sigmas = [max(1.0, float(np.std([float(r[f"{side}_pred"]) - float(r[f"{side}_score"]) for r in previous], ddof=1))) for side in ("home", "away")]
     output = []
+    analyzed_at = datetime.now(timezone.utc)
     for g in target:
         p_elo = probability(ratings, g, params[0])
         x = np.array([vector(feature_rows[g["game_id"]], p_elo)])
         p_model = float(model.predict_proba(x)[0, 1])
         p = (1 - weight) * p_elo + weight * p_model
         points = np.maximum(0, point_model.predict(x)[0])
+        analysis = build_analysis(ROOT, g, feature_rows[g["game_id"]], ratings, params[0],
+                                  model, x, p_elo, p_model, p, weight, now=analyzed_at)
         def profile(club):
             offense = {}
             defense = {}
@@ -106,6 +111,7 @@ def main():
             return {"offense": offense, "defense": defense}
         preweek = {"cutoff": f"before_{season}_week_{week}", "home": profile(g["home_team"]), "away": profile(g["away_team"])}
         output.append({"game_id": g["game_id"], "season": season, "week": week, "gameday": g["gameday"], "home_team": g["home_team"], "away_team": g["away_team"], "prob_home": p, "prob_away": 1 - p, "prob_home_elo": p_elo, "prob_home_situational": p_model, "blend_weight_situational": weight, "home_points": float(points[0]), "away_points": float(points[1]), "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])), "home_points_80_high": float(points[0] + 1.2815515655446004 * sigmas[0]), "away_points_80_low": max(0, float(points[1] - 1.2815515655446004 * sigmas[1])), "away_points_80_high": float(points[1] + 1.2815515655446004 * sigmas[1]), "preweek_context": json.dumps(preweek, separators=(",", ":")), "source_sha256": manifest["sha256"], "source_retrieved_utc": manifest["retrieved_utc"]})
+        output[-1]["analysis"] = json.dumps(analysis, ensure_ascii=False, separators=(",", ":"))
     folder = ROOT / "data" / "forecasts"
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"week-{season}-{week}-{manifest['sha256'][:16]}.csv"
