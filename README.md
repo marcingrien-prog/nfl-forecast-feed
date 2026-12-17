@@ -32,6 +32,10 @@ Dla spotkań wyrównanych, w których główna prognoza daje faworytowi najwyże
 
 Sekcja `balanced` w scorecardzie zawiera Brier, log loss, trafione typy i liczbę typów na dokładnie tych samych meczach. Wyniki są dostępne dla wszystkich zapisanych spotkań wyrównanych oraz osobno dla rozbieżności modeli. Prognoza 50/50 liczy się do metryk prawdopodobieństwa i nie ma przypisanego typu. Kolejki zapisane przed dodaniem wariantów zachowują swój pierwotny zapis.
 
+Sekcja `market` porównuje główny model, prawdopodobieństwa rynkowe i mieszankę 75% modelu z 25% rynku. Kursy na zwycięstwo obu stron pochodzą z tej samej migawki harmonogramu nflverse, której użyto do prognozy. Model przelicza je na prawdopodobieństwa i dzieli przez ich sumę, aby usunąć łączny narzut. Archiwum przechowuje tylko obliczone prawdopodobieństwa i godzinę pobrania migawki, bez surowych kursów. Godzina pobrania nie określa czasu wystawienia kursu.
+
+Porównanie pokazuje pokrycie danych i ocenia trzy warianty na tej samej grupie zakończonych, rozstrzygniętych meczów. Zakresy obejmują całą kolejkę i mecze wyrównane według głównego modelu. Brak jednej strony rynku lub niepoprawne wartości wyłączają mecz z oceny obu wariantów rynkowych. Wpisy powstają tylko przy pierwszym zapisie kolejki przed jej pierwszym meczem. Dane widoczne w aplikacji pochodzą nadal z niezależnego modelu.
+
 `quarterback` w scorecardzie ocenia wyłącznie sparowane prognozy zapisane razem z korektą i osobno pokazuje wyniki, gdy oceniono obu starterów. Starsze kolejki pozostają w archiwum bez korekty. Przy braku oceny zawodnika nie korygujemy szans przez jego stronę boiska. Korekta nie zmienia głównej prognozy ani plików używanych przez aplikację.
 
 `public/experiments/shadow-v1/forecasts.jsonl` zawiera pierwszy zapis porównawczy dla każdego meczu. Prognozy obu wariantów i wartości odniesienia zapisujemy razem przed pierwszym zaplanowanym kickoffem kolejki. Po odcięciu kolejka bez zapisu nie trafia do badania. Źródła i rewizję kodu można odtworzyć po zapisanych identyfikatorach. Ewentualna zmiana algorytmu porównania powinna rozpocząć osobną serię wyników.
