@@ -8,7 +8,7 @@ from pathlib import Path
 
 import polars as pl
 
-from . import shadow_archive, shadow_drives, shadow_points, shadow_possessions, shadow_qb
+from . import shadow_archive, shadow_balanced, shadow_drives, shadow_points, shadow_possessions, shadow_qb
 from .__main__ import ROOT
 
 
@@ -69,6 +69,12 @@ def run(root=ROOT, *, now=None):
     except (OSError, pl.exceptions.PolarsError, shadow_possessions.DataUnavailable) as error:
         print(f"Shadow possessions: data unavailable ({type(error).__name__})")
         possessions = {}
+    try:
+        balanced = shadow_balanced.predict(root, source, season, week, games, history,
+                                          now=shadow_archive._utc(now))
+    except (OSError, pl.exceptions.PolarsError, shadow_balanced.DataUnavailable) as error:
+        print(f"Shadow balanced: data unavailable ({type(error).__name__})")
+        balanced = {}
     manifest_path = root / "data" / "archive" / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     provenance = {
@@ -85,8 +91,11 @@ def run(root=ROOT, *, now=None):
         provenance["qb_model"] = shadow_qb.MODEL_ID
     if possessions:
         provenance["possessions_model"] = shadow_possessions.MODEL_ID
+    if balanced:
+        provenance["balanced_model"] = shadow_balanced.MODEL_ID
     count = shadow_archive.record(root, source, season, week, games, points, drives,
-                                  qb=qb, possessions=possessions, now=now, provenance=provenance)
+                                  qb=qb, possessions=possessions, balanced=balanced,
+                                  now=now, provenance=provenance)
     print(f"Shadow v1: archived {count} games for {season} week {week}")
 
 
