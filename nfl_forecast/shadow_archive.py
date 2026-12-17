@@ -11,6 +11,8 @@ from statistics import NormalDist
 from tempfile import NamedTemporaryFile
 from zoneinfo import ZoneInfo
 
+from .shadow_points_report import paired_scorecard
+
 EASTERN = ZoneInfo("America/New_York")
 DIRECTORY = Path("public/experiments/shadow-v1")
 LOG_EPSILON = 1e-15
@@ -140,7 +142,7 @@ def _market_snapshot(value, recorded_at):
 
 
 def record(root, source, season, week, forecasts, points, drives, *, qb=None, possessions=None,
-           balanced=None, market_snapshot_utc=None, now=None, provenance=None):
+           balanced=None, qb_scenarios=None, market_snapshot_utc=None, now=None, provenance=None):
     """Freeze paired forecasts once, then score the archive using this schedule."""
     source = Path(source)
     schedule = _schedule(source)
@@ -157,6 +159,8 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
         raise ValueError("Every scheduled game must have exactly one paired forecast")
     if qb and set(qb) != set(target):
         raise ValueError("The QB experiment must cover the entire schedule")
+    if qb_scenarios and set(qb_scenarios) != set(target):
+        raise ValueError("The QB scenario experiment must cover the entire schedule")
     if possessions and set(possessions) != set(target):
         raise ValueError("The possessions experiment must cover the entire schedule")
     if balanced and set(balanced) != {game_id for game_id, row in baseline.items()
@@ -191,6 +195,12 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
             rows[-1]["candidate_qb"] = {
                 "prob_home": _number(candidate["prob_home"], probability=True), "rated_sides": rated,
             }
+        if qb_scenarios:
+            candidate = qb_scenarios[game_id]
+            rows[-1]["qb_scenarios"] = {
+                "prob_home": _number(candidate["prob_home"], probability=True),
+                "chart_sides": candidate["chart_sides"], "chart_change": candidate["chart_change"],
+            }
         if possessions:
             rows[-1]["possessions"] = {
                 key: _number(possessions[game_id][key]) for key in ("baseline", "predicted")
@@ -210,6 +220,7 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
                 original_p = rows[-1]["baseline"]["prob_home"]
                 rows[-1]["market"] = {"prob_home": market}
                 rows[-1]["market_blend"] = {"prob_home": (1 - MARKET_WEIGHT) * original_p + MARKET_WEIGHT * market}
+                rows[-1]["model_on_market"] = {"prob_home": (1 - MARKET_WEIGHT) * market + MARKET_WEIGHT * original_p}
     if _utc(now) >= kickoff:
         _scorecard(root, schedule, archived)
         return 0
@@ -281,12 +292,16 @@ def _mean(values):
 
 def _market_scorecard(rows, completed):
     result = {}
-    for label in ("all", "balanced"):
+    for label in ("all", "balanced", "balanced_disagreement"):
         considered = {row["game_id"] for row in rows if "market_snapshot_utc" in row
-                      and (label == "all" or is_balanced(row["baseline"]["prob_home"]))}
+                      and (label == "all" or is_balanced(row["baseline"]["prob_home"]))
+                      and (label != "balanced_disagreement" or (
+                          "market" in row and (row["baseline"]["prob_home"] - .5)
+                          * (row["market"]["prob_home"] - .5) < 0))}
         available = {row["game_id"] for row in rows if row["game_id"] in considered and "market" in row}
         final = [(row, home, away) for row, home, away in completed if row["game_id"] in available]
         comparable = [(row, home, away) for row, home, away in final if home != away]
+        reverse = [entry for entry in comparable if "model_on_market" in entry[0]]
         result[label] = {
             "forecast_games": len(considered),
             "market_available": len(available),
@@ -296,6 +311,11 @@ def _market_scorecard(rows, completed):
             **{name: _winner_metrics(comparable, key, count_picks=True) for name, key in (
                 ("baseline", "baseline"), ("market", "market"), ("blend", "market_blend"),
             )},
+            "model_on_market_comparison": {
+                "completed_paired_games": len(reverse),
+                "market": _winner_metrics(reverse, "market", count_picks=True),
+                "candidate": _winner_metrics(reverse, "model_on_market", count_picks=True),
+            },
         }
     return result
 
@@ -321,7 +341,8 @@ def _scorecard(root, schedule, rows, *, actual_possessions=None):
         "winner": {"baseline": _winner_metrics(completed, "baseline"),
                    "candidate": _winner_metrics(completed, "candidate_drives")},
         "points": {"baseline": _points_metrics(completed, "baseline"),
-                   "candidate": _points_metrics(completed, "candidate_points")},
+                   "candidate": _points_metrics(completed, "candidate_points"),
+                   "paired": paired_scorecard(completed)},
     }
     qb_rows = [item for item in completed if "candidate_qb" in item[0]]
     qb_rated = [item for item in qb_rows if item[0]["candidate_qb"]["rated_sides"] == 2]
@@ -336,6 +357,17 @@ def _scorecard(root, schedule, rows, *, actual_possessions=None):
             "candidate": _winner_metrics(qb_rated, "candidate_qb"),
         },
     }
+    chart_pairs = [entry for entry in qb_rows if entry[0].get("qb_scenarios", {}).get("chart_sides", 0)]
+    scores["quarterback"]["lineup_scenarios"] = {}
+    for label in ("with_chart", "starter_disagreement"):
+        cohort = [entry for entry in chart_pairs
+                  if label == "with_chart" or entry[0]["qb_scenarios"]["chart_change"]]
+        scores["quarterback"]["lineup_scenarios"][label] = {
+            "completed_paired_games": len(cohort),
+            **{name: _winner_metrics(cohort, key, count_picks=True) for name, key in (
+                ("baseline", "baseline"), ("previous_qb", "candidate_qb"), ("scenarios", "qb_scenarios"),
+            )},
+        }
     balanced_rows = [entry for entry in completed if "balanced" in entry[0]]
     scores["balanced"] = {}
     for label in ("all", "disagree"):
