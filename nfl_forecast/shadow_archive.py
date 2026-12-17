@@ -15,6 +15,11 @@ EASTERN = ZoneInfo("America/New_York")
 DIRECTORY = Path("public/experiments/shadow-v1")
 LOG_EPSILON = 1e-15
 NORMAL_80 = NormalDist().inv_cdf(0.9)
+BALANCED_LIMIT = 0.55 + 1e-10
+
+
+def is_balanced(p_home):
+    return 0 <= p_home <= 1 and max(p_home, 1 - p_home) <= BALANCED_LIMIT
 
 
 def _schedule(source):
@@ -107,7 +112,7 @@ def _point_fields(values):
 
 
 def record(root, source, season, week, forecasts, points, drives, *, qb=None, possessions=None,
-           now=None, provenance=None):
+           balanced=None, now=None, provenance=None):
     """Freeze paired forecasts once, then score the archive using this schedule."""
     source = Path(source)
     schedule = _schedule(source)
@@ -126,6 +131,9 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
         raise ValueError("The QB experiment must cover the entire schedule")
     if possessions and set(possessions) != set(target):
         raise ValueError("The possessions experiment must cover the entire schedule")
+    if balanced and set(balanced) != {game_id for game_id, row in baseline.items()
+                                     if is_balanced(float(row["prob_home"]))}:
+        raise ValueError("The balanced experiment must cover all and only qualifying games")
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
     rows = []
     for game_id, game in sorted(target.items()):
@@ -158,6 +166,14 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
             rows[-1]["possessions"] = {
                 key: _number(possessions[game_id][key]) for key in ("baseline", "predicted")
             }
+        if balanced and game_id in balanced:
+            candidate = balanced[game_id]
+            elo, situational = (_number(row[f"prob_home_{model}"], probability=True)
+                                for model in ("elo", "situational"))
+            rows[-1]["balanced"] = {"disagree": (elo - 0.5) * (situational - 0.5) < 0,
+                                     "nearest_game_ids": candidate["nearest_game_ids"]}
+            for name in ("models_only", "similar_games"):
+                rows[-1][f"balanced_{name}"] = {"prob_home": _number(candidate[name], probability=True)}
     if _utc(now) >= kickoff:
         _scorecard(root, schedule, archived)
         return 0
@@ -173,7 +189,7 @@ def refresh(root, source, *, actual_possessions=None):
     _scorecard(root, _schedule(source), rows, actual_possessions=actual_possessions)
 
 
-def _winner_metrics(games, model):
+def _winner_metrics(games, model, *, count_picks=False):
     errors = []
     losses = []
     hits = []
@@ -183,9 +199,12 @@ def _winner_metrics(games, model):
         log_p = min(1 - LOG_EPSILON, max(LOG_EPSILON, p))
         errors.append((p - truth) ** 2)
         losses.append(-truth * math.log(log_p) - (1 - truth) * math.log1p(-log_p))
-        if truth != 0.5:
+        if truth != 0.5 and (p != 0.5 or not count_picks):
             hits.append(int((p >= 0.5) == truth))
-    return {"brier": _mean(errors), "log_loss": _mean(losses), "accuracy": _mean(hits)}
+    metrics = {"brier": _mean(errors), "log_loss": _mean(losses), "accuracy": _mean(hits)}
+    if count_picks:
+        metrics.update(correct=sum(hits), picked=len(hits))
+    return metrics
 
 
 def _points_metrics(games, model):
@@ -260,6 +279,20 @@ def _scorecard(root, schedule, rows, *, actual_possessions=None):
             "candidate": _winner_metrics(qb_rated, "candidate_qb"),
         },
     }
+    balanced_rows = [entry for entry in completed if "balanced" in entry[0]]
+    scores["balanced"] = {}
+    for label in ("all", "disagree"):
+        cohort = [entry for entry in balanced_rows if label == "all" or entry[0]["balanced"]["disagree"]]
+        archived_count = sum("balanced" in row and (label == "all" or row["balanced"]["disagree"])
+                             for row in rows)
+        scores["balanced"][label] = {
+            "forecast_games": archived_count,
+            "completed_games": len(cohort),
+            **{name: _winner_metrics(cohort, key, count_picks=True) for name, key in (
+                ("baseline", "baseline"), ("models_only", "balanced_models_only"),
+                ("similar_games", "balanced_similar_games"),
+            )},
+        }
     path = Path(root) / DIRECTORY / "scorecard.json"
     previous_counts = {}
     if path.exists():
