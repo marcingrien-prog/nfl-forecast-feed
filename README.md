@@ -40,3 +40,5 @@ Plik `editorial_context.json` jest listą krótkich, ręcznie zweryfikowanych in
 
 Trafiony typ to zwycięstwo drużyny z prawdopodobieństwem powyżej 50%. Remis i prognoza dokładnie 50% są wyłączane z odsetka trafionych typów. Brier obejmuje wszystkie rozliczone spotkania i używa 0,5 jako wyniku dla remisu. MAE opisuje przeciętną różnicę między prognozowaną liczbą punktów i wynikiem na drużynę.
 
+Raport rozlicza również składowe Elo i model sytuacyjny, jeśli obie lub jedna były dostępne przy zapisie prognozy. Podsumowanie skuteczności składowych porównuje mecze, w których obie wskazały faworyta, a mecz zakończył się bez remisu. Osobny licznik obejmuje rozbieżne typy obu modeli. Pierwsze 16 rekordów uzupełniono z przypiętej rewizji feedu opublikowanej przed kolejką. Zachowano oryginalną prognozę aplikacji.
+
