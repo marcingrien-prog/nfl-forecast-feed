@@ -13,6 +13,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from .__main__ import ROOT, RAW
+from .kickoff import kickoff_utc
 from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
 
@@ -159,6 +160,7 @@ def run(source):
         preweek = {"cutoff": f"after_{season}_regular_season_before_week_{week}", "home": profile(game["home_team"], team), "away": profile(game["away_team"], team)}
         output.append({
             "game_id": game["game_id"], "season": season, "week": week, "game_type": game["game_type"], "gameday": game["gameday"],
+            "kickoff_utc": kickoff_utc(game),
             "home_team": game["home_team"], "away_team": game["away_team"], "prob_home": p, "prob_away": 1 - p,
             "prob_home_elo": p_elo, "home_points": float(points[0]), "away_points": float(points[1]),
             "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])),
