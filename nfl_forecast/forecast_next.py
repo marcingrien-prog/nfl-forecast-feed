@@ -15,6 +15,7 @@ from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
 from .elo_tuned import probability, ratings_before
 from .game_analysis import build as build_analysis
+from .kickoff import kickoff_utc
 
 
 def blend_weight(end):
@@ -112,6 +113,7 @@ def main():
         preweek = {"cutoff": f"before_{season}_week_{week}", "home": profile(g["home_team"]), "away": profile(g["away_team"])}
         output.append({"game_id": g["game_id"], "season": season, "week": week, "gameday": g["gameday"], "home_team": g["home_team"], "away_team": g["away_team"], "prob_home": p, "prob_away": 1 - p, "prob_home_elo": p_elo, "prob_home_situational": p_model, "blend_weight_situational": weight, "home_points": float(points[0]), "away_points": float(points[1]), "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])), "home_points_80_high": float(points[0] + 1.2815515655446004 * sigmas[0]), "away_points_80_low": max(0, float(points[1] - 1.2815515655446004 * sigmas[1])), "away_points_80_high": float(points[1] + 1.2815515655446004 * sigmas[1]), "preweek_context": json.dumps(preweek, separators=(",", ":")), "source_sha256": manifest["sha256"], "source_retrieved_utc": manifest["retrieved_utc"]})
         output[-1]["analysis"] = json.dumps(analysis, ensure_ascii=False, separators=(",", ":"))
+        output[-1]["kickoff_utc"] = kickoff_utc(g)
     folder = ROOT / "data" / "forecasts"
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"week-{season}-{week}-{manifest['sha256'][:16]}.csv"
