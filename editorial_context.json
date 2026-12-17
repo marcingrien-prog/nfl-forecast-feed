@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "games": {
+    "2026_15_SF_LAC": [
+      {
+        "text": "Chargers powierzyli wybór zagrywek Shane’owi Dayowi, który objął funkcję tymczasowego koordynatora ofensywy.",
+        "source_label": "Los Angeles Chargers · komunikat klubu",
+        "source_url": "https://www.chargers.com/news/mike-mcdaniel-offensive-coordinator-shane-day",
+        "published_utc": "2026-12-08T14:55:00Z",
+        "verified_utc": "2026-12-17T04:56:09Z"
+      },
+      {
+        "text": "W pierwszym meczu z Dayem w tej roli ofensywa Chargers zdobyła przyłożenia w trzech pierwszych posiadaniach przeciwko Raiders. Warto obserwować, czy przeciwko 49ers również sprawnie rozpocznie mecz.",
+        "source_label": "Los Angeles Chargers · relacja z meczu",
+        "source_url": "https://www.chargers.com/news/game-recap-justin-herbert-raiders-week-14",
+        "published_utc": "2026-12-14T00:10:00Z",
+        "verified_utc": "2026-12-17T04:56:09Z"
+      }
+    ]
+  }
+}
+
