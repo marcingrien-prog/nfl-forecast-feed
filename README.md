@@ -36,6 +36,12 @@ Sekcja `market` porównuje główny model, prawdopodobieństwa rynkowe i mieszan
 
 Porównanie pokazuje pokrycie danych i ocenia trzy warianty na tej samej grupie zakończonych, rozstrzygniętych meczów. Zakresy obejmują całą kolejkę i mecze wyrównane według głównego modelu. Brak jednej strony rynku lub niepoprawne wartości wyłączają mecz z oceny obu wariantów rynkowych. Wpisy powstają tylko przy pierwszym zapisie kolejki przed jej pierwszym meczem. Dane widoczne w aplikacji pochodzą nadal z niezależnego modelu.
 
+Dodatkowy wariant `model_on_market` używa 75% rynku i 25% modelu. W scorecardzie porównujemy go z samym rynkiem na tych samych meczach, także w wyrównanych spotkaniach z rozbieżnym faworytem. Obie wagi są stałe na potrzeby testu i nie korzystają z dopasowania na historycznych kursach o nieznanym czasie kwotowania.
+
+Archiwum QB może też zapisać osobną prognozę używającą datowanej hierarchii nflverse. Przy rozbieżności QB1 z poprzednim starterem używa stałych wag 63%, 29% i 8% dla scenariuszy z QB1, poprzednim starterem i neutralną korektą. Wagi zaokrąglono z historycznego pilota identyfikacji starterów i zamrożono przed oceną nowych spotkań. Jeśli źródło jest niedostępne, pozostałe eksperymenty działają według dotychczasowych zasad. Scorecard zestawia warianty na wspólnych meczach z hierarchią i osobno przy różnicy między wskazaniami startera.
+
+Sekcja `points.paired` rozlicza błąd sumy i różnicy punktów oraz liczy dokładne wyniki po zaokrągleniu. Decyzję o zmianie modelu punktów opieramy przede wszystkim na MAE na drużynę, CRPS i pokryciu przedziałów, z weryfikacją sumy i różnicy. Jeden dobry tydzień ani liczba trafionych wyników co do punktu nie wystarczają do zastąpienia głównej prognozy.
+
 `quarterback` w scorecardzie ocenia wyłącznie sparowane prognozy zapisane razem z korektą i osobno pokazuje wyniki, gdy oceniono obu starterów. Starsze kolejki pozostają w archiwum bez korekty. Przy braku oceny zawodnika nie korygujemy szans przez jego stronę boiska. Korekta nie zmienia głównej prognozy ani plików używanych przez aplikację.
 
 `public/experiments/shadow-v1/forecasts.jsonl` zawiera pierwszy zapis porównawczy dla każdego meczu. Prognozy obu wariantów i wartości odniesienia zapisujemy razem przed pierwszym zaplanowanym kickoffem kolejki. Po odcięciu kolejka bez zapisu nie trafia do badania. Źródła i rewizję kodu można odtworzyć po zapisanych identyfikatorach. Ewentualna zmiana algorytmu porównania powinna rozpocząć osobną serię wyników.
