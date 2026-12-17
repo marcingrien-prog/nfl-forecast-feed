@@ -2,8 +2,8 @@
   "schema_version": 2,
   "season": 2026,
   "week": 15,
-  "source_sha256": "276b5ee0859ab55c3089f90d3f5f3052151c203398e68dea27b2bcf80cf87db4",
-  "source_retrieved_utc": "2026-12-17T05:13:33.992541+00:00",
+  "source_sha256": "0fcfc283c476780f65c8548be59d11b14f05d56b470ce2cdad08305feff365b1",
+  "source_retrieved_utc": "2026-12-17T06:19:28.823926+00:00",
   "games": [
     {
       "game_id": "2026_15_SF_LAC",
