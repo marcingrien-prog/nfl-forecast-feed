@@ -22,6 +22,7 @@ jobs:
       - name: Download nflverse and calculate forecasts
         run: python -m nfl_forecast.cloud_update
       - name: Publish only derived JSON
+        id: publish_feed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,6 +38,18 @@ jobs:
           git add public/experiments/shadow-v1
           if ! git diff --cached --quiet; then
             git commit -m "Update NFL shadow forecast experiment"
+            git push
+          fi
+      - name: Update the app performance report
+        if: ${{ !cancelled() && steps.publish_feed.outcome == 'success' }}
+        run: |
+          python -m nfl_forecast.performance
+          git add public/performance.json
+          if test -f public/performance/forecasts.jsonl; then
+            git add public/performance/forecasts.jsonl
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Update NFL forecast performance"
             git push
           fi
 
