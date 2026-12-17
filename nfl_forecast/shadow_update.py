@@ -1,4 +1,4 @@
-"""Compare two experimental forecasts alongside the published Android feed."""
+"""Compare experimental forecasts alongside the published Android feed."""
 
 import csv
 import hashlib
@@ -6,7 +6,9 @@ import json
 import os
 from pathlib import Path
 
-from . import shadow_archive, shadow_drives, shadow_points
+import polars as pl
+
+from . import shadow_archive, shadow_drives, shadow_points, shadow_possessions, shadow_qb
 from .__main__ import ROOT
 
 
@@ -22,7 +24,17 @@ def run(root=ROOT, *, now=None):
     if Path(source_name).name != source_name:
         raise ValueError("Invalid schedule snapshot name")
     source = root / "data" / "raw" / source_name
-    shadow_archive.refresh(root, source)
+    pbp_dir = root / "data" / "archive" / "pbp"
+    _, _, recorded = shadow_archive._archive(root)
+    actual_possessions = {}
+    for season in sorted({row["season"] for row in recorded if "possessions" in row}):
+        path = pbp_dir / f"play_by_play_{season}.parquet"
+        if path.is_file():
+            try:
+                actual_possessions.update(shadow_possessions.actual_counts(path))
+            except (OSError, pl.exceptions.PolarsError) as error:
+                print(f"Shadow possessions: results unavailable for {season} ({type(error).__name__})")
+    shadow_archive.refresh(root, source, actual_possessions=actual_possessions)
     if not status["forecast_published"] or status.get("forecast_game_type") != "REG":
         print("Shadow v1: no regular-season round in this run")
         return
@@ -46,6 +58,17 @@ def run(root=ROOT, *, now=None):
 
     points = shadow_points.predict(source, season, week, games, history)
     drives = shadow_drives.predict(source, season, week, games, history)
+    try:
+        qb = shadow_qb.predict(root, source, season, week, games, history,
+                              now=shadow_archive._utc(now))
+    except (OSError, pl.exceptions.PolarsError) as error:
+        print(f"Shadow QB: data unavailable ({type(error).__name__})")
+        qb = {}
+    try:
+        possessions = shadow_possessions.predict(source, season, week, pbp_dir=pbp_dir)
+    except (OSError, pl.exceptions.PolarsError, shadow_possessions.DataUnavailable) as error:
+        print(f"Shadow possessions: data unavailable ({type(error).__name__})")
+        possessions = {}
     manifest_path = root / "data" / "archive" / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     provenance = {
@@ -58,8 +81,12 @@ def run(root=ROOT, *, now=None):
                                if asset["tag"] == "pbp" and asset.get("sha256")},
         "training_predictions_sha256": hashlib.sha256(history_path.read_bytes()).hexdigest(),
     }
+    if qb:
+        provenance["qb_model"] = shadow_qb.MODEL_ID
+    if possessions:
+        provenance["possessions_model"] = shadow_possessions.MODEL_ID
     count = shadow_archive.record(root, source, season, week, games, points, drives,
-                                  now=now, provenance=provenance)
+                                  qb=qb, possessions=possessions, now=now, provenance=provenance)
     print(f"Shadow v1: archived {count} games for {season} week {week}")
 
 
