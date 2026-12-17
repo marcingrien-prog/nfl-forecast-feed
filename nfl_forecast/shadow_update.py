@@ -95,6 +95,7 @@ def run(root=ROOT, *, now=None):
         provenance["balanced_model"] = shadow_balanced.MODEL_ID
     count = shadow_archive.record(root, source, season, week, games, points, drives,
                                   qb=qb, possessions=possessions, balanced=balanced,
+                                  market_snapshot_utc=published.get("source_retrieved_utc"),
                                   now=now, provenance=provenance)
     print(f"Shadow v1: archived {count} games for {season} week {week}")
 
