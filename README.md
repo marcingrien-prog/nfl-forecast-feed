@@ -34,3 +34,9 @@ Prognozy REG mogą zawierać obiekt `analysis` w tym samym rekordzie co prognoza
 
 Plik `editorial_context.json` jest listą krótkich, ręcznie zweryfikowanych informacji. Każdy wpis podaje źródło, datę publikacji i datę weryfikacji. Wpisy dołącza się tylko po dacie weryfikacji i przed kickoffem. Żaden wpis nie jest wejściem modelu. Starsze aplikacje ignorują opcjonalne pole `analysis`.
 
+## Skuteczność prognoz
+
+`public/performance.json` udostępnia rozliczenia pojedynczych meczów oraz podsumowania obejmujące całą próbę i poszczególne sezony. Archiwum w `public/performance/forecasts.jsonl` zachowuje pierwszy zapis danej kolejki sezonu regularnego sprzed pierwszego kickoffu. Początkowa próbka obejmuje prognozy głównego modelu zachowane wcześniej w archiwum eksperymentu. Archiwalne backtesty nie są publikowane w tym raporcie.
+
+Trafiony typ to zwycięstwo drużyny z prawdopodobieństwem powyżej 50%. Remis i prognoza dokładnie 50% są wyłączane z odsetka trafionych typów. Brier obejmuje wszystkie rozliczone spotkania i używa 0,5 jako wyniku dla remisu. MAE opisuje przeciętną różnicę między prognozowaną liczbą punktów i wynikiem na drużynę.
+
