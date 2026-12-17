@@ -26,6 +26,8 @@ def main():
             game["blend_weight_situational"] = float(r["blend_weight_situational"])
         if r.get("preweek_context"):
             game["preweek_context"] = json.loads(r["preweek_context"])
+        if r.get("analysis"):
+            game["analysis"] = json.loads(r["analysis"])
         games.append(game)
     payload = {"schema_version": 2 if all("preweek_context" in game for game in games) else 1, "season": int(rows[0]["season"]), "week": int(rows[0]["week"]), "source_sha256": rows[0]["source_sha256"], "source_retrieved_utc": rows[0]["source_retrieved_utc"], "games": games}
     assets = ROOT / "android" / "app" / "src" / "main" / "assets"
