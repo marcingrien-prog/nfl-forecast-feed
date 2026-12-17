@@ -16,6 +16,7 @@ DIRECTORY = Path("public/experiments/shadow-v1")
 LOG_EPSILON = 1e-15
 NORMAL_80 = NormalDist().inv_cdf(0.9)
 BALANCED_LIMIT = 0.55 + 1e-10
+MARKET_WEIGHT = 0.25
 
 
 def is_balanced(p_home):
@@ -111,8 +112,35 @@ def _point_fields(values):
     return result
 
 
+def _market_probability(game):
+    implied = []
+    for side in ("home", "away"):
+        try:
+            price = float(game.get(f"{side}_moneyline") or "")
+        except ValueError:
+            return None
+        if not math.isfinite(price) or abs(price) < 100:
+            return None
+        implied.append(100 / (100 + price) if price > 0 else -price / (100 - price))
+    home, away = implied
+    return home / (home + away)
+
+
+def _market_snapshot(value, recorded_at):
+    # This is the time we obtained the schedule, not the bookmaker's quote time.
+    if not value:
+        return None
+    try:
+        snapshot = datetime.fromisoformat(value)
+    except ValueError:
+        return None
+    if snapshot.utcoffset() is None or snapshot > recorded_at:
+        return None
+    return snapshot.astimezone(timezone.utc).isoformat()
+
+
 def record(root, source, season, week, forecasts, points, drives, *, qb=None, possessions=None,
-           balanced=None, now=None, provenance=None):
+           balanced=None, market_snapshot_utc=None, now=None, provenance=None):
     """Freeze paired forecasts once, then score the archive using this schedule."""
     source = Path(source)
     schedule = _schedule(source)
@@ -135,6 +163,7 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
                                      if is_balanced(float(row["prob_home"]))}:
         raise ValueError("The balanced experiment must cover all and only qualifying games")
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    market_snapshot = _market_snapshot(market_snapshot_utc, recorded_at)
     rows = []
     for game_id, game in sorted(target.items()):
         row = baseline[game_id]
@@ -174,6 +203,13 @@ def record(root, source, season, week, forecasts, points, drives, *, qb=None, po
                                      "nearest_game_ids": candidate["nearest_game_ids"]}
             for name in ("models_only", "similar_games"):
                 rows[-1][f"balanced_{name}"] = {"prob_home": _number(candidate[name], probability=True)}
+        if market_snapshot is not None:
+            rows[-1]["market_snapshot_utc"] = market_snapshot
+            market = _market_probability(game)
+            if market is not None:
+                original_p = rows[-1]["baseline"]["prob_home"]
+                rows[-1]["market"] = {"prob_home": market}
+                rows[-1]["market_blend"] = {"prob_home": (1 - MARKET_WEIGHT) * original_p + MARKET_WEIGHT * market}
     if _utc(now) >= kickoff:
         _scorecard(root, schedule, archived)
         return 0
@@ -241,6 +277,27 @@ def _points_metrics(games, model):
 
 def _mean(values):
     return math.fsum(values) / len(values) if values else None
+
+
+def _market_scorecard(rows, completed):
+    result = {}
+    for label in ("all", "balanced"):
+        considered = {row["game_id"] for row in rows if "market_snapshot_utc" in row
+                      and (label == "all" or is_balanced(row["baseline"]["prob_home"]))}
+        available = {row["game_id"] for row in rows if row["game_id"] in considered and "market" in row}
+        final = [(row, home, away) for row, home, away in completed if row["game_id"] in available]
+        comparable = [(row, home, away) for row, home, away in final if home != away]
+        result[label] = {
+            "forecast_games": len(considered),
+            "market_available": len(available),
+            "market_missing": len(considered - available),
+            "completed_paired_games": len(comparable),
+            "ties_excluded": len(final) - len(comparable),
+            **{name: _winner_metrics(comparable, key, count_picks=True) for name, key in (
+                ("baseline", "baseline"), ("market", "market"), ("blend", "market_blend"),
+            )},
+        }
+    return result
 
 
 def _scorecard(root, schedule, rows, *, actual_possessions=None):
@@ -311,5 +368,6 @@ def _scorecard(root, schedule, rows, *, actual_possessions=None):
                                 for row in possession_rows]),
         "actual_by_game": paired,
     }
+    scores["market"] = _market_scorecard(rows, completed)
     _write(path, (_json(scores) + "\n").encode("utf-8"))
 
