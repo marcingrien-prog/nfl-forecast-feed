@@ -8,7 +8,7 @@ from pathlib import Path
 
 import polars as pl
 
-from . import shadow_archive, shadow_balanced, shadow_drives, shadow_points, shadow_possessions, shadow_qb
+from . import shadow_archive, shadow_balanced, shadow_drives, shadow_points, shadow_possessions, shadow_qb, shadow_qb_scenarios
 from .__main__ import ROOT
 
 
@@ -65,6 +65,14 @@ def run(root=ROOT, *, now=None):
         print(f"Shadow QB: data unavailable ({type(error).__name__})")
         qb = {}
     try:
+        qb_scenarios, chart_metadata = shadow_qb_scenarios.predict(
+            root, source, season, week, games, history, now=shadow_archive._utc(now),
+            download=os.getenv("GITHUB_ACTIONS") == "true",
+        ) if qb else ({}, {})
+    except (OSError, ValueError, pl.exceptions.PolarsError) as error:
+        print(f"Shadow QB scenarios: lineup data unavailable ({type(error).__name__})")
+        qb_scenarios, chart_metadata = {}, {}
+    try:
         possessions = shadow_possessions.predict(source, season, week, pbp_dir=pbp_dir)
     except (OSError, pl.exceptions.PolarsError, shadow_possessions.DataUnavailable) as error:
         print(f"Shadow possessions: data unavailable ({type(error).__name__})")
@@ -89,12 +97,14 @@ def run(root=ROOT, *, now=None):
     }
     if qb:
         provenance["qb_model"] = shadow_qb.MODEL_ID
+    if qb_scenarios:
+        provenance["qb_chart"] = chart_metadata
     if possessions:
         provenance["possessions_model"] = shadow_possessions.MODEL_ID
     if balanced:
         provenance["balanced_model"] = shadow_balanced.MODEL_ID
     count = shadow_archive.record(root, source, season, week, games, points, drives,
-                                  qb=qb, possessions=possessions, balanced=balanced,
+                                  qb=qb, qb_scenarios=qb_scenarios, possessions=possessions, balanced=balanced,
                                   market_snapshot_utc=published.get("source_retrieved_utc"),
                                   now=now, provenance=provenance)
     print(f"Shadow v1: archived {count} games for {season} week {week}")
