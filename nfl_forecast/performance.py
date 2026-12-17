@@ -12,6 +12,8 @@ from .__main__ import ROOT
 
 ARCHIVE = Path("public/performance/forecasts.jsonl")
 REPORT = Path("public/performance.json")
+COMPONENT_SEED = Path("performance_components_seed.json")
+COMPONENTS = {"elo": "prob_home_elo", "situational": "prob_home_situational"}
 
 
 def _read_archive(path):
@@ -36,6 +38,46 @@ def _winner(home, away):
     return "home" if home > away else "away" if away > home else None
 
 
+def _components(game):
+    return {model: shadow_archive._number(game[key], probability=True)
+            for model, key in COMPONENTS.items() if game.get(key) is not None}
+
+
+def _component_result(components, scores):
+    actual = _winner(scores["home_score"], scores["away_score"]) if scores else None
+    result = {}
+    for model, probability in components.items():
+        pick = _winner(probability, 1 - probability)
+        if not scores:
+            status = "pending"
+        elif actual is None:
+            status = "tie"
+        elif pick is None:
+            status = "no_pick"
+        else:
+            status = "hit" if pick == actual else "miss"
+        result[model] = {"prob_home": probability, "pick": pick, "status": status}
+    return result
+
+
+def _enrich_archived_components(root, records):
+    path = root / COMPONENT_SEED
+    if not path.exists():
+        return
+    seed = json.loads(path.read_text(encoding="utf-8-sig"))
+    committed = datetime.fromisoformat(seed["source_committed_utc"])
+    for record in records:
+        entry = seed["games"].get(record["game_id"])
+        if (not entry or "components" in record
+                or seed["source_sha256"] != record["source_sha256"]
+                or entry["prob_home"] != record["baseline"]["prob_home"]
+                or committed >= datetime.fromisoformat(record["week_first_kickoff_utc"])):
+            continue
+        record["components"] = {name: shadow_archive._number(entry[name], probability=True)
+                                for name in COMPONENTS}
+        record["components_source_commit"] = seed["source_commit"]
+
+
 def _match(record, schedule):
     baseline = record["baseline"]
     home, away = record["home_team"], record["away_team"]
@@ -58,12 +100,33 @@ def _match(record, schedule):
         else:
             status = "hit" if predicted == actual else "miss"
         scores = {"home_score": home_score, "away_score": away_score}
-    return {
+    result = {
         "game_id": record["game_id"], "season": record["season"], "week": record["week"],
         "game_date": schedule["gameday"] if schedule else None,
         "home_team": home, "away_team": away, "recorded_utc": record["recorded_utc"],
         "prob_home": p, **_points(baseline), "status": status, **scores,
     }
+    if record.get("components"):
+        result["components"] = _component_result(record["components"], scores)
+    return result
+
+
+def _component_summary(matches):
+    summary = dict.fromkeys(("comparable", "elo_hits", "situational_hits", "disagreements",
+                             "elo_disagreement_hits", "situational_disagreement_hits"), 0)
+    for game in matches:
+        components = game.get("components", {})
+        elo, situational = (components.get(name, {}) for name in COMPONENTS)
+        if any(model.get("status") not in {"hit", "miss"} for model in (elo, situational)):
+            continue
+        summary["comparable"] += 1
+        summary["elo_hits"] += int(elo["status"] == "hit")
+        summary["situational_hits"] += int(situational["status"] == "hit")
+        if elo["pick"] != situational["pick"]:
+            summary["disagreements"] += 1
+            summary["elo_disagreement_hits"] += int(elo["status"] == "hit")
+            summary["situational_disagreement_hits"] += int(situational["status"] == "hit")
+    return summary
 
 
 def _summary(matches):
@@ -83,6 +146,7 @@ def _summary(matches):
         "accuracy": counts["hit"] / picked if picked else None,
         "brier": math.fsum(brier) / len(brier) if brier else None,
         "point_mae": math.fsum(errors) / len(errors) if errors else None,
+        "component_comparison": _component_summary(matches),
     }
 
 
@@ -113,14 +177,19 @@ def update(root, source, forecast=None, *, now=None):
                 game = games[game_id]
                 if (game["home_team"], game["away_team"]) != (row["home_team"], row["away_team"]):
                     raise ValueError(f"Forecast team order differs from schedule for {game_id}")
-                records.append({
+                record = {
                     "game_id": game_id, "season": season, "week": week,
                     "home_team": row["home_team"], "away_team": row["away_team"],
                     "recorded_utc": captured.isoformat(), "week_first_kickoff_utc": cutoff.isoformat(),
                     "source_sha256": forecast["source_sha256"],
                     "baseline": {"prob_home": shadow_archive._number(game["prob_home"], probability=True),
                                  **_points(game)},
-                })
+                }
+                components = _components(game)
+                if components:
+                    record["components"] = components
+                records.append(record)
+    _enrich_archived_components(root, records)
     if records:
         content = "".join(shadow_archive._json(record) + "\n" for record in records)
         shadow_archive._write(root / ARCHIVE, content.encode("utf-8"))
