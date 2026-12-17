@@ -106,7 +106,8 @@ def _point_fields(values):
     return result
 
 
-def record(root, source, season, week, forecasts, points, drives, *, now=None, provenance=None):
+def record(root, source, season, week, forecasts, points, drives, *, qb=None, possessions=None,
+           now=None, provenance=None):
     """Freeze paired forecasts once, then score the archive using this schedule."""
     source = Path(source)
     schedule = _schedule(source)
@@ -121,6 +122,10 @@ def record(root, source, season, week, forecasts, points, drives, *, now=None, p
     if (len(baseline) != len(forecasts) or set(baseline) != set(target)
             or set(points) != set(target) or set(drives) != set(target)):
         raise ValueError("Every scheduled game must have exactly one paired forecast")
+    if qb and set(qb) != set(target):
+        raise ValueError("The QB experiment must cover the entire schedule")
+    if possessions and set(possessions) != set(target):
+        raise ValueError("The possessions experiment must cover the entire schedule")
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
     rows = []
     for game_id, game in sorted(target.items()):
@@ -141,6 +146,18 @@ def record(root, source, season, week, forecasts, points, drives, *, now=None, p
         })
         if provenance is not None:
             rows[-1]["provenance"] = provenance
+        if qb:
+            candidate = qb[game_id]
+            rated = candidate["rated_sides"]
+            if rated not in (0, 1, 2):
+                raise ValueError(f"Invalid number of rated sides for {game_id}")
+            rows[-1]["candidate_qb"] = {
+                "prob_home": _number(candidate["prob_home"], probability=True), "rated_sides": rated,
+            }
+        if possessions:
+            rows[-1]["possessions"] = {
+                key: _number(possessions[game_id][key]) for key in ("baseline", "predicted")
+            }
     if _utc(now) >= kickoff:
         _scorecard(root, schedule, archived)
         return 0
@@ -150,10 +167,10 @@ def record(root, source, season, week, forecasts, points, drives, *, now=None, p
     return len(rows)
 
 
-def refresh(root, source):
+def refresh(root, source, *, actual_possessions=None):
     """Update paired metrics after more results arrive, including after REG ends."""
     _, _, rows = _archive(root)
-    _scorecard(root, _schedule(source), rows)
+    _scorecard(root, _schedule(source), rows, actual_possessions=actual_possessions)
 
 
 def _winner_metrics(games, model):
@@ -207,7 +224,7 @@ def _mean(values):
     return math.fsum(values) / len(values) if values else None
 
 
-def _scorecard(root, schedule, rows):
+def _scorecard(root, schedule, rows, *, actual_possessions=None):
     completed = []
     unmatchable = []
     for row in rows:
@@ -230,5 +247,36 @@ def _scorecard(root, schedule, rows):
         "points": {"baseline": _points_metrics(completed, "baseline"),
                    "candidate": _points_metrics(completed, "candidate_points")},
     }
-    _write(Path(root) / DIRECTORY / "scorecard.json", (_json(scores) + "\n").encode("utf-8"))
+    qb_rows = [item for item in completed if "candidate_qb" in item[0]]
+    qb_rated = [item for item in qb_rows if item[0]["candidate_qb"]["rated_sides"] == 2]
+    scores["quarterback"] = {
+        "forecast_games": sum("candidate_qb" in row for row in rows),
+        "completed_games": len(qb_rows),
+        "baseline": _winner_metrics(qb_rows, "baseline"),
+        "candidate": _winner_metrics(qb_rows, "candidate_qb"),
+        "both_sides_rated": {
+            "completed_games": len(qb_rated),
+            "baseline": _winner_metrics(qb_rated, "baseline"),
+            "candidate": _winner_metrics(qb_rated, "candidate_qb"),
+        },
+    }
+    path = Path(root) / DIRECTORY / "scorecard.json"
+    previous_counts = {}
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        previous_counts = previous.get("possessions", {}).get("actual_by_game", {})
+    counts = {**previous_counts, **(actual_possessions or {})}
+    possession_rows = [row for row, _, _ in completed
+                       if "possessions" in row and row["game_id"] in counts]
+    paired = {row["game_id"]: _number(counts[row["game_id"]]) for row in possession_rows}
+    scores["possessions"] = {
+        "forecast_games": sum("possessions" in row for row in rows),
+        "completed_games_with_pbp": len(paired),
+        "baseline_mae": _mean([abs(row["possessions"]["baseline"] - paired[row["game_id"]])
+                               for row in possession_rows]),
+        "candidate_mae": _mean([abs(row["possessions"]["predicted"] - paired[row["game_id"]])
+                                for row in possession_rows]),
+        "actual_by_game": paired,
+    }
+    _write(path, (_json(scores) + "\n").encode("utf-8"))
 
