@@ -28,3 +28,9 @@ Po publikacji `public/forecast.json` workflow uruchamia dwa warianty badawcze. W
 
 `public/experiments/shadow-v1/scorecard.json` ocenia pary po pojawieniu się wyników w harmonogramie. MAE opisuje błąd punktów na drużynę, CRPS ocenia rozkłady normalne, a osobne metryki opisują pokrycie i szerokość przedziałów 80%. Brier i log loss oceniają prawdopodobieństwa, a odsetek poprawnych typów uwzględnia mecze rozstrzygnięte. Porównanie ma sens na wspólnych meczach i po zebraniu kilku pełnych kolejek. Gdy nie ma jeszcze rozegranych spotkań z zapisaną prognozą, wynik porównania pozostaje pusty.
 
+## Analiza przedmeczowa
+
+Prognozy REG mogą zawierać obiekt `analysis` w tym samym rekordzie co prognoza meczu. Uzasadnienie generuje kod na podstawie ratingów Elo i wpływu grup cech na składową sytuacyjną przy ustalonym Elo i średnich profilach jako punkcie odniesienia. Pole `watch` opisuje zestawienie ataku z obroną, gdy próbka z wcześniejszych tygodni jest wystarczająca. Ten opis nie jest oddzielną prognozą przebiegu meczu.
+
+Plik `editorial_context.json` jest listą krótkich, ręcznie zweryfikowanych informacji. Każdy wpis podaje źródło, datę publikacji i datę weryfikacji. Wpisy dołącza się tylko po dacie weryfikacji i przed kickoffem. Żaden wpis nie jest wejściem modelu. Starsze aplikacje ignorują opcjonalne pole `analysis`.
+
