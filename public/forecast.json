@@ -170,7 +170,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "SF",
+        "allplays": "SF",
+        "passes": "SF",
+        "series": "SF"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -323,7 +331,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "SEA",
+        "allplays": "SEA",
+        "passes": "SEA",
+        "series": "SEA"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -476,7 +492,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "BUF",
+        "allplays": "BUF",
+        "passes": "BUF",
+        "series": "BUF"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -629,7 +653,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "CIN",
+        "allplays": "CIN",
+        "passes": "CIN",
+        "series": "CIN"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -782,7 +814,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "GB",
+        "allplays": "GB",
+        "passes": "GB",
+        "series": "GB"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -935,7 +975,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "JAX",
+        "allplays": "JAX",
+        "passes": "JAX",
+        "series": "JAX"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1088,7 +1136,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "NYG",
+        "allplays": "CLE",
+        "passes": "CLE",
+        "series": "CLE"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -1241,7 +1297,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "PIT",
+        "allplays": "PIT",
+        "passes": "PIT",
+        "series": "BAL"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -1394,7 +1458,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "TB",
+        "allplays": "TB",
+        "passes": "TB",
+        "series": "TB"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -1547,7 +1619,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "TEN",
+        "allplays": "TEN",
+        "passes": "TEN",
+        "series": "IND"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -1700,7 +1780,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "WAS",
+        "allplays": "WAS",
+        "passes": "WAS",
+        "series": "WAS"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -1853,7 +1941,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "NYJ",
+        "allplays": "NYJ",
+        "passes": "ARI",
+        "series": "NYJ"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -2006,7 +2102,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "LA",
+        "allplays": "LA",
+        "passes": "LA",
+        "series": "LA"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -2159,7 +2263,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "DEN",
+        "allplays": "DEN",
+        "passes": "DEN",
+        "series": "DEN"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -2312,7 +2424,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "MIN",
+        "allplays": "DET",
+        "passes": "DET",
+        "series": "DET"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -2465,7 +2585,15 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ]
+      ],
+      "splot_signals_v1": {
+        "points": "KC",
+        "allplays": "KC",
+        "passes": "KC",
+        "series": "KC"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
     }
   ]
 }
