@@ -1,7 +1,6 @@
 """Rebuild the next-week JSON on a free scheduled public GitHub runner."""
 import csv
 import json
-import shutil
 import subprocess
 import sys
 from collections import defaultdict
@@ -48,7 +47,16 @@ def main():
         command("nfl_forecast.forecast_next" if forecast_type == "REG" else "nfl_forecast.forecast_postseason")
         command("nfl_forecast.export_android")
         exported = ROOT / "data" / "forecasts" / f"import-{season}-{week}.json"
-        shutil.copyfile(exported, public / "forecast.json")
+        payload = json.loads(exported.read_text(encoding="utf-8"))
+        if forecast_type == "REG":
+            try:
+                from .pregame import prepare_scenarios
+                prepare_scenarios(payload, source, ROOT)
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                print("Skipping optional QB scenarios")
+        (public / "forecast.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     status = {"checked_utc": datetime.now(timezone.utc).isoformat(), "source_file": source.name,
               "upcoming_games_with_known_teams": len(upcoming), "forecast_game_type": forecast_type,
               "forecast_published": bool(upcoming)}
