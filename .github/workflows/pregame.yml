@@ -1,0 +1,48 @@
+name: Refresh pregame snapshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pregame.yml']
+  schedule:
+    - cron: '9,29,49 * * 1,9-12 *'
+permissions:
+  contents: write
+concurrency:
+  group: forecast-update
+  cancel-in-progress: false
+jobs:
+  snapshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check pregame windows
+        id: windows
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from nfl_forecast.pregame import stage, dt, now
+          feed=json.loads(Path('public/forecast.json').read_text())
+          p=Path('public/intel/archive.json')
+          log=json.loads(p.read_text()) if p.exists() else {}
+          due=os.environ['GITHUB_EVENT_NAME']!='schedule'
+          for g in feed['games']:
+              if not g.get('kickoff_utc') or g.get('game_type','REG')!='REG': continue
+              key=stage(dt(g['kickoff_utc']),now())
+              if key and not any(r['stage']==key for r in log.get(g['game_id'],[])): due=True
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('due='+str(due).lower(),file=f)
+          PY
+      - name: Fetch current lineup and preserve new stages
+        if: steps.windows.outputs.due == 'true'
+        run: |
+          python -m pip install 'polars>=1,<2'
+          python -m nfl_forecast.pregame
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/intel public/forecast.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive timed NFL pregame evidence"
+            git push
+          fi
