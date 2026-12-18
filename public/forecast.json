@@ -157,7 +157,20 @@
             "published_utc": "2026-12-14T00:10:00Z"
           }
         ]
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-18T01:15:00+00:00",
+          "prob_home": 0.15191244339103177,
+          "home_points": 15.868378278380476,
+          "away_points": 30.018611971987124,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -297,7 +310,20 @@
         "profile_delta_home_pp": -2.3861891314058075,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak PHI zdoła ograniczyć długie trzecie próby. Przed kolejką PHI notowało 42,6% udanych zagrań na pierwszej i drugiej próbie, a obrona SEA pozwalała rywalom na 43,8% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-19T22:00:00+00:00",
+          "prob_home": 0.21263360724884353,
+          "home_points": 16.97429029367101,
+          "away_points": 27.995432549113342,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -437,7 +463,20 @@
         "profile_delta_home_pp": -0.20781979765797975,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CHI zdoła ograniczyć długie trzecie próby. Przed kolejką CHI notowało 50,4% udanych zagrań na pierwszej i drugiej próbie, a obrona BUF pozwalała rywalom na 50,7% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T01:20:00+00:00",
+          "prob_home": 0.5962352505332285,
+          "home_points": 24.757372561869996,
+          "away_points": 21.712940065244307,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -577,7 +616,20 @@
         "profile_delta_home_pp": -1.872418279650263,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CAR zdoła ograniczyć długie trzecie próby. Przed kolejką CAR notowało 50,6% udanych zagrań na pierwszej i drugiej próbie, a obrona CIN pozwalała rywalom na 49,3% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.41725403190484006,
+          "home_points": 22.497289498736325,
+          "away_points": 25.789237811637886,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -717,7 +769,20 @@
         "profile_delta_home_pp": 1.8006150680499007,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak MIA zdoła ograniczyć długie trzecie próby. Przed kolejką MIA notowało 38,8% udanych zagrań na pierwszej i drugiej próbie, a obrona GB pozwalała rywalom na 50,8% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.8369690046868115,
+          "home_points": 28.230363889759886,
+          "away_points": 16.119315091849394,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -857,7 +922,20 @@
         "profile_delta_home_pp": -2.169035685798456,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak HOU zdoła ograniczyć długie trzecie próby. Przed kolejką HOU notowało 47,3% udanych zagrań na pierwszej i drugiej próbie, a obrona JAX pozwalała rywalom na 45,5% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.3919590320003084,
+          "home_points": 21.000654649977534,
+          "away_points": 24.724613409815248,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -997,7 +1075,20 @@
         "profile_delta_home_pp": -1.9922278761372956,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CLE zdoła ograniczyć długie trzecie próby. Przed kolejką CLE notowało 49,1% udanych zagrań na pierwszej i drugiej próbie, a obrona NYG pozwalała rywalom na 47,8% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.5143858495722717,
+          "home_points": 21.379586959977914,
+          "away_points": 22.461563704227782,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -1137,7 +1228,20 @@
         "profile_delta_home_pp": -1.5665924066561778,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak BAL zdoła ograniczyć długie trzecie próby. Przed kolejką BAL notowało 52,3% udanych zagrań na pierwszej i drugiej próbie, a obrona PIT pozwalała rywalom na 48,6% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.7177971617390014,
+          "home_points": 24.729494174744715,
+          "away_points": 18.6496403710358,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -1277,7 +1381,20 @@
         "profile_delta_home_pp": 0.99340046051193,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NO zdoła ograniczyć długie trzecie próby. Przed kolejką NO notowało 44,7% udanych zagrań na pierwszej i drugiej próbie, a obrona TB pozwalała rywalom na 47,9% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.715498757349786,
+          "home_points": 25.144430404439046,
+          "away_points": 18.253944962714275,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -1417,7 +1534,20 @@
         "profile_delta_home_pp": -3.1020664322976823,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak TEN zdoła ograniczyć długie trzecie próby. Przed kolejką TEN notowało 47,9% udanych zagrań na pierwszej i drugiej próbie, a obrona IND pozwalała rywalom na 49,1% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.40545193655028816,
+          "home_points": 19.294181795373664,
+          "away_points": 23.97901156003673,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -1557,7 +1687,20 @@
         "profile_delta_home_pp": 0.6103894245226431,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak ATL zdoła ograniczyć długie trzecie próby. Przed kolejką ATL notowało 48,2% udanych zagrań na pierwszej i drugiej próbie, a obrona WAS pozwalała rywalom na 48,8% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.6840105883987395,
+          "home_points": 24.34180817356971,
+          "away_points": 18.6888424230301,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -1697,7 +1840,20 @@
         "profile_delta_home_pp": -1.459632650867181,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NYJ zdoła ograniczyć długie trzecie próby. Przed kolejką NYJ notowało 53,8% udanych zagrań na pierwszej i drugiej próbie, a obrona ARI pozwalała rywalom na 49,8% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T21:05:00+00:00",
+          "prob_home": 0.5036243628227595,
+          "home_points": 23.27969656211279,
+          "away_points": 23.31775635691545,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -1837,7 +1993,20 @@
         "profile_delta_home_pp": -0.7382880318944853,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DAL zdoła ograniczyć długie trzecie próby. Przed kolejką DAL notowało 52,5% udanych zagrań na pierwszej i drugiej próbie, a obrona LA pozwalała rywalom na 49,5% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "prob_home": 0.7292813704070992,
+          "home_points": 27.483171820190584,
+          "away_points": 19.78925438981728,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -1977,7 +2146,20 @@
         "profile_delta_home_pp": -0.14147866741584572,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak LV zdoła ograniczyć długie trzecie próby. Przed kolejką LV notowało 44,8% udanych zagrań na pierwszej i drugiej próbie, a obrona DEN pozwalała rywalom na 43,6% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "prob_home": 0.251831661308772,
+          "home_points": 17.332156197092186,
+          "away_points": 25.653441415002597,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -2117,7 +2299,20 @@
         "profile_delta_home_pp": -1.2485990734538943,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DET zdoła ograniczyć długie trzecie próby. Przed kolejką DET notowało 56,5% udanych zagrań na pierwszej i drugiej próbie, a obrona MIN pozwalała rywalom na 44,5% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-21T01:20:00+00:00",
+          "prob_home": 0.5448143784560899,
+          "home_points": 22.95230906730095,
+          "away_points": 22.05733466976139,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -2257,7 +2452,20 @@
         "profile_delta_home_pp": 0.42647445317905847,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NE zdoła ograniczyć długie trzecie próby. Przed kolejką NE notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona KC pozwalała rywalom na 47,1% w tych samych sytuacjach."
-      }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+          "kickoff_utc": "2026-12-22T01:15:00+00:00",
+          "prob_home": 0.6290233172354945,
+          "home_points": 26.03529332377863,
+          "away_points": 21.240324923070183,
+          "changes": [],
+          "origin": "public/performance/forecasts.jsonl",
+          "qb": {}
+        }
+      ]
     }
   ]
 }
