@@ -1,0 +1,242 @@
+{
+  "2026_15_ATL_WAS": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.6840105883987395,
+      "home_points": 24.34180817356971,
+      "away_points": 18.6888424230301,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_BAL_PIT": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.7177971617390014,
+      "home_points": 24.729494174744715,
+      "away_points": 18.6496403710358,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_CHI_BUF": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T01:20:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.5962352505332285,
+      "home_points": 24.757372561869996,
+      "away_points": 21.712940065244307,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_CIN_CAR": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.41725403190484006,
+      "home_points": 22.497289498736325,
+      "away_points": 25.789237811637886,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_CLE_NYG": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.5143858495722717,
+      "home_points": 21.379586959977914,
+      "away_points": 22.461563704227782,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_DAL_LA": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.7292813704070992,
+      "home_points": 27.483171820190584,
+      "away_points": 19.78925438981728,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_DEN_LV": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.251831661308772,
+      "home_points": 17.332156197092186,
+      "away_points": 25.653441415002597,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_DET_MIN": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-21T01:20:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.5448143784560899,
+      "home_points": 22.95230906730095,
+      "away_points": 22.05733466976139,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_IND_TEN": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.40545193655028816,
+      "home_points": 19.294181795373664,
+      "away_points": 23.97901156003673,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_JAX_HOU": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.3919590320003084,
+      "home_points": 21.000654649977534,
+      "away_points": 24.724613409815248,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_MIA_GB": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.8369690046868115,
+      "home_points": 28.230363889759886,
+      "away_points": 16.119315091849394,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_NE_KC": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-22T01:15:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.6290233172354945,
+      "home_points": 26.03529332377863,
+      "away_points": 21.240324923070183,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_NO_TB": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.715498757349786,
+      "home_points": 25.144430404439046,
+      "away_points": 18.253944962714275,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_NYJ_ARI": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-20T21:05:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.5036243628227595,
+      "home_points": 23.27969656211279,
+      "away_points": 23.31775635691545,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_SEA_PHI": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-19T22:00:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.21263360724884353,
+      "home_points": 16.97429029367101,
+      "away_points": 27.995432549113342,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ],
+  "2026_15_SF_LAC": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
+      "kickoff_utc": "2026-12-18T01:15:00+00:00",
+      "source_sha256": "f3a06c4ccca9165ff63bf00ff7e9fba3a370e04fb3bea65e7e21514007c2fda5",
+      "chart_sha256": null,
+      "prob_home": 0.15191244339103177,
+      "home_points": 15.868378278380476,
+      "away_points": 30.018611971987124,
+      "rosters": {},
+      "changes": [],
+      "origin": "public/performance/forecasts.jsonl"
+    }
+  ]
+}
