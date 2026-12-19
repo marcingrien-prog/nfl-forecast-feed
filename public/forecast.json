@@ -327,6 +327,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_SEA_PHI",
+        "v1": "SEA",
+        "v4": "SEA",
+        "v5": "SEA",
+        "v6": "SEA",
+        "v7": "SEA",
+        "v8": "SEA",
+        "v12": "SEA"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -352,17 +362,7 @@
             "home": "Joe Milton III"
           }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_SEA_PHI",
-        "v1": "SEA",
-        "v4": "SEA",
-        "v5": "SEA",
-        "v6": "SEA",
-        "v7": "SEA",
-        "v8": "SEA",
-        "v12": "SEA"
-      }
+      ]
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -511,6 +511,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_CHI_BUF",
+        "v1": "BUF",
+        "v4": "BUF",
+        "v5": "BUF",
+        "v6": "BUF",
+        "v7": "BUF",
+        "v8": "BUF",
+        "v12": "BUF"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -523,17 +533,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_CHI_BUF",
-        "v1": "BUF",
-        "v4": "BUF",
-        "v5": "BUF",
-        "v6": "BUF",
-        "v7": "BUF",
-        "v8": "BUF",
-        "v12": "BUF"
-      }
+      ]
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -682,6 +682,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_CIN_CAR",
+        "v1": "CIN",
+        "v4": "CIN",
+        "v5": "CIN",
+        "v6": "CIN",
+        "v7": "CIN",
+        "v8": "CIN",
+        "v12": "CIN"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -693,18 +703,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385594+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.41725403190484006,
+          "home_points": 22.497289498736325,
+          "away_points": 25.789237811637886,
+          "changes": [],
+          "qb": {
+            "away": "Joe Burrow",
+            "home": "Bryce Young"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_CIN_CAR",
-        "v1": "CIN",
-        "v4": "CIN",
-        "v5": "CIN",
-        "v6": "CIN",
-        "v7": "CIN",
-        "v8": "CIN",
-        "v12": "CIN"
-      }
+      ]
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -853,6 +866,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_MIA_GB",
+        "v1": "GB",
+        "v4": "GB",
+        "v5": "GB",
+        "v6": "GB",
+        "v7": "GB",
+        "v8": "GB",
+        "v12": "GB"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -864,18 +887,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385643+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.8369690046868115,
+          "home_points": 28.230363889759886,
+          "away_points": 16.119315091849394,
+          "changes": [],
+          "qb": {
+            "away": "Kyle McCord",
+            "home": "Jordan Love"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_MIA_GB",
-        "v1": "GB",
-        "v4": "GB",
-        "v5": "GB",
-        "v6": "GB",
-        "v7": "GB",
-        "v8": "GB",
-        "v12": "GB"
-      }
+      ]
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -1024,6 +1050,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_JAX_HOU",
+        "v1": "JAX",
+        "v4": "JAX",
+        "v5": "JAX",
+        "v6": "JAX",
+        "v7": "JAX",
+        "v8": "JAX",
+        "v12": "JAX"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1035,18 +1071,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385664+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.3919590320003084,
+          "home_points": 21.000654649977534,
+          "away_points": 24.724613409815248,
+          "changes": [],
+          "qb": {
+            "away": "Trevor Lawrence",
+            "home": "C.J. Stroud"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_JAX_HOU",
-        "v1": "JAX",
-        "v4": "JAX",
-        "v5": "JAX",
-        "v6": "JAX",
-        "v7": "JAX",
-        "v8": "JAX",
-        "v12": "JAX"
-      }
+      ]
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1195,6 +1234,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_CLE_NYG",
+        "v1": "CLE",
+        "v4": "CLE",
+        "v5": "NYG",
+        "v6": "NYG",
+        "v7": "NYG",
+        "v8": "CLE",
+        "v12": "NYG"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1206,18 +1255,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385679+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.5143858495722717,
+          "home_points": 21.379586959977914,
+          "away_points": 22.461563704227782,
+          "changes": [],
+          "qb": {
+            "away": "Shedeur Sanders",
+            "home": "J.J. McCarthy"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_CLE_NYG",
-        "v1": "CLE",
-        "v4": "CLE",
-        "v5": "NYG",
-        "v6": "NYG",
-        "v7": "NYG",
-        "v8": "CLE",
-        "v12": "NYG"
-      }
+      ]
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -1366,6 +1418,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_BAL_PIT",
+        "v1": "BAL",
+        "v4": "PIT",
+        "v5": "PIT",
+        "v6": "PIT",
+        "v7": "PIT",
+        "v8": "PIT",
+        "v12": "PIT"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1377,18 +1439,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385691+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.7177971617390014,
+          "home_points": 24.729494174744715,
+          "away_points": 18.6496403710358,
+          "changes": [],
+          "qb": {
+            "away": "Jacoby Brissett",
+            "home": "Mason Rudolph"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_BAL_PIT",
-        "v1": "BAL",
-        "v4": "PIT",
-        "v5": "PIT",
-        "v6": "PIT",
-        "v7": "PIT",
-        "v8": "PIT",
-        "v12": "PIT"
-      }
+      ]
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -1537,6 +1602,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_NO_TB",
+        "v1": "TB",
+        "v4": "TB",
+        "v5": "TB",
+        "v6": "TB",
+        "v7": "TB",
+        "v8": "TB",
+        "v12": "TB"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1548,18 +1623,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385704+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.715498757349786,
+          "home_points": 25.144430404439046,
+          "away_points": 18.253944962714275,
+          "changes": [],
+          "qb": {
+            "away": "Tyler Shough",
+            "home": "Baker Mayfield"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_NO_TB",
-        "v1": "TB",
-        "v4": "TB",
-        "v5": "TB",
-        "v6": "TB",
-        "v7": "TB",
-        "v8": "TB",
-        "v12": "TB"
-      }
+      ]
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -1708,6 +1786,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_IND_TEN",
+        "v1": "IND",
+        "v4": "IND",
+        "v5": "IND",
+        "v6": "IND",
+        "v7": "IND",
+        "v8": "IND",
+        "v12": "IND"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1719,18 +1807,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385715+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.40545193655028816,
+          "home_points": 19.294181795373664,
+          "away_points": 23.97901156003673,
+          "changes": [],
+          "qb": {
+            "away": "Anthony Richardson Sr.",
+            "home": "Cam Ward"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_IND_TEN",
-        "v1": "IND",
-        "v4": "IND",
-        "v5": "IND",
-        "v6": "IND",
-        "v7": "IND",
-        "v8": "IND",
-        "v12": "IND"
-      }
+      ]
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -1879,6 +1970,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_ATL_WAS",
+        "v1": "WAS",
+        "v4": "WAS",
+        "v5": "WAS",
+        "v6": "WAS",
+        "v7": "WAS",
+        "v8": "WAS",
+        "v12": "WAS"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -1890,18 +1991,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T19:44:31.385727+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.6840105883987395,
+          "home_points": 24.34180817356971,
+          "away_points": 18.6888424230301,
+          "changes": [],
+          "qb": {
+            "away": "Andy Dalton",
+            "home": "Jayden Daniels"
+          }
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_ATL_WAS",
-        "v1": "WAS",
-        "v4": "WAS",
-        "v5": "WAS",
-        "v6": "WAS",
-        "v7": "WAS",
-        "v8": "WAS",
-        "v12": "WAS"
-      }
+      ]
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -2050,6 +2154,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_NYJ_ARI",
+        "v1": "NYJ",
+        "v4": "NYJ",
+        "v5": "ARI",
+        "v6": "ARI",
+        "v7": "NYJ",
+        "v8": "ARI",
+        "v12": "ARI"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -2062,17 +2176,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_NYJ_ARI",
-        "v1": "NYJ",
-        "v4": "NYJ",
-        "v5": "ARI",
-        "v6": "ARI",
-        "v7": "NYJ",
-        "v8": "ARI",
-        "v12": "ARI"
-      }
+      ]
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -2221,6 +2325,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_DAL_LA",
+        "v1": "LA",
+        "v4": "LA",
+        "v5": "LA",
+        "v6": "LA",
+        "v7": "LA",
+        "v8": "LA",
+        "v12": "LA"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -2233,17 +2347,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_DAL_LA",
-        "v1": "LA",
-        "v4": "LA",
-        "v5": "LA",
-        "v6": "LA",
-        "v7": "LA",
-        "v8": "LA",
-        "v12": "LA"
-      }
+      ]
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -2392,6 +2496,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_DEN_LV",
+        "v1": "DEN",
+        "v4": "DEN",
+        "v5": "DEN",
+        "v6": "DEN",
+        "v7": "DEN",
+        "v8": "DEN",
+        "v12": "DEN"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -2404,17 +2518,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_DEN_LV",
-        "v1": "DEN",
-        "v4": "DEN",
-        "v5": "DEN",
-        "v6": "DEN",
-        "v7": "DEN",
-        "v8": "DEN",
-        "v12": "DEN"
-      }
+      ]
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -2563,6 +2667,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_DET_MIN",
+        "v1": "DET",
+        "v4": "DET",
+        "v5": "MIN",
+        "v6": "MIN",
+        "v7": "MIN",
+        "v8": "MIN",
+        "v12": "MIN"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -2575,17 +2689,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_DET_MIN",
-        "v1": "DET",
-        "v4": "DET",
-        "v5": "MIN",
-        "v6": "MIN",
-        "v7": "MIN",
-        "v8": "MIN",
-        "v12": "MIN"
-      }
+      ]
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -2734,6 +2838,16 @@
       },
       "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
       "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
+      "splot_seven_v1": {
+        "game_id": "2026_15_NE_KC",
+        "v1": "KC",
+        "v4": "KC",
+        "v5": "KC",
+        "v6": "KC",
+        "v7": "KC",
+        "v8": "KC",
+        "v12": "KC"
+      },
       "intel_history": [
         {
           "stage": "opening",
@@ -2746,17 +2860,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_seven_v1": {
-        "game_id": "2026_15_NE_KC",
-        "v1": "KC",
-        "v4": "KC",
-        "v5": "KC",
-        "v6": "KC",
-        "v7": "KC",
-        "v8": "KC",
-        "v12": "KC"
-      }
+      ]
     }
   ]
 }
