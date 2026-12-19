@@ -2175,6 +2175,19 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T22:34:20.742204+00:00",
+          "kickoff_utc": "2026-12-20T21:05:00+00:00",
+          "prob_home": 0.5036243628227595,
+          "home_points": 23.27969656211279,
+          "away_points": 23.31775635691545,
+          "changes": [],
+          "qb": {
+            "away": "Geno Smith",
+            "home": "Kedon Slovis"
+          }
         }
       ]
     },
@@ -2346,6 +2359,19 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T22:34:20.742269+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "prob_home": 0.7292813704070992,
+          "home_points": 27.483171820190584,
+          "away_points": 19.78925438981728,
+          "changes": [],
+          "qb": {
+            "away": "Dak Prescott",
+            "home": "Matthew Stafford"
+          }
         }
       ]
     },
@@ -2517,6 +2543,19 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T22:34:20.742291+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "prob_home": 0.251831661308772,
+          "home_points": 17.332156197092186,
+          "away_points": 25.653441415002597,
+          "changes": [],
+          "qb": {
+            "away": "Bo Nix",
+            "home": "Fernando Mendoza"
+          }
         }
       ]
     },
