@@ -1,5 +1,22 @@
 {
-  "results": [],
-  "summary": [],
+  "results": [
+    {
+      "game_id": "2026_15_SF_LAC",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.02307739045703343
+    }
+  ],
+  "summary": [
+    {
+      "stage": "opening",
+      "model": "prob_home",
+      "n": 1,
+      "hits": 1,
+      "decided": 1,
+      "brier": 0.02307739045703343
+    }
+  ],
   "paired": []
 }

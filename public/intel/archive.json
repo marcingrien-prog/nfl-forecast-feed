@@ -222,6 +222,77 @@
       "rosters": {},
       "changes": [],
       "origin": "public/performance/forecasts.jsonl"
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-19T00:21:16.152078+00:00",
+      "kickoff_utc": "2026-12-19T22:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "36adfdefff69497b25c72b8b25524893ab8ec16b1089f68fe262194fddd84fb9",
+      "prob_home": 0.21263360724884353,
+      "home_points": 16.97429029367101,
+      "away_points": 27.995432549113342,
+      "rosters": {
+        "away": {
+          "at": "2026-12-18T17:01:21+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037821",
+              "name": "Charles Cross"
+            },
+            "LG": {
+              "id": "00-0034342",
+              "name": "Quenton Nelson"
+            },
+            "C": {
+              "id": "00-0039926",
+              "name": "Jalen Sundell"
+            },
+            "RG": {
+              "id": "00-0040639",
+              "name": "Grey Zabel"
+            },
+            "RT": {
+              "id": "00-0037812",
+              "name": "Abraham Lucas"
+            },
+            "QB": {
+              "id": "00-0034869",
+              "name": "Sam Darnold"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-18T17:01:21+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034429",
+              "name": "Jordan Mailata"
+            },
+            "LG": {
+              "id": "00-0037002",
+              "name": "Landon Dickerson"
+            },
+            "C": {
+              "id": "00-0040587",
+              "name": "Drew Kendall"
+            },
+            "RG": {
+              "id": "00-0039001",
+              "name": "Tyler Steen"
+            },
+            "RT": {
+              "id": "00-0041554",
+              "name": "Markel Bell"
+            },
+            "QB": {
+              "id": "00-0039398",
+              "name": "Joe Milton III"
+            }
+          }
+        }
+      },
+      "changes": []
     }
   ],
   "2026_15_SF_LAC": [

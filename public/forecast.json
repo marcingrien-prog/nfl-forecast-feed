@@ -158,6 +158,14 @@
           }
         ]
       },
+      "splot_signals_v1": {
+        "points": "SF",
+        "allplays": "SF",
+        "passes": "SF",
+        "series": "SF"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -170,15 +178,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "SF",
-        "allplays": "SF",
-        "passes": "SF",
-        "series": "SF"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -319,6 +319,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak PHI zdoła ograniczyć długie trzecie próby. Przed kolejką PHI notowało 42,6% udanych zagrań na pierwszej i drugiej próbie, a obrona SEA pozwalała rywalom na 43,8% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "SEA",
+        "allplays": "SEA",
+        "passes": "SEA",
+        "series": "SEA"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -330,16 +338,21 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-19T00:21:16.152078+00:00",
+          "kickoff_utc": "2026-12-19T22:00:00+00:00",
+          "prob_home": 0.21263360724884353,
+          "home_points": 16.97429029367101,
+          "away_points": 27.995432549113342,
+          "changes": [],
+          "qb": {
+            "away": "Sam Darnold",
+            "home": "Joe Milton III"
+          }
         }
-      ],
-      "splot_signals_v1": {
-        "points": "SEA",
-        "allplays": "SEA",
-        "passes": "SEA",
-        "series": "SEA"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -480,6 +493,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CHI zdoła ograniczyć długie trzecie próby. Przed kolejką CHI notowało 50,4% udanych zagrań na pierwszej i drugiej próbie, a obrona BUF pozwalała rywalom na 50,7% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "BUF",
+        "allplays": "BUF",
+        "passes": "BUF",
+        "series": "BUF"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -492,15 +513,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "BUF",
-        "allplays": "BUF",
-        "passes": "BUF",
-        "series": "BUF"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -641,6 +654,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CAR zdoła ograniczyć długie trzecie próby. Przed kolejką CAR notowało 50,6% udanych zagrań na pierwszej i drugiej próbie, a obrona CIN pozwalała rywalom na 49,3% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "CIN",
+        "allplays": "CIN",
+        "passes": "CIN",
+        "series": "CIN"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -653,15 +674,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "CIN",
-        "allplays": "CIN",
-        "passes": "CIN",
-        "series": "CIN"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_MIA_GB",
@@ -802,6 +815,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak MIA zdoła ograniczyć długie trzecie próby. Przed kolejką MIA notowało 38,8% udanych zagrań na pierwszej i drugiej próbie, a obrona GB pozwalała rywalom na 50,8% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "GB",
+        "allplays": "GB",
+        "passes": "GB",
+        "series": "GB"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -814,15 +835,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "GB",
-        "allplays": "GB",
-        "passes": "GB",
-        "series": "GB"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -963,6 +976,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak HOU zdoła ograniczyć długie trzecie próby. Przed kolejką HOU notowało 47,3% udanych zagrań na pierwszej i drugiej próbie, a obrona JAX pozwalała rywalom na 45,5% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "JAX",
+        "allplays": "JAX",
+        "passes": "JAX",
+        "series": "JAX"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -975,15 +996,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "JAX",
-        "allplays": "JAX",
-        "passes": "JAX",
-        "series": "JAX"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1124,6 +1137,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CLE zdoła ograniczyć długie trzecie próby. Przed kolejką CLE notowało 49,1% udanych zagrań na pierwszej i drugiej próbie, a obrona NYG pozwalała rywalom na 47,8% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "NYG",
+        "allplays": "CLE",
+        "passes": "CLE",
+        "series": "CLE"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1136,15 +1157,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "NYG",
-        "allplays": "CLE",
-        "passes": "CLE",
-        "series": "CLE"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_BAL_PIT",
@@ -1285,6 +1298,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak BAL zdoła ograniczyć długie trzecie próby. Przed kolejką BAL notowało 52,3% udanych zagrań na pierwszej i drugiej próbie, a obrona PIT pozwalała rywalom na 48,6% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "PIT",
+        "allplays": "PIT",
+        "passes": "PIT",
+        "series": "BAL"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1297,15 +1318,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "PIT",
-        "allplays": "PIT",
-        "passes": "PIT",
-        "series": "BAL"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_NO_TB",
@@ -1446,6 +1459,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NO zdoła ograniczyć długie trzecie próby. Przed kolejką NO notowało 44,7% udanych zagrań na pierwszej i drugiej próbie, a obrona TB pozwalała rywalom na 47,9% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "TB",
+        "allplays": "TB",
+        "passes": "TB",
+        "series": "TB"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1458,15 +1479,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "TB",
-        "allplays": "TB",
-        "passes": "TB",
-        "series": "TB"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -1607,6 +1620,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak TEN zdoła ograniczyć długie trzecie próby. Przed kolejką TEN notowało 47,9% udanych zagrań na pierwszej i drugiej próbie, a obrona IND pozwalała rywalom na 49,1% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "TEN",
+        "allplays": "TEN",
+        "passes": "TEN",
+        "series": "IND"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1619,15 +1640,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "TEN",
-        "allplays": "TEN",
-        "passes": "TEN",
-        "series": "IND"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -1768,6 +1781,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak ATL zdoła ograniczyć długie trzecie próby. Przed kolejką ATL notowało 48,2% udanych zagrań na pierwszej i drugiej próbie, a obrona WAS pozwalała rywalom na 48,8% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "WAS",
+        "allplays": "WAS",
+        "passes": "WAS",
+        "series": "WAS"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1780,15 +1801,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "WAS",
-        "allplays": "WAS",
-        "passes": "WAS",
-        "series": "WAS"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_NYJ_ARI",
@@ -1929,6 +1942,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NYJ zdoła ograniczyć długie trzecie próby. Przed kolejką NYJ notowało 53,8% udanych zagrań na pierwszej i drugiej próbie, a obrona ARI pozwalała rywalom na 49,8% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "NYJ",
+        "allplays": "NYJ",
+        "passes": "ARI",
+        "series": "NYJ"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -1941,15 +1962,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "NYJ",
-        "allplays": "NYJ",
-        "passes": "ARI",
-        "series": "NYJ"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -2090,6 +2103,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DAL zdoła ograniczyć długie trzecie próby. Przed kolejką DAL notowało 52,5% udanych zagrań na pierwszej i drugiej próbie, a obrona LA pozwalała rywalom na 49,5% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "LA",
+        "allplays": "LA",
+        "passes": "LA",
+        "series": "LA"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -2102,15 +2123,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "LA",
-        "allplays": "LA",
-        "passes": "LA",
-        "series": "LA"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -2251,6 +2264,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak LV zdoła ograniczyć długie trzecie próby. Przed kolejką LV notowało 44,8% udanych zagrań na pierwszej i drugiej próbie, a obrona DEN pozwalała rywalom na 43,6% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "DEN",
+        "allplays": "DEN",
+        "passes": "DEN",
+        "series": "DEN"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -2263,15 +2284,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "DEN",
-        "allplays": "DEN",
-        "passes": "DEN",
-        "series": "DEN"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -2412,6 +2425,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DET zdoła ograniczyć długie trzecie próby. Przed kolejką DET notowało 56,5% udanych zagrań na pierwszej i drugiej próbie, a obrona MIN pozwalała rywalom na 44,5% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "MIN",
+        "allplays": "DET",
+        "passes": "DET",
+        "series": "DET"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -2424,15 +2445,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "MIN",
-        "allplays": "DET",
-        "passes": "DET",
-        "series": "DET"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -2573,6 +2586,14 @@
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NE zdoła ograniczyć długie trzecie próby. Przed kolejką NE notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona KC pozwalała rywalom na 47,1% w tych samych sytuacjach."
       },
+      "splot_signals_v1": {
+        "points": "KC",
+        "allplays": "KC",
+        "passes": "KC",
+        "series": "KC"
+      },
+      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
+      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00",
       "intel_history": [
         {
           "stage": "opening",
@@ -2585,15 +2606,7 @@
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
         }
-      ],
-      "splot_signals_v1": {
-        "points": "KC",
-        "allplays": "KC",
-        "passes": "KC",
-        "series": "KC"
-      },
-      "splot_source_sha256": "49aee9e780c9c06f666a89e8eec80b2f68d4e82a3caa5f32bb0e37241f07bc4a",
-      "splot_source_utc": "2026-12-16T09:22:42.021400+00:00"
+      ]
     }
   ]
 }
