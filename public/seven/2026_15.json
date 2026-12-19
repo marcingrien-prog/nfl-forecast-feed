@@ -1,0 +1,152 @@
+{
+  "2026_15_SEA_PHI": {
+    "game_id": "2026_15_SEA_PHI",
+    "v1": "SEA",
+    "v4": "SEA",
+    "v5": "SEA",
+    "v6": "SEA",
+    "v7": "SEA",
+    "v8": "SEA",
+    "v12": "SEA"
+  },
+  "2026_15_CHI_BUF": {
+    "game_id": "2026_15_CHI_BUF",
+    "v1": "BUF",
+    "v4": "BUF",
+    "v5": "BUF",
+    "v6": "BUF",
+    "v7": "BUF",
+    "v8": "BUF",
+    "v12": "BUF"
+  },
+  "2026_15_CIN_CAR": {
+    "game_id": "2026_15_CIN_CAR",
+    "v1": "CIN",
+    "v4": "CIN",
+    "v5": "CIN",
+    "v6": "CIN",
+    "v7": "CIN",
+    "v8": "CIN",
+    "v12": "CIN"
+  },
+  "2026_15_MIA_GB": {
+    "game_id": "2026_15_MIA_GB",
+    "v1": "GB",
+    "v4": "GB",
+    "v5": "GB",
+    "v6": "GB",
+    "v7": "GB",
+    "v8": "GB",
+    "v12": "GB"
+  },
+  "2026_15_JAX_HOU": {
+    "game_id": "2026_15_JAX_HOU",
+    "v1": "JAX",
+    "v4": "JAX",
+    "v5": "JAX",
+    "v6": "JAX",
+    "v7": "JAX",
+    "v8": "JAX",
+    "v12": "JAX"
+  },
+  "2026_15_CLE_NYG": {
+    "game_id": "2026_15_CLE_NYG",
+    "v1": "CLE",
+    "v4": "CLE",
+    "v5": "NYG",
+    "v6": "NYG",
+    "v7": "NYG",
+    "v8": "CLE",
+    "v12": "NYG"
+  },
+  "2026_15_BAL_PIT": {
+    "game_id": "2026_15_BAL_PIT",
+    "v1": "BAL",
+    "v4": "PIT",
+    "v5": "PIT",
+    "v6": "PIT",
+    "v7": "PIT",
+    "v8": "PIT",
+    "v12": "PIT"
+  },
+  "2026_15_NO_TB": {
+    "game_id": "2026_15_NO_TB",
+    "v1": "TB",
+    "v4": "TB",
+    "v5": "TB",
+    "v6": "TB",
+    "v7": "TB",
+    "v8": "TB",
+    "v12": "TB"
+  },
+  "2026_15_IND_TEN": {
+    "game_id": "2026_15_IND_TEN",
+    "v1": "IND",
+    "v4": "IND",
+    "v5": "IND",
+    "v6": "IND",
+    "v7": "IND",
+    "v8": "IND",
+    "v12": "IND"
+  },
+  "2026_15_ATL_WAS": {
+    "game_id": "2026_15_ATL_WAS",
+    "v1": "WAS",
+    "v4": "WAS",
+    "v5": "WAS",
+    "v6": "WAS",
+    "v7": "WAS",
+    "v8": "WAS",
+    "v12": "WAS"
+  },
+  "2026_15_NYJ_ARI": {
+    "game_id": "2026_15_NYJ_ARI",
+    "v1": "NYJ",
+    "v4": "NYJ",
+    "v5": "ARI",
+    "v6": "ARI",
+    "v7": "NYJ",
+    "v8": "ARI",
+    "v12": "ARI"
+  },
+  "2026_15_DAL_LA": {
+    "game_id": "2026_15_DAL_LA",
+    "v1": "LA",
+    "v4": "LA",
+    "v5": "LA",
+    "v6": "LA",
+    "v7": "LA",
+    "v8": "LA",
+    "v12": "LA"
+  },
+  "2026_15_DEN_LV": {
+    "game_id": "2026_15_DEN_LV",
+    "v1": "DEN",
+    "v4": "DEN",
+    "v5": "DEN",
+    "v6": "DEN",
+    "v7": "DEN",
+    "v8": "DEN",
+    "v12": "DEN"
+  },
+  "2026_15_DET_MIN": {
+    "game_id": "2026_15_DET_MIN",
+    "v1": "DET",
+    "v4": "DET",
+    "v5": "MIN",
+    "v6": "MIN",
+    "v7": "MIN",
+    "v8": "MIN",
+    "v12": "MIN"
+  },
+  "2026_15_NE_KC": {
+    "game_id": "2026_15_NE_KC",
+    "v1": "KC",
+    "v4": "KC",
+    "v5": "KC",
+    "v6": "KC",
+    "v7": "KC",
+    "v8": "KC",
+    "v12": "KC"
+  }
+}

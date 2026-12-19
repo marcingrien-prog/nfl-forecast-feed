@@ -1,0 +1,28 @@
+name: Apply seven SPLOT votes
+on:
+  push:
+    branches: [main]
+    paths: ['public/seven/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: forecast-update
+  cancel-in-progress: false
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          python -m nfl_forecast.seven
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/forecast.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Attach verified SPLOT votes to upcoming fixtures"
+            git push
+          fi

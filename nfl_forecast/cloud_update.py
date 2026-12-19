@@ -56,6 +56,12 @@ def main():
                 import traceback
                 traceback.print_exc()
                 print("Skipping optional QB scenarios")
+        if forecast_type == "REG":
+            try:
+                from .seven import attach
+                attach(payload)
+            except (ValueError, KeyError, TypeError, OSError):
+                print("Skipping invalid optional SPLOT ballots")
         (public / "forecast.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     status = {"checked_utc": datetime.now(timezone.utc).isoformat(), "source_file": source.name,
               "upcoming_games_with_known_teams": len(upcoming), "forecast_game_type": forecast_type,
