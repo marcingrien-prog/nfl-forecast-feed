@@ -1,0 +1,279 @@
+{
+  "2026_15_ATL_WAS": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_ATL_WAS",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "ATL": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "WAS": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_BAL_PIT": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_BAL_PIT",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "BAL": {
+        "coverage": true,
+        "defense": [
+          "Trey Hendrickson",
+          "Nate Wiggins"
+        ],
+        "line": [],
+        "qb": []
+      },
+      "PIT": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_CIN_CAR": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_CIN_CAR",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "CAR": {
+        "coverage": true,
+        "defense": [
+          "Devin Lloyd"
+        ],
+        "line": [],
+        "qb": []
+      },
+      "CIN": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_CLE_NYG": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_CLE_NYG",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "CLE": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "NYG": {
+        "coverage": true,
+        "defense": [],
+        "line": [
+          "Francis Mauigoa"
+        ],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_DAL_LA": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_DAL_LA",
+    "kickoff_utc": "2026-12-20T21:25:00+00:00",
+    "teams": {
+      "DAL": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "LA": {
+        "coverage": true,
+        "defense": [
+          "Josh Wallace"
+        ],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_DEN_LV": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_DEN_LV",
+    "kickoff_utc": "2026-12-20T21:25:00+00:00",
+    "teams": {
+      "DEN": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "LV": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_DET_MIN": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_DET_MIN",
+    "kickoff_utc": "2026-12-21T01:20:00+00:00",
+    "teams": {
+      "DET": {
+        "coverage": true,
+        "defense": [],
+        "line": [
+          "Blake Miller"
+        ],
+        "notice": {
+          "kickoff_utc": "2026-12-21T01:20:00+00:00",
+          "kind": "line",
+          "published": "2026-12-16T21:55:00Z",
+          "text": "Klub wykluczył obu podstawowych graczy na pozycjach LT i RT. Nie zagrają Penei Sewell i Blake Miller.",
+          "url": "https://www.detroitlions.com/news/notebook-lions-weighing-tackle-options-ahead-of-sunday-at-minnesota-borom-hubbard-beachum"
+        },
+        "qb": []
+      },
+      "MIN": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_IND_TEN": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_IND_TEN",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "IND": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "TEN": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_JAX_HOU": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_JAX_HOU",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "HOU": {
+        "coverage": true,
+        "defense": [],
+        "line": [
+          "Ed Ingram"
+        ],
+        "qb": []
+      },
+      "JAX": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": [
+          "Trevor Lawrence (poprzedni QB) poza grą"
+        ]
+      }
+    }
+  },
+  "2026_15_MIA_GB": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_MIA_GB",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "GB": {
+        "coverage": true,
+        "defense": [
+          "Brandon Cisse"
+        ],
+        "line": [],
+        "qb": []
+      },
+      "MIA": {
+        "coverage": true,
+        "defense": [],
+        "depth": [
+          "Kyle McCord",
+          "Malik Willis"
+        ],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_NE_KC": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_NE_KC",
+    "kickoff_utc": "2026-12-22T01:15:00+00:00",
+    "teams": {
+      "KC": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "NE": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_NO_TB": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_NO_TB",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "teams": {
+      "NO": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": [
+          "Tyler Shough (QB z listy) poza grą"
+        ]
+      },
+      "TB": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_15_NYJ_ARI": {
+    "checked": "2026-12-20T09:39:53.196699+00:00",
+    "game_id": "2026_15_NYJ_ARI",
+    "kickoff_utc": "2026-12-20T21:05:00+00:00",
+    "teams": {
+      "ARI": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "NYJ": {
+        "coverage": true,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  }
+}
