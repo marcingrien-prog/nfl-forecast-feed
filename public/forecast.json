@@ -2727,6 +2727,19 @@
           "changes": [],
           "origin": "public/performance/forecasts.jsonl",
           "qb": {}
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-20T01:27:31.875885+00:00",
+          "kickoff_utc": "2026-12-21T01:20:00+00:00",
+          "prob_home": 0.5448143784560899,
+          "home_points": 22.95230906730095,
+          "away_points": 22.05733466976139,
+          "changes": [],
+          "qb": {
+            "away": "Jared Goff",
+            "home": "Kirk Cousins"
+          }
         }
       ]
     },

@@ -543,6 +543,77 @@
       "rosters": {},
       "changes": [],
       "origin": "public/performance/forecasts.jsonl"
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-20T01:27:31.875885+00:00",
+      "kickoff_utc": "2026-12-21T01:20:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "e9759bab3bdd90a9aeb3ebb2126f9d27fb76736a5a1982532908aa82a981e422",
+      "prob_home": 0.5448143784560899,
+      "home_points": 22.95230906730095,
+      "away_points": 22.05733466976139,
+      "rosters": {
+        "away": {
+          "at": "2026-12-19T17:01:18+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036905",
+              "name": "Larry Borom"
+            },
+            "LG": {
+              "id": "00-0039408",
+              "name": "Christian Mahogany"
+            },
+            "C": {
+              "id": "00-0038936",
+              "name": "Juice Scruggs"
+            },
+            "RG": {
+              "id": "00-0040728",
+              "name": "Tate Ratledge"
+            },
+            "RT": {
+              "id": "00-0029963",
+              "name": "Chris Hubbard"
+            },
+            "QB": {
+              "id": "00-0033106",
+              "name": "Jared Goff"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-19T17:01:18+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036616",
+              "name": "Christian Darrisaw"
+            },
+            "LG": {
+              "id": "00-0040500",
+              "name": "Joe Huber"
+            },
+            "C": {
+              "id": "00-0036347",
+              "name": "Blake Brandel"
+            },
+            "RG": {
+              "id": "00-0036483",
+              "name": "Will Fries"
+            },
+            "RT": {
+              "id": "00-0034158",
+              "name": "Brian O'Neill"
+            },
+            "QB": {
+              "id": "00-0029604",
+              "name": "Kirk Cousins"
+            }
+          }
+        }
+      },
+      "changes": []
     }
   ],
   "2026_15_IND_TEN": [
