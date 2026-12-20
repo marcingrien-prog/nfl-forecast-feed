@@ -716,6 +716,29 @@
             "away": "Joe Burrow",
             "home": "Bryce Young"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.278930+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.41725403190484006,
+          "home_points": 22.497289498736325,
+          "away_points": 25.789237811637886,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "CIN": 5,
+              "CAR": 6
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [],
+          "qb": {
+            "away": "Joe Burrow",
+            "home": "Bryce Young"
+          }
         }
       ]
     },
@@ -900,6 +923,36 @@
             "away": "Kyle McCord",
             "home": "Jordan Love"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.317285+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.8369690046868115,
+          "home_points": 28.230363889759886,
+          "away_points": 16.119315091849394,
+          "changes": [
+            {
+              "side": "away",
+              "role": "QB",
+              "before": "Kyle McCord",
+              "after": "Malik Willis"
+            }
+          ],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "MIA": 5,
+              "GB": 6
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [],
+          "qb": {
+            "away": "Malik Willis",
+            "home": "Jordan Love"
+          }
         }
       ]
     },
@@ -1080,6 +1133,47 @@
           "home_points": 21.000654649977534,
           "away_points": 24.724613409815248,
           "changes": [],
+          "qb": {
+            "away": "Trevor Lawrence",
+            "home": "C.J. Stroud"
+          }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.354900+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.3919590320003084,
+          "home_points": 21.000654649977534,
+          "away_points": 24.724613409815248,
+          "changes": [
+            {
+              "side": "home",
+              "role": "RG",
+              "before": "Febechi Nwaiwu",
+              "after": "Ed Ingram"
+            }
+          ],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "JAX": 7,
+              "HOU": 6
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [
+            {
+              "side": "away",
+              "role": "QB",
+              "name": "Trevor Lawrence"
+            },
+            {
+              "side": "home",
+              "role": "RG",
+              "name": "Ed Ingram"
+            }
+          ],
           "qb": {
             "away": "Trevor Lawrence",
             "home": "C.J. Stroud"
@@ -1268,6 +1362,42 @@
             "away": "Shedeur Sanders",
             "home": "J.J. McCarthy"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.392650+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.5143858495722717,
+          "home_points": 21.379586959977914,
+          "away_points": 22.461563704227782,
+          "changes": [
+            {
+              "side": "home",
+              "role": "RG",
+              "before": "Josh Sills",
+              "after": "Francis Mauigoa"
+            }
+          ],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "CLE": 7,
+              "NYG": 6
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [
+            {
+              "side": "home",
+              "role": "RG",
+              "name": "Francis Mauigoa"
+            }
+          ],
+          "qb": {
+            "away": "Shedeur Sanders",
+            "home": "J.J. McCarthy"
+          }
         }
       ]
     },
@@ -1448,6 +1578,29 @@
           "home_points": 24.729494174744715,
           "away_points": 18.6496403710358,
           "changes": [],
+          "qb": {
+            "away": "Jacoby Brissett",
+            "home": "Mason Rudolph"
+          }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.430502+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.7177971617390014,
+          "home_points": 24.729494174744715,
+          "away_points": 18.6496403710358,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "BAL": 7,
+              "PIT": 7
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [],
           "qb": {
             "away": "Jacoby Brissett",
             "home": "Mason Rudolph"
@@ -1636,6 +1789,35 @@
             "away": "Tyler Shough",
             "home": "Baker Mayfield"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.468363+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.715498757349786,
+          "home_points": 25.144430404439046,
+          "away_points": 18.253944962714275,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "NO": 7,
+              "TB": 5
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [
+            {
+              "side": "away",
+              "role": "QB",
+              "name": "Tyler Shough"
+            }
+          ],
+          "qb": {
+            "away": "Tyler Shough",
+            "home": "Baker Mayfield"
+          }
         }
       ]
     },
@@ -1820,6 +2002,36 @@
             "away": "Anthony Richardson Sr.",
             "home": "Cam Ward"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.506165+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.40545193655028816,
+          "home_points": 19.294181795373664,
+          "away_points": 23.97901156003673,
+          "changes": [
+            {
+              "side": "home",
+              "role": "LG",
+              "before": "Chandler Zavala",
+              "after": "Peter Skoronski"
+            }
+          ],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "IND": 7,
+              "TEN": 5
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [],
+          "qb": {
+            "away": "Anthony Richardson Sr.",
+            "home": "Cam Ward"
+          }
         }
       ]
     },
@@ -2000,6 +2212,29 @@
           "home_points": 24.34180817356971,
           "away_points": 18.6888424230301,
           "changes": [],
+          "qb": {
+            "away": "Andy Dalton",
+            "home": "Jayden Daniels"
+          }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-20T17:52:19.543975+00:00",
+          "kickoff_utc": "2026-12-20T18:00:00+00:00",
+          "prob_home": 0.6840105883987395,
+          "home_points": 24.34180817356971,
+          "away_points": 18.6888424230301,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "ATL": 6,
+              "WAS": 6
+            },
+            "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+          },
+          "inactive_roles": [],
           "qb": {
             "away": "Andy Dalton",
             "home": "Jayden Daniels"

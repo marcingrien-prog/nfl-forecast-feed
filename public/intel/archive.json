@@ -83,6 +83,87 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.543975+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.6840105883987395,
+      "home_points": 24.34180817356971,
+      "away_points": 18.6888424230301,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0031279",
+              "name": "Jake Matthews"
+            },
+            "LG": {
+              "id": "00-0039048",
+              "name": "Matthew Bergeron"
+            },
+            "C": {
+              "id": "00-0033793",
+              "name": "Corey Levin"
+            },
+            "RG": {
+              "id": "00-0035630",
+              "name": "Chris Lindstrom"
+            },
+            "RT": {
+              "id": "00-0035237",
+              "name": "Jawaan Taylor"
+            },
+            "QB": {
+              "id": "00-0027973",
+              "name": "Andy Dalton"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039913",
+              "name": "Brandon Coleman"
+            },
+            "LG": {
+              "id": "00-0037092",
+              "name": "Chris Paul"
+            },
+            "C": {
+              "id": "00-0033082",
+              "name": "Lucas Patrick"
+            },
+            "RG": {
+              "id": "00-0036618",
+              "name": "Sam Cosmi"
+            },
+            "RT": {
+              "id": "00-0040686",
+              "name": "Josh Conerly Jr."
+            },
+            "QB": {
+              "id": "00-0039910",
+              "name": "Jayden Daniels"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "ATL": 6,
+          "WAS": 6
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": []
     }
   ],
   "2026_15_BAL_PIT": [
@@ -169,6 +250,87 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.430502+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.7177971617390014,
+      "home_points": 24.729494174744715,
+      "away_points": 18.6496403710358,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0032965",
+              "name": "Ronnie Stanley"
+            },
+            "LG": {
+              "id": "00-0036369",
+              "name": "John Simpson"
+            },
+            "C": {
+              "id": "00-0038112",
+              "name": "Cam Jurgens"
+            },
+            "RG": {
+              "id": "00-0040866",
+              "name": "Olaivavega Ioane"
+            },
+            "RT": {
+              "id": "00-0039233",
+              "name": "Roger Rosengarten"
+            },
+            "QB": {
+              "id": "00-0033119",
+              "name": "Jacoby Brissett"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039871",
+              "name": "Troy Fautanu"
+            },
+            "LG": {
+              "id": "00-0038645",
+              "name": "Spencer Anderson"
+            },
+            "C": {
+              "id": "00-0039896",
+              "name": "Zach Frazier"
+            },
+            "RG": {
+              "id": "00-0037336",
+              "name": "Brock Hoffman"
+            },
+            "RT": {
+              "id": "00-0041482",
+              "name": "Max Iheanachor"
+            },
+            "QB": {
+              "id": "00-0034771",
+              "name": "Mason Rudolph"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "BAL": 7,
+          "PIT": 7
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": []
     }
   ],
   "2026_15_CHI_BUF": [
@@ -270,6 +432,87 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.278930+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.41725403190484006,
+      "home_points": 22.497289498736325,
+      "away_points": 25.789237811637886,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034752",
+              "name": "Orlando Brown Jr."
+            },
+            "LG": {
+              "id": "00-0040140",
+              "name": "Dylan Fairchild"
+            },
+            "C": {
+              "id": "00-0032445",
+              "name": "Ted Karras"
+            },
+            "RG": {
+              "id": "00-0035702",
+              "name": "Dalton Risner"
+            },
+            "RT": {
+              "id": "00-0039925",
+              "name": "Amarius Mims"
+            },
+            "QB": {
+              "id": "00-0036442",
+              "name": "Joe Burrow"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037196",
+              "name": "Rasheed Walker"
+            },
+            "LG": {
+              "id": "00-0036417",
+              "name": "Damien Lewis"
+            },
+            "C": {
+              "id": "00-0037814",
+              "name": "Luke Fortner"
+            },
+            "RG": {
+              "id": "00-0036325",
+              "name": "Robert Hunt"
+            },
+            "RT": {
+              "id": "00-0041034",
+              "name": "Monroe Freeling"
+            },
+            "QB": {
+              "id": "00-0039150",
+              "name": "Bryce Young"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "CIN": 5,
+          "CAR": 6
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": []
     }
   ],
   "2026_15_CLE_NYG": [
@@ -356,6 +599,100 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.392650+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.5143858495722717,
+      "home_points": 21.379586959977914,
+      "away_points": 22.461563704227782,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0041030",
+              "name": "Spencer Fano"
+            },
+            "LG": {
+              "id": "00-0037818",
+              "name": "Zion Johnson"
+            },
+            "C": {
+              "id": "00-0035526",
+              "name": "Elgton Jenkins"
+            },
+            "RG": {
+              "id": "00-0041049",
+              "name": "Austin Barber"
+            },
+            "RT": {
+              "id": "00-0035234",
+              "name": "Tytus Howard"
+            },
+            "QB": {
+              "id": "00-0040668",
+              "name": "Shedeur Sanders"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036386",
+              "name": "Andrew Thomas"
+            },
+            "LG": {
+              "id": "00-0036246",
+              "name": "Jon Runyan"
+            },
+            "C": {
+              "id": "00-0039019",
+              "name": "John Michael Schmitz Jr."
+            },
+            "RG": {
+              "id": "00-0041505",
+              "name": "Francis Mauigoa"
+            },
+            "RT": {
+              "id": "00-0033290",
+              "name": "Jermaine Eluemunor"
+            },
+            "QB": {
+              "id": "00-0039923",
+              "name": "J.J. McCarthy"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "home",
+          "role": "RG",
+          "before": "Josh Sills",
+          "after": "Francis Mauigoa"
+        }
+      ],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "CLE": 7,
+          "NYG": 6
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": [
+        {
+          "side": "home",
+          "role": "RG",
+          "name": "Francis Mauigoa"
+        }
+      ]
     }
   ],
   "2026_15_DAL_LA": [
@@ -700,6 +1037,94 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.506165+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.40545193655028816,
+      "home_points": 19.294181795373664,
+      "away_points": 23.97901156003673,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037757",
+              "name": "Bernhard Raimann"
+            },
+            "LG": {
+              "id": "00-0041517",
+              "name": "Jalen Farmer"
+            },
+            "C": {
+              "id": "00-0039744",
+              "name": "Tanor Bortolini"
+            },
+            "RG": {
+              "id": "00-0039736",
+              "name": "Matt Goncalves"
+            },
+            "RT": {
+              "id": "00-0040163",
+              "name": "Jalen Travis"
+            },
+            "QB": {
+              "id": "00-0039164",
+              "name": "Anthony Richardson Sr."
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036869",
+              "name": "Dan Moore Jr."
+            },
+            "LG": {
+              "id": "00-0039034",
+              "name": "Peter Skoronski"
+            },
+            "C": {
+              "id": "00-0034112",
+              "name": "Austin Schlottmann"
+            },
+            "RG": {
+              "id": "00-0038586",
+              "name": "Atonio Mafi"
+            },
+            "RT": {
+              "id": "00-0039731",
+              "name": "JC Latham"
+            },
+            "QB": {
+              "id": "00-0040676",
+              "name": "Cam Ward"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "home",
+          "role": "LG",
+          "before": "Chandler Zavala",
+          "after": "Peter Skoronski"
+        }
+      ],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "IND": 7,
+          "TEN": 5
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": []
     }
   ],
   "2026_15_JAX_HOU": [
@@ -786,6 +1211,105 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.354900+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.3919590320003084,
+      "home_points": 21.000654649977534,
+      "away_points": 24.724613409815248,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036655",
+              "name": "Cole Van Lanen"
+            },
+            "LG": {
+              "id": "00-0041050",
+              "name": "Emmanuel Pregnon"
+            },
+            "C": {
+              "id": "00-0040227",
+              "name": "Jonah Monheim"
+            },
+            "RG": {
+              "id": "00-0036327",
+              "name": "Ezra Cleveland"
+            },
+            "RT": {
+              "id": "00-0038118",
+              "name": "Daniel Faalele"
+            },
+            "QB": {
+              "id": "00-0036971",
+              "name": "Trevor Lawrence"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040745",
+              "name": "Aireontae Ersery"
+            },
+            "LG": {
+              "id": "00-0041532",
+              "name": "Keylan Rutledge"
+            },
+            "C": {
+              "id": "00-0034495",
+              "name": "Evan Brown"
+            },
+            "RG": {
+              "id": "00-0038131",
+              "name": "Ed Ingram"
+            },
+            "RT": {
+              "id": "00-0032071",
+              "name": "Trent Brown"
+            },
+            "QB": {
+              "id": "00-0039163",
+              "name": "C.J. Stroud"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "home",
+          "role": "RG",
+          "before": "Febechi Nwaiwu",
+          "after": "Ed Ingram"
+        }
+      ],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "JAX": 7,
+          "HOU": 6
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": [
+        {
+          "side": "away",
+          "role": "QB",
+          "name": "Trevor Lawrence"
+        },
+        {
+          "side": "home",
+          "role": "RG",
+          "name": "Ed Ingram"
+        }
+      ]
     }
   ],
   "2026_15_MIA_GB": [
@@ -872,6 +1396,94 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.317285+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.8369690046868115,
+      "home_points": 28.230363889759886,
+      "away_points": 16.119315091849394,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039899",
+              "name": "Patrick Paul"
+            },
+            "LG": {
+              "id": "00-0041521",
+              "name": "Kadyn Proctor"
+            },
+            "C": {
+              "id": "00-0036171",
+              "name": "Aaron Brewer"
+            },
+            "RG": {
+              "id": "00-0040742",
+              "name": "Jonah Savaiinaea"
+            },
+            "RT": {
+              "id": "00-0036248",
+              "name": "Austin Jackson"
+            },
+            "QB": {
+              "id": "00-0038128",
+              "name": "Malik Willis"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039904",
+              "name": "Jordan Morgan"
+            },
+            "LG": {
+              "id": "00-0032234",
+              "name": "Laken Tomlinson"
+            },
+            "C": {
+              "id": "00-0037076",
+              "name": "Sean Rhyan"
+            },
+            "RG": {
+              "id": "00-0029592",
+              "name": "Kevin Zeitler"
+            },
+            "RT": {
+              "id": "00-0040726",
+              "name": "Anthony Belton"
+            },
+            "QB": {
+              "id": "00-0036264",
+              "name": "Jordan Love"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "away",
+          "role": "QB",
+          "before": "Kyle McCord",
+          "after": "Malik Willis"
+        }
+      ],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "MIA": 5,
+          "GB": 6
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": []
     }
   ],
   "2026_15_NE_KC": [
@@ -973,6 +1585,93 @@
         }
       },
       "changes": []
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-20T17:52:19.468363+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "source_sha256": "a5bb0b21059099dc1d6eb56a9dbf46d6148263be430756a63f47efd39af480a2",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.715498757349786,
+      "home_points": 25.144430404439046,
+      "away_points": 18.253944962714275,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040125",
+              "name": "Kelvin Banks Jr."
+            },
+            "LG": {
+              "id": "00-0035668",
+              "name": "David Edwards"
+            },
+            "C": {
+              "id": "00-0035242",
+              "name": "Erik McCoy"
+            },
+            "RG": {
+              "id": "00-0036408",
+              "name": "Cesar Ruiz"
+            },
+            "RT": {
+              "id": "00-0039339",
+              "name": "Taliese Fuaga"
+            },
+            "QB": {
+              "id": "00-0040743",
+              "name": "Tyler Shough"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036406",
+              "name": "Tristan Wirfs"
+            },
+            "LG": {
+              "id": "00-0036132",
+              "name": "Ben Bredeson"
+            },
+            "C": {
+              "id": "00-0039905",
+              "name": "Graham Barton"
+            },
+            "RG": {
+              "id": "00-0039157",
+              "name": "Cody Mauch"
+            },
+            "RT": {
+              "id": "00-0037835",
+              "name": "Luke Goedeke"
+            },
+            "QB": {
+              "id": "00-0034855",
+              "name": "Baker Mayfield"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-20T16:40:00.495000+00:00",
+        "counts": {
+          "NO": 7,
+          "TB": 5
+        },
+        "sha256": "4da14b9df1765687ca0d2ceb1919cc010ee91d507b9a8e6eb8d00c0b983e77c7"
+      },
+      "inactive_roles": [
+        {
+          "side": "away",
+          "role": "QB",
+          "name": "Tyler Shough"
+        }
+      ]
     }
   ],
   "2026_15_NYJ_ARI": [
