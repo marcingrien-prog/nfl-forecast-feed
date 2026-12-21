@@ -1,34 +1,6 @@
 {
-  "2026_15_DET_MIN": {
-    "checked": "2026-12-20T22:23:51.579661+00:00",
-    "game_id": "2026_15_DET_MIN",
-    "kickoff_utc": "2026-12-21T01:20:00+00:00",
-    "teams": {
-      "DET": {
-        "coverage": true,
-        "defense": [],
-        "line": [
-          "Blake Miller"
-        ],
-        "notice": {
-          "kickoff_utc": "2026-12-21T01:20:00+00:00",
-          "kind": "line",
-          "published": "2026-12-16T21:55:00Z",
-          "text": "Klub wykluczył obu podstawowych graczy na pozycjach LT i RT. Nie zagrają Penei Sewell i Blake Miller.",
-          "url": "https://www.detroitlions.com/news/notebook-lions-weighing-tackle-options-ahead-of-sunday-at-minnesota-borom-hubbard-beachum"
-        },
-        "qb": []
-      },
-      "MIN": {
-        "coverage": true,
-        "defense": [],
-        "line": [],
-        "qb": []
-      }
-    }
-  },
   "2026_15_NE_KC": {
-    "checked": "2026-12-20T22:23:51.579661+00:00",
+    "checked": "2026-12-21T05:40:34.413647+00:00",
     "game_id": "2026_15_NE_KC",
     "kickoff_utc": "2026-12-22T01:15:00+00:00",
     "teams": {
