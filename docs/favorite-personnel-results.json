@@ -1,0 +1,1628 @@
+{
+  "run": 50782798453,
+  "sha": "cc10cbda9159185e105bafef8e3d885eef58beba",
+  "job": 156713192310,
+  "history": {
+    "models": {
+      "prob_home": {
+        "all": {
+          "games": 1871,
+          "hits": 1183,
+          "losses": 682,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6343163538873995,
+          "win_rate": 0.6322822020309995,
+          "brier": 0.22236455544243927,
+          "log_loss": 0.6374257830155978,
+          "wilson_lower": 0.6101832547756038
+        },
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "strong": {
+          "games": 512,
+          "hits": 383,
+          "losses": 128,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7495107632093934,
+          "win_rate": 0.748046875,
+          "brier": 0.1860307775730835,
+          "log_loss": 0.5602287824068286,
+          "wilson_lower": 0.7086901555300429
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 35,
+          "false_alarms": 70,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 31,
+          "false_alarms": 72,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "all": {
+          "games": 1871,
+          "hits": 1181,
+          "losses": 684,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6332439678284182,
+          "win_rate": 0.6312132549438803,
+          "brier": 0.2219593748955189,
+          "log_loss": 0.6370003507530121,
+          "wilson_lower": 0.6091033093626212
+        },
+        "changes": {
+          "fixed": 44,
+          "spoiled": 46,
+          "net": -2
+        },
+        "strong": {
+          "games": 512,
+          "hits": 383,
+          "losses": 128,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7495107632093934,
+          "win_rate": 0.748046875,
+          "brier": 0.18760797852607,
+          "log_loss": 0.5648571225454198,
+          "wilson_lower": 0.7086901555300429
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 31,
+          "false_alarms": 74,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 33,
+          "false_alarms": 70,
+          "ties": 0
+        }
+      },
+      "line": {
+        "all": {
+          "games": 1871,
+          "hits": 1193,
+          "losses": 672,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6396782841823057,
+          "win_rate": 0.6376269374665954,
+          "brier": 0.22314799790853485,
+          "log_loss": 0.6395182449737059,
+          "wilson_lower": 0.6155847122474658
+        },
+        "changes": {
+          "fixed": 59,
+          "spoiled": 49,
+          "net": 10
+        },
+        "strong": {
+          "games": 512,
+          "hits": 383,
+          "losses": 128,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7495107632093934,
+          "win_rate": 0.748046875,
+          "brier": 0.18776396206800522,
+          "log_loss": 0.5653764606246944,
+          "wilson_lower": 0.7086901555300429
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 33,
+          "false_alarms": 72,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 28,
+          "false_alarms": 75,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "all": {
+          "games": 1871,
+          "hits": 1197,
+          "losses": 668,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6418230563002681,
+          "win_rate": 0.6397648316408338,
+          "brier": 0.22271110047742632,
+          "log_loss": 0.6389518773017685,
+          "wilson_lower": 0.6177461067913467
+        },
+        "changes": {
+          "fixed": 79,
+          "spoiled": 65,
+          "net": 14
+        },
+        "strong": {
+          "games": 512,
+          "hits": 383,
+          "losses": 128,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7495107632093934,
+          "win_rate": 0.748046875,
+          "brier": 0.18918350171539203,
+          "log_loss": 0.5694880608891716,
+          "wilson_lower": 0.7086901555300429
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 30,
+          "false_alarms": 75,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 29,
+          "false_alarms": 74,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "all": {
+          "games": 1871,
+          "hits": 1147,
+          "losses": 718,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6150134048257373,
+          "win_rate": 0.6130411544628541,
+          "brier": 0.2285412025933439,
+          "log_loss": 0.6501066634430575,
+          "wilson_lower": 0.5907616510315502
+        },
+        "changes": {
+          "fixed": 183,
+          "spoiled": 219,
+          "net": -36
+        },
+        "strong": {
+          "games": 512,
+          "hits": 380,
+          "losses": 131,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7436399217221135,
+          "win_rate": 0.7421875,
+          "brier": 0.18791036939458192,
+          "log_loss": 0.5623497888425801,
+          "wilson_lower": 0.7025924548565791
+        },
+        "strong_changes": {
+          "fixed": 2,
+          "spoiled": 5,
+          "net": -3
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 38,
+          "false_alarms": 67,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 33,
+          "false_alarms": 70,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "all": {
+          "games": 1871,
+          "hits": 1186,
+          "losses": 679,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6359249329758713,
+          "win_rate": 0.6338856226616782,
+          "brier": 0.22187503479049717,
+          "log_loss": 0.6361612388503533,
+          "wilson_lower": 0.6118033887306021
+        },
+        "changes": {
+          "fixed": 91,
+          "spoiled": 88,
+          "net": 3
+        },
+        "strong": {
+          "games": 512,
+          "hits": 383,
+          "losses": 128,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.7495107632093934,
+          "win_rate": 0.748046875,
+          "brier": 0.18647260954302092,
+          "log_loss": 0.5605508490902349,
+          "wilson_lower": 0.7086901555300429
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 105,
+          "caught": 37,
+          "false_alarms": 68,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 103,
+          "caught": 34,
+          "false_alarms": 69,
+          "ties": 0
+        }
+      }
+    },
+    "accuracy_delta_pp_week_bootstrap_95": {
+      "qb": [
+        -1.1783610069630424,
+        0.9569377990430622
+      ],
+      "line": [
+        -0.5333404482390608,
+        1.6103275787813216
+      ],
+      "combined": [
+        -0.5866823278163374,
+        2.0833890374331543
+      ],
+      "pbp_logistic": [
+        -3.914314166519163,
+        0.16034420667834692
+      ],
+      "hybrid_logistic": [
+        -1.2705471641105184,
+        1.5723715473073883
+      ]
+    },
+    "observed_qb_change": {
+      "unknown": {
+        "n": 114,
+        "losses": 42,
+        "expected_losses": 46.11075429743093
+      },
+      "neither": {
+        "n": 1396,
+        "losses": 515,
+        "expected_losses": 499.7856770920058
+      },
+      "favorite": {
+        "n": 123,
+        "losses": 64,
+        "expected_losses": 44.52667312667482
+      },
+      "opponent": {
+        "n": 198,
+        "losses": 52,
+        "expected_losses": 66.4179076718741
+      },
+      "both": {
+        "n": 34,
+        "losses": 9,
+        "expected_losses": 11.564253988394825
+      }
+    },
+    "strong_observed_qb_change": {
+      "unknown": {
+        "n": 14,
+        "losses": 3,
+        "expected_losses": 3.83538468565512
+      },
+      "neither": {
+        "n": 389,
+        "losses": 91,
+        "expected_losses": 88.91197543518703
+      },
+      "opponent": {
+        "n": 72,
+        "losses": 18,
+        "expected_losses": 15.484232541875741
+      },
+      "favorite": {
+        "n": 27,
+        "losses": 14,
+        "expected_losses": 5.842182368565977
+      },
+      "both": {
+        "n": 9,
+        "losses": 2,
+        "expected_losses": 1.8217556418712517
+      }
+    },
+    "coverage": {
+      "n": 1871,
+      "with_both_ngs": 1748,
+      "with_both_lines": 1628
+    }
+  },
+  "replication": {
+    "models": {
+      "prob_home": {
+        "all": {
+          "games": 208,
+          "hits": 135,
+          "losses": 72,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.6521739130434783,
+          "win_rate": 0.6490384615384616,
+          "brier": 0.2096883655543191,
+          "log_loss": 0.6071630017696437,
+          "wilson_lower": 0.5820091565552699
+        },
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "strong": {
+          "games": 53,
+          "hits": 45,
+          "losses": 8,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8490566037735849,
+          "win_rate": 0.8490566037735849,
+          "brier": 0.12440325700323983,
+          "log_loss": 0.4117546639505649,
+          "wilson_lower": 0.7294575072380467
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 3,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "all": {
+          "games": 208,
+          "hits": 138,
+          "losses": 69,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.6666666666666666,
+          "win_rate": 0.6634615384615384,
+          "brier": 0.20760183858751804,
+          "log_loss": 0.6031761329837393,
+          "wilson_lower": 0.5967975142162785
+        },
+        "changes": {
+          "fixed": 7,
+          "spoiled": 4,
+          "net": 3
+        },
+        "strong": {
+          "games": 53,
+          "hits": 45,
+          "losses": 8,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8490566037735849,
+          "win_rate": 0.8490566037735849,
+          "brier": 0.12151176107030955,
+          "log_loss": 0.4042077624117841,
+          "wilson_lower": 0.7294575072380467
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 4,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "line": {
+        "all": {
+          "games": 208,
+          "hits": 140,
+          "losses": 67,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.6763285024154589,
+          "win_rate": 0.6730769230769231,
+          "brier": 0.20849923026224346,
+          "log_loss": 0.6047906218425986,
+          "wilson_lower": 0.6066923951856413
+        },
+        "changes": {
+          "fixed": 8,
+          "spoiled": 3,
+          "net": 5
+        },
+        "strong": {
+          "games": 53,
+          "hits": 45,
+          "losses": 8,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8490566037735849,
+          "win_rate": 0.8490566037735849,
+          "brier": 0.12461785742955,
+          "log_loss": 0.41238617251651916,
+          "wilson_lower": 0.7294575072380467
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 2,
+          "false_alarms": 8,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 3,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "all": {
+          "games": 208,
+          "hits": 138,
+          "losses": 69,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.6666666666666666,
+          "win_rate": 0.6634615384615384,
+          "brier": 0.2073422943061121,
+          "log_loss": 0.6021016364191975,
+          "wilson_lower": 0.5967975142162785
+        },
+        "changes": {
+          "fixed": 10,
+          "spoiled": 7,
+          "net": 3
+        },
+        "strong": {
+          "games": 53,
+          "hits": 45,
+          "losses": 8,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8490566037735849,
+          "win_rate": 0.8490566037735849,
+          "brier": 0.12131369246093952,
+          "log_loss": 0.4022524729777352,
+          "wilson_lower": 0.7294575072380467
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 5,
+          "false_alarms": 6,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "all": {
+          "games": 208,
+          "hits": 127,
+          "losses": 80,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.6135265700483091,
+          "win_rate": 0.6105769230769231,
+          "brier": 0.22992829798925965,
+          "log_loss": 0.6524832555177021,
+          "wilson_lower": 0.5428777088179411
+        },
+        "changes": {
+          "fixed": 23,
+          "spoiled": 31,
+          "net": -8
+        },
+        "strong": {
+          "games": 53,
+          "hits": 43,
+          "losses": 10,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8113207547169812,
+          "win_rate": 0.8113207547169812,
+          "brier": 0.15008882102533627,
+          "log_loss": 0.4732669109418643,
+          "wilson_lower": 0.6864154091329746
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 2,
+          "net": -2
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 1,
+          "false_alarms": 9,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 3,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "all": {
+          "games": 208,
+          "hits": 133,
+          "losses": 74,
+          "ties": 1,
+          "no_pick": 0,
+          "accuracy": 0.642512077294686,
+          "win_rate": 0.6394230769230769,
+          "brier": 0.2117542115794852,
+          "log_loss": 0.6117799681354114,
+          "wilson_lower": 0.5721854141636138
+        },
+        "changes": {
+          "fixed": 12,
+          "spoiled": 14,
+          "net": -2
+        },
+        "strong": {
+          "games": 53,
+          "hits": 45,
+          "losses": 8,
+          "ties": 0,
+          "no_pick": 0,
+          "accuracy": 0.8490566037735849,
+          "win_rate": 0.8490566037735849,
+          "brier": 0.12585327036113894,
+          "log_loss": 0.41433846153650705,
+          "wilson_lower": 0.7294575072380467
+        },
+        "strong_changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "week_alerts": {
+          "n": 10,
+          "caught": 1,
+          "false_alarms": 9,
+          "ties": 0
+        },
+        "pooled_alerts": {
+          "n": 11,
+          "caught": 3,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      }
+    },
+    "accuracy_delta_pp_week_bootstrap_95": {
+      "qb": [
+        -1.9804443130880252,
+        4.926108374384237
+      ],
+      "line": [
+        -0.48315041508372025,
+        5.339805825242719
+      ],
+      "combined": [
+        -3.8095238095238093,
+        6.4367895122845455
+      ],
+      "pbp_logistic": [
+        -11.11111111111111,
+        3.3816425120772946
+      ],
+      "hybrid_logistic": [
+        -7.211538461538462,
+        4.784688995215311
+      ]
+    },
+    "observed_qb_change": {
+      "unknown": {
+        "n": 16,
+        "losses": 6,
+        "expected_losses": 6.505523076418313
+      },
+      "favorite": {
+        "n": 17,
+        "losses": 8,
+        "expected_losses": 7.087523008515062
+      },
+      "neither": {
+        "n": 149,
+        "losses": 48,
+        "expected_losses": 50.9990828399815
+      },
+      "opponent": {
+        "n": 23,
+        "losses": 10,
+        "expected_losses": 8.604415693358744
+      },
+      "both": {
+        "n": 2,
+        "losses": 0,
+        "expected_losses": 0.5378328788474808
+      }
+    },
+    "strong_observed_qb_change": {
+      "unknown": {
+        "n": 2,
+        "losses": 1,
+        "expected_losses": 0.5756816568979515
+      },
+      "neither": {
+        "n": 45,
+        "losses": 5,
+        "expected_losses": 10.03373803430236
+      },
+      "opponent": {
+        "n": 4,
+        "losses": 1,
+        "expected_losses": 1.0260872283188691
+      },
+      "both": {
+        "n": 1,
+        "losses": 0,
+        "expected_losses": 0.20855226494536283
+      },
+      "favorite": {
+        "n": 1,
+        "losses": 1,
+        "expected_losses": 0.2879137106936124
+      }
+    },
+    "coverage": {
+      "n": 208,
+      "with_both_ngs": 192,
+      "with_both_lines": 176
+    }
+  },
+  "chart_diagnostics": {
+    "2025": {
+      "week_cutoff": {
+        "eligible_team_games": 512,
+        "actual_changes": 55,
+        "with_chart": 512,
+        "previous_correct": 457,
+        "chart_correct": 460,
+        "alerts": 54,
+        "changes_detected": 30,
+        "right_replacement": 27,
+        "false_alarms": 24,
+        "favorite_alerts": 19,
+        "favorite_losses": 7,
+        "strong_alerts": 2,
+        "strong_losses": 1
+      },
+      "kickoff_minus_90m": {
+        "eligible_team_games": 512,
+        "actual_changes": 55,
+        "with_chart": 512,
+        "previous_correct": 457,
+        "chart_correct": 463,
+        "alerts": 52,
+        "changes_detected": 30,
+        "right_replacement": 28,
+        "false_alarms": 22,
+        "favorite_alerts": 20,
+        "favorite_losses": 8,
+        "strong_alerts": 2,
+        "strong_losses": 1
+      }
+    },
+    "2026": {
+      "week_cutoff": {
+        "eligible_team_games": 384,
+        "actual_changes": 45,
+        "with_chart": 384,
+        "previous_correct": 339,
+        "chart_correct": 348,
+        "alerts": 41,
+        "changes_detected": 28,
+        "right_replacement": 22,
+        "false_alarms": 13,
+        "favorite_alerts": 16,
+        "favorite_losses": 7,
+        "strong_alerts": 4,
+        "strong_losses": 2
+      },
+      "kickoff_minus_90m": {
+        "eligible_team_games": 384,
+        "actual_changes": 45,
+        "with_chart": 384,
+        "previous_correct": 339,
+        "chart_correct": 353,
+        "alerts": 45,
+        "changes_detected": 32,
+        "right_replacement": 27,
+        "false_alarms": 13,
+        "favorite_alerts": 17,
+        "favorite_losses": 8,
+        "strong_alerts": 4,
+        "strong_losses": 2
+      }
+    }
+  },
+  "final_week_check": {
+    "earlier": {
+      "all": {
+        "unknown": {
+          "n": 114,
+          "losses": 42,
+          "expected_losses": 46.11075429743093
+        },
+        "neither": {
+          "n": 1330,
+          "losses": 493,
+          "expected_losses": 479.34345471435387
+        },
+        "favorite": {
+          "n": 106,
+          "losses": 51,
+          "expected_losses": 39.272217530724454
+        },
+        "opponent": {
+          "n": 179,
+          "losses": 47,
+          "expected_losses": 60.36287544474155
+        },
+        "both": {
+          "n": 24,
+          "losses": 5,
+          "expected_losses": 8.848882005958002
+        }
+      },
+      "strong": {
+        "unknown": {
+          "n": 14,
+          "losses": 3,
+          "expected_losses": 3.83538468565512
+        },
+        "neither": {
+          "n": 361,
+          "losses": 85,
+          "expected_losses": 83.29789841695714
+        },
+        "opponent": {
+          "n": 64,
+          "losses": 15,
+          "expected_losses": 13.871648205572034
+        },
+        "favorite": {
+          "n": 21,
+          "losses": 9,
+          "expected_losses": 4.683566950205075
+        },
+        "both": {
+          "n": 4,
+          "losses": 0,
+          "expected_losses": 1.0585487357089627
+        }
+      }
+    },
+    "last": {
+      "all": {
+        "neither": {
+          "n": 66,
+          "losses": 22,
+          "expected_losses": 20.442222377651905
+        },
+        "favorite": {
+          "n": 17,
+          "losses": 13,
+          "expected_losses": 5.254455595950367
+        },
+        "opponent": {
+          "n": 19,
+          "losses": 5,
+          "expected_losses": 6.055032227132558
+        },
+        "both": {
+          "n": 10,
+          "losses": 4,
+          "expected_losses": 2.715371982436823
+        }
+      },
+      "strong": {
+        "neither": {
+          "n": 28,
+          "losses": 6,
+          "expected_losses": 5.6140770182299
+        },
+        "favorite": {
+          "n": 6,
+          "losses": 5,
+          "expected_losses": 1.1586154183609016
+        },
+        "opponent": {
+          "n": 8,
+          "losses": 3,
+          "expected_losses": 1.612584336303706
+        },
+        "both": {
+          "n": 5,
+          "losses": 2,
+          "expected_losses": 0.7632069061622891
+        }
+      }
+    }
+  },
+  "annual": {
+    "2019": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 6,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 3,
+          "spoiled": 9,
+          "net": -6
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 6,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 6,
+          "spoiled": 12,
+          "net": -6
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 4,
+          "false_alarms": 13,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 8,
+          "spoiled": 10,
+          "net": -2
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 4,
+          "false_alarms": 13,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 24,
+          "spoiled": 31,
+          "net": -7
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 3,
+          "false_alarms": 14,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 12,
+          "spoiled": 13,
+          "net": -1
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 5,
+          "false_alarms": 12,
+          "ties": 0
+        }
+      }
+    },
+    "2020": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 3,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 1,
+          "spoiled": 4,
+          "net": -3
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 4,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 7,
+          "spoiled": 6,
+          "net": 1
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 6,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 11,
+          "spoiled": 11,
+          "net": 0
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 5,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 21,
+          "spoiled": 33,
+          "net": -12
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 7,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 11,
+          "spoiled": 14,
+          "net": -3
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 6,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      }
+    },
+    "2021": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 7,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 8,
+          "spoiled": 1,
+          "net": 7
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 6,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 6,
+          "spoiled": 4,
+          "net": 2
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 8,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 9,
+          "spoiled": 7,
+          "net": 2
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 6,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 26,
+          "spoiled": 30,
+          "net": -4
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 3,
+          "false_alarms": 13,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 9,
+          "spoiled": 10,
+          "net": -1
+        },
+        "alerts": {
+          "n": 16,
+          "caught": 5,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      }
+    },
+    "2022": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 3,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 11,
+          "spoiled": 6,
+          "net": 5
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 3,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 13,
+          "spoiled": 8,
+          "net": 5
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 2,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 14,
+          "spoiled": 6,
+          "net": 8
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 2,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 27,
+          "spoiled": 25,
+          "net": 2
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 5,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 12,
+          "spoiled": 10,
+          "net": 2
+        },
+        "alerts": {
+          "n": 12,
+          "caught": 4,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      }
+    },
+    "2023": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 5,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 11,
+          "spoiled": 9,
+          "net": 2
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 3,
+          "false_alarms": 12,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 16,
+          "spoiled": 6,
+          "net": 10
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 5,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 16,
+          "spoiled": 12,
+          "net": 4
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 4,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 31,
+          "spoiled": 38,
+          "net": -7
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 5,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 21,
+          "spoiled": 17,
+          "net": 4
+        },
+        "alerts": {
+          "n": 15,
+          "caught": 6,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      }
+    },
+    "2024": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 5,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 5,
+          "spoiled": 5,
+          "net": 0
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 3,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 5,
+          "spoiled": 7,
+          "net": -2
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 2,
+          "false_alarms": 12,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 9,
+          "spoiled": 7,
+          "net": 2
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 2,
+          "false_alarms": 12,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 28,
+          "spoiled": 25,
+          "net": 3
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 5,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 17,
+          "spoiled": 10,
+          "net": 7
+        },
+        "alerts": {
+          "n": 14,
+          "caught": 4,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      }
+    },
+    "2025": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 6,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 5,
+          "spoiled": 12,
+          "net": -7
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 6,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 6,
+          "spoiled": 6,
+          "net": 0
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 6,
+          "false_alarms": 11,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 12,
+          "spoiled": 12,
+          "net": 0
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 7,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 26,
+          "spoiled": 37,
+          "net": -11
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 10,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 9,
+          "spoiled": 14,
+          "net": -5
+        },
+        "alerts": {
+          "n": 17,
+          "caught": 7,
+          "false_alarms": 10,
+          "ties": 0
+        }
+      }
+    },
+    "2026": {
+      "prob_home": {
+        "changes": {
+          "fixed": 0,
+          "spoiled": 0,
+          "net": 0
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "qb": {
+        "changes": {
+          "fixed": 7,
+          "spoiled": 4,
+          "net": 3
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "line": {
+        "changes": {
+          "fixed": 8,
+          "spoiled": 3,
+          "net": 5
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 2,
+          "false_alarms": 8,
+          "ties": 0
+        }
+      },
+      "combined": {
+        "changes": {
+          "fixed": 10,
+          "spoiled": 7,
+          "net": 3
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 3,
+          "false_alarms": 7,
+          "ties": 0
+        }
+      },
+      "pbp_logistic": {
+        "changes": {
+          "fixed": 23,
+          "spoiled": 31,
+          "net": -8
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 1,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      },
+      "hybrid_logistic": {
+        "changes": {
+          "fixed": 12,
+          "spoiled": 14,
+          "net": -2
+        },
+        "alerts": {
+          "n": 10,
+          "caught": 1,
+          "false_alarms": 9,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "source": "games-697b04665e7d97c7.csv",
+    "chart_hashes": {
+      "depth_charts_2025.parquet": "14f74185b3c2c48df234ced284ba3596bda3333d0b2a8df40841f68cd34539fa",
+      "depth_charts_2026.parquet": "5fa16ea2fa64d4dadd7135461c4a8ef757aaa66a752ed502670ed9528afb14c2"
+    },
+    "schedule_sha256": "697b04665e7d97c7cb3e304f4095be4a7a74f3e42d1fe5988ce837af53a52fe4",
+    "predictions_sha256": "3f46b4319c25e109ea1a5d777cc1224620c5664c95f13c995e049a767c75e773",
+    "personnel_files": {
+      "ngs_passing.parquet": "0f8cdd0f57cd6b61bc44b96b598a9d54a03cb25ae9ae3abd618f15d5372d7798",
+      "snap_counts_2016.parquet": "02fbeb10dd1369d858ac460ef67b0a2e9a4da689e24149d81dec57863f975198",
+      "snap_counts_2017.parquet": "46805183af6d987bac7292a84d787343bd10d5323fba96e9ce624cfe9c085dc5",
+      "snap_counts_2018.parquet": "db5ab19bb95e290ce38cd73c40795b15ecf9b01cbc90b6f339f8010c51c1d506",
+      "snap_counts_2019.parquet": "ef9068cc9eebaf01fa78c783a29cc1658a32b35fd7226e98146aa178e13aedc2",
+      "snap_counts_2020.parquet": "0dee77ab7595cbef05ce6239f04e7a97c56955e5a9b376dcccf58324f4dd8abc",
+      "snap_counts_2021.parquet": "1f6ab4c26a7d394c857652234dd39acd4088ffd92cfcf3f91ce03f4dc9fcaa2a",
+      "snap_counts_2022.parquet": "3cfde83eb6d859e3477aba4238fa2fb8e0592a5fc5ab8b26128fce085d4b7fea",
+      "snap_counts_2023.parquet": "97873cab365dfb39286bc1de3ac772fa4b51f09cce52ae5f8317e006cc007f62",
+      "snap_counts_2024.parquet": "9ec66a0c755939b329d4eba3f90e716bb874b5a6544f325ba220f003991ff99f",
+      "snap_counts_2025.parquet": "47220218fecda7af7ee5b0272a8ecce7c1bfb1f4e1f0a2c8c90047571728ce20",
+      "snap_counts_2026.parquet": "123984db13ca6bd2debd93d046381c796ea333c377afeda7c81cacd3e509cd2a"
+    },
+    "play_files": {
+      "play_by_play_1999.parquet": "dcf640fd18e4cdea03dba14c733bbcbd89796f100c509249b6ba5e3cff9e904c",
+      "play_by_play_2000.parquet": "595c3b0eefeb91afd6f08c629669823b31e63c34304c98faed09adf4fbd54706",
+      "play_by_play_2001.parquet": "e20b8daec5284495c3a81c933ae9efa1843ecbd6a1bea6a16239cb3814276c9b",
+      "play_by_play_2002.parquet": "eb60a9dc72948ecae720392455147d147d3753f51419bd2219f181b0c5e8f67c",
+      "play_by_play_2003.parquet": "91359ac9f33fa64e35a2ab6bf78647c4c1114f1cf1d88db1b6cecf54afdd3343",
+      "play_by_play_2004.parquet": "ed20c84ae8eb7910a6a25fa3f355672f1b599f12376d980b134a521c570604ce",
+      "play_by_play_2005.parquet": "dd7ebebadfc5ef6e82f716bb9166af15c1afb3d63de50b23d1467ba1ace61961",
+      "play_by_play_2006.parquet": "78a1f320575b8a8f5678f50a4d57e2fc847ac2bdcc180202b4ebb2dc92202928",
+      "play_by_play_2007.parquet": "44b1ae45868d6e86ee41abcebc60c4a2574817a60e2b6f1a84065c18d9f98cfb",
+      "play_by_play_2008.parquet": "ec3bf1fd5d7ba77be313635568c55981dd7ce68cdfce3ae3fbc59cdf7a73d547",
+      "play_by_play_2009.parquet": "2cd62a5e629219fad7fdcec125126051e370b08894792250fa3612f38f51bac0",
+      "play_by_play_2010.parquet": "3cde8e856a5b26652cd8419e35476f9e68139f0bca65e2f05c1087f778366ea0",
+      "play_by_play_2011.parquet": "cf8385a1c160b5b4148a73adb4b1898300119b1fdec5346d874c55801364df6d",
+      "play_by_play_2012.parquet": "5ef7dfde98d5f14131d42ee8d161bd69616694952f93c577ed074d5974684988",
+      "play_by_play_2013.parquet": "4fb81b357bc309385fd816139f3c60c1d98fd689a57684430bd02c3beac5a7dc",
+      "play_by_play_2014.parquet": "27f73b65f29256b9ba030035407fa9b7b9539d7656f257ab13417288fb800f1f",
+      "play_by_play_2015.parquet": "88e7e4aa8284ce74bcd7dac513ea1f6cfcd37c5dbe70597328ebc5006f7c86b7",
+      "play_by_play_2016.parquet": "38d95978904775106a5687e35595049da688df73b820c7f654631aacc28edf2a",
+      "play_by_play_2017.parquet": "0d7f3508ce655da12672c92341159e058640f80b3d8f0c8b1b649b77e4b520e2",
+      "play_by_play_2018.parquet": "f7094b6b7e823a7fbd77702200a96596ca8ae838764eb43237df2b4f2f3006dc",
+      "play_by_play_2019.parquet": "c336c366cdbc64eed18ada671a8dbe916051ea975f87ca2c454827633ed5353d",
+      "play_by_play_2020.parquet": "05542194fdf3eed4b99d52847bba784bea3bea77448efa3b3acd6b640b5ab554",
+      "play_by_play_2021.parquet": "4fa691f7e5db3c4ddb61b244f221e993779380166ed6cd20da7673a5bf3cc176",
+      "play_by_play_2022.parquet": "0016adff5a7aa07463042cabea026fd2e002d2fa013f54ee7a4650b90181e59f",
+      "play_by_play_2023.parquet": "9e829a9dc15d240de5254e4c1dc965507a980bc30db59ec80293505c09c0005f",
+      "play_by_play_2024.parquet": "21965d501d33380e2f20a0b3330be18317c0111eb22e0b58e06f58c8dbc628d9",
+      "play_by_play_2025.parquet": "2630195f81ef6ddbcc163fd9167eff2ea7a6a0a2bfc38fefbaaa59e7f5897321",
+      "play_by_play_2026.parquet": "d7e762a63aa90495db6a7b4e313f07040750e14bac7aebd8fc914c6240f850fd"
+    }
+  },
+  "protocol": {
+    "periods": [
+      "2019-2025",
+      "2026 W01-W14"
+    ],
+    "train": "2016 up to prior season for personnel, fixed ridge 10, baseline offset",
+    "scope": "revised public data reconstruction, archived personal app predictions unavailable",
+    "new_inputs": "prior rounds, kickoff +48h <= first kickoff -24h; actual starters only used for retrospective switch diagnostic or in later-game history",
+    "sources": "nflverse schedules, play-by-play, NFL Next Gen Stats weekly passing, Pro Football Reference snap counts",
+    "missing": "neutral QB values when no eligible prior starter, line continuity zero when unavailable; coverage reported",
+    "alerts": "fixed baseline >=70%, rank adverse forecast for favorite, weekly nearest 20% including ties before scoring; pooled descriptive only"
+  }
+}
