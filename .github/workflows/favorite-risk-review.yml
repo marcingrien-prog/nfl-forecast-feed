@@ -5,6 +5,8 @@ on:
       - 'nfl_forecast/favorite_audit.py'
       - 'tests/test_favorite_audit.py'
       - 'nfl_forecast/favorite_form.py'
+      - 'nfl_forecast/matchup_study.py'
+      - 'tests/test_favorite_matchup.py'
       - 'tests/test_favorite_form.py'
       - '.github/workflows/favorite-risk-review.yml'
   workflow_dispatch:
@@ -56,9 +58,15 @@ jobs:
           PY
       - name: Evaluate recent form and probability calibration
         run: python -m nfl_forecast.favorite_form
+      - name: Evaluate independent play-by-play matchup models
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+        run: python -m nfl_forecast.matchup_study
       - uses: actions/upload-artifact@v4
         with:
           name: favorite-risk-research-report
           path: |
             public/experiments/favorite-risk-v1/report.json
             public/experiments/favorite-risk-v1/form-challenger.json
+            public/experiments/favorite-risk-v1/matchup-study.json
