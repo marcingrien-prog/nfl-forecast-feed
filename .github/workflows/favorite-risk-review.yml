@@ -6,6 +6,7 @@ on:
       - 'tests/test_favorite_audit.py'
       - 'nfl_forecast/favorite_form.py'
       - 'nfl_forecast/personnel_inputs.py'
+      - 'nfl_forecast/personnel_charts.py'
       - 'nfl_forecast/personnel_study.py'
       - 'tests/test_favorite_personnel.py'
       - 'nfl_forecast/matchup_study.py'
