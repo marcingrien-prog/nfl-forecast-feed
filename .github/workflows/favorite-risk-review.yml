@@ -38,7 +38,14 @@ jobs:
           env -u GH_TOKEN python -m nfl_forecast.cloud_update
       - name: Reconstruct expanding-season risk scorecards
         run: |
+          python -m nfl_forecast.performance
           python -m nfl_forecast.favorite_audit
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('public/experiments/favorite-risk-v1/report.json').read_text())
+          print('CURRENT_AUDIT_RESULT',json.dumps({'scorecard':x['settled_scorecard'],'misses':[(g['game_id'],g['favorite'],g['actual_home_score'],g['actual_away_score']) for g in x['misses']]}))
+          PY
           python - <<'PY'
           import json
           from pathlib import Path
