@@ -1,4 +1,6 @@
 import unittest
+from datetime import datetime, timezone
+from nfl_forecast.personnel_charts import prepare, as_of
 
 from nfl_forecast.personnel_inputs import ngs_index, line_index
 from nfl_forecast.personnel_study import create_rows, paired, warnings, observed_changes
@@ -19,6 +21,15 @@ def calculate(games):
 
 
 class PersonnelTests(unittest.TestCase):
+    def test_chart_cutoff_and_uncertain_starter(self):
+        def row(day,pid):
+            return dict(team="X",pos_abb="QB",pos_rank=1,gsis_id=pid,
+                        dt=f"2026-10-{day:02}T12:00:00Z")
+        snap=prepare([row(1,"A"),row(3,"B"),row(3,"C"),row(7,"D")])
+        self.assertEqual(as_of(snap,"X",datetime(2026,10,2,tzinfo=timezone.utc)),"A")
+        self.assertIsNone(as_of(snap,"X",datetime(2026,10,4,tzinfo=timezone.utc)))
+        self.assertIsNone(as_of(snap,"X",datetime(2026,10,30,tzinfo=timezone.utc)))
+
     def test_summaries_excluded(self):
         q=dict(season=2025,season_type="REG",player_gsis_id="A",attempts=25,
                completion_percentage_above_expectation=8,avg_time_to_throw=2.7)
