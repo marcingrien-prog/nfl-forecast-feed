@@ -4,10 +4,15 @@ on:
     paths:
       - 'nfl_forecast/favorite_audit.py'
       - 'tests/test_favorite_audit.py'
+      - 'nfl_forecast/favorite_form.py'
+      - 'tests/test_favorite_form.py'
       - '.github/workflows/favorite-risk-review.yml'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: favorite-risk-review-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -19,10 +24,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -p test_favorite_audit.py -v
       - name: Install existing cloud dependencies
         run: python -m pip install --retries 5 -r requirements-cloud.txt
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p 'test_favorite*.py' -v
       - name: Rebuild historical predictions in runner only
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,7 +47,11 @@ jobs:
           assert set(range(2019,2026)) <= set(x['historical']['years'])
           print(json.dumps(x['historical']['holdout_2019_2025'],indent=2))
           PY
+      - name: Evaluate recent form and probability calibration
+        run: python -m nfl_forecast.favorite_form
       - uses: actions/upload-artifact@v4
         with:
           name: favorite-risk-research-report
-          path: public/experiments/favorite-risk-v1/report.json
+          path: |
+            public/experiments/favorite-risk-v1/report.json
+            public/experiments/favorite-risk-v1/form-challenger.json
