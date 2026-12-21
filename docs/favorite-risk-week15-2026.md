@@ -79,3 +79,20 @@ Nowy moduł `nfl_forecast.favorite_audit` pokazuje rozbieżności, brak danych i
 **Kolejne badania:** pełniejsza dostępność RB/WR/TE/OL/DEF z miarą udziału i jakości zastępstwa, korekta składu QB oraz stanu zdrowia, dynamiczna forma i matchup pass rush/pass protection, rozkłady krańcowe i kalibracja; porównywać na tych samych meczach, kontrolować odsetek pozostawionych typów, nie tylko trafność.
 
 Moduł nie zmienia `public/forecast.json`, modeli ani aplikacji. Pole prywatnych typów aplikacji różni się potencjalnie od publicznego faworyta; przed pełnym audytem Androida potrzebny jest prawidłowo zamrożony lokalny rejestr. Wynik SPLOT nie jest niezależnym dowodem — modele mogą używać wspólnych danych. 
+
+
+## Aktualizacja po zakończeniu DET–MIN
+
+Początkowy raport rozliczał stan z 04:19 UTC. Nowszy wynik: Detroit 27, Minnesota 24. MIN miała 54,48% szans modelu (Elo 55,94%; sytuacyjny 51,78%), punktowo 22,95–22,06; wariant drive-efficiency wskazywał przeciwnie, 46,44% dla MIN. Przed spotkaniem w oficjalnej kapsule ligi DET miało 399,3 jarda ofensywnego i 45 sacków, a MIN 298,7 jarda ofensywnego oraz bardzo silną defensywę. Przedmeczowy raport Detroit opisywał słabą grę Cousinsa pod presją w poprzednim meczu. Po meczu relacja potwierdza przechwyt rozgrywającego Cousinsa w końcówce i zwycięstwo Detroit. Testować presję defensywy kontra ochronę QB oraz aktualną efektywność pod presją; nie opierać selekcji na samym H2H. Brak dowodu, że jedna zmiana modelu gwarantowałaby poprawne wskazanie.
+
+- [NFL, kapsuły przedmeczowe, str. 15](https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2015%20Capsules.pdf#page=15)
+- [DET, analiza przedmeczowa 16.12](https://www.detroitlions.com/news/nfc-north-where-all-four-teams-stand-heading-into-week-15-gibbs-miller-williams-cousins)
+- [Reuters, relacja](https://www.reuters.com/sports/nfl/interceptions-jahmyr-gibbs-2-tds-spark-lions-victory-over-vikings--flm-2026-12-21/)
+
+Po dodaniu potwierdzonego wyniku MIN: 8/14 = 57,14% na rozstrzygniętych, 6 porażek, 1 remis i 1 spotkanie jeszcze oczekujące. Pierwotne dane w pliku pozostają opatrzone godziną, by nie nadpisywać stanu historycznego.
+
+## Weryfikacja wielosezonowa
+
+GitHub Actions [run 50776550240](https://github.com/marcingrien-prog/nfl-forecast-feed/actions/runs/50776550240) zakończył się sukcesem, odtwarzając 5455 prognoz OOS 2005–2025. W okresie 2019–2025 (1871 meczów): 50% próg 1183/1865 = 63,4%; 65% próg 565/760 = 74,3%; 75% 235/302 = 77,8%; 80% 117/148 = 79,1%; 85% 47/57 = 82,5%. Ostatni próg odrzuca 97% próby i nadal ma 10 porażek. Pełne porównanie dostępne w [scorecardzie JSON](favorite-risk-holdout-2019-2025.json). Zgodność modeli i przewidywanego marginesu pomaga lekko w grupie niskich szans, ale od 70% nie usunęła żadnego dodatkowego meczu z tej próby. To rekonstrukcja historii na dzisiejszych danych, nie wynik prospektywny. Nie promujemy progu do produkcji.
+
+Uruchomiono drugie badanie: roczne uczenie korekty kalibracji oraz reszt punktowych ostatnich pięciu meczów (skorygowanych o pierwotne prognozy punktów), z odcięciem czasowym i buforem dla wcześniejszych spotkań. To eksperyment naprawiający niedoszacowaną aktualną formę, bez ingerencji w aplikację.
