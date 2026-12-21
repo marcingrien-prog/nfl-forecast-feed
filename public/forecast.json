@@ -2975,6 +2975,42 @@
             "away": "Jared Goff",
             "home": "Kirk Cousins"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-21T00:36:35.022572+00:00",
+          "kickoff_utc": "2026-12-21T01:20:00+00:00",
+          "prob_home": 0.5448143784560899,
+          "home_points": 22.95230906730095,
+          "away_points": 22.05733466976139,
+          "changes": [
+            {
+              "side": "away",
+              "role": "LT",
+              "before": "Larry Borom",
+              "after": "Chris Hubbard"
+            },
+            {
+              "side": "away",
+              "role": "RT",
+              "before": "Chris Hubbard",
+              "after": "Larry Borom"
+            }
+          ],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-20T16:40:00.495000+00:00",
+            "counts": {
+              "DET": 7,
+              "MIN": 6
+            },
+            "sha256": "f4c8ae7bf516edffb16bd1a20a172c747aa1bfe23f71f27738bdcfea877863a6"
+          },
+          "inactive_roles": [],
+          "qb": {
+            "away": "Jared Goff",
+            "home": "Kirk Cousins"
+          }
         }
       ]
     },
