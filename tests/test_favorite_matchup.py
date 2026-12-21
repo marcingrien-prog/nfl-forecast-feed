@@ -1,5 +1,5 @@
 import unittest
-from nfl_forecast.matchup_study import FIELDS, profiles, describe, models
+from nfl_forecast.matchup_study import FIELDS, profiles, describe, models, risk_ranking
 
 
 def schedule_row(week,day,home="A",away="B"):
@@ -41,6 +41,16 @@ class MatchupTests(unittest.TestCase):
         self.assertEqual(x["miss"]["n"],1)
         self.assertEqual(x["hit"]["postgame_favorite_minus_opponent"]["pass_epa"],-.4)
         self.assertEqual(x["miss"]["challenger_disagrees"]["pbp_logistic"],1)
+
+    def test_equal_coverage_risk_ranking(self):
+        rows=[dict(game_id=str(i),prob_home=.72+i*.001,pbp_logistic=.8-i*.05,
+                   hybrid_logistic=.75,hybrid_tree=.75,outcome_home=float(i<8)) for i in range(10)]
+        x=risk_ranking(rows)["0.7-1.0"]["alerts"]["0.2"]
+        self.assertEqual(x["prob_home"]["alerts"],2)
+        self.assertEqual(x["pbp_logistic"]["alerts"],2)
+        self.assertEqual(x["prob_home"]["caught_losses"],0)
+        self.assertEqual(x["pbp_logistic"]["caught_losses"],2)
+        self.assertEqual(x["pbp_logistic"]["false_alarms"],0)
 
     def test_model_outputs_finite(self):
         rows=[dict(features=[float(i%3)]*26,prob_home=.55,outcome_home=float(i%2)) for i in range(120)]
