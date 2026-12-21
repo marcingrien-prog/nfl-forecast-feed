@@ -5,6 +5,9 @@ on:
       - 'nfl_forecast/favorite_audit.py'
       - 'tests/test_favorite_audit.py'
       - 'nfl_forecast/favorite_form.py'
+      - 'nfl_forecast/personnel_inputs.py'
+      - 'nfl_forecast/personnel_study.py'
+      - 'tests/test_favorite_personnel.py'
       - 'nfl_forecast/matchup_study.py'
       - 'tests/test_favorite_matchup.py'
       - 'tests/test_favorite_form.py'
@@ -30,6 +33,15 @@ jobs:
         run: python -m pip install --retries 5 -r requirements-cloud.txt
       - name: Run unit tests
         run: python -m unittest discover -s tests -p 'test_favorite*.py' -v
+      - name: Check weekly NGS passing and PFR offensive line inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for tag in nextgen_stats snap_counts; do
+            gh api "repos/nflverse/nflverse-data/releases/tags/$tag" > "$RUNNER_TEMP/$tag.json"
+          done
+          env -u GH_TOKEN python -m nfl_forecast.personnel_inputs "$RUNNER_TEMP"
       - name: Rebuild historical predictions in runner only
         env:
           GH_TOKEN: ${{ github.token }}
@@ -63,6 +75,11 @@ jobs:
           OMP_NUM_THREADS: '2'
           OPENBLAS_NUM_THREADS: '2'
         run: python -m nfl_forecast.matchup_study
+      - name: Rebuild season 2026 for a second chronological comparison
+        run: |
+          python -m nfl_forecast.features --from-season 1999 --through-season 2026
+          python -m nfl_forecast.elo_tuned --through-season 2026
+          python -m nfl_forecast.tuned_model_backtest --through-season 2026
       - uses: actions/upload-artifact@v4
         with:
           name: favorite-risk-research-report
