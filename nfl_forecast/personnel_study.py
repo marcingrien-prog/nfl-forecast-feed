@@ -9,6 +9,7 @@ from pathlib import Path
 from .favorite_audit import index, pick, reconstruct_history
 from .favorite_form import kickoff, read_csv, metrics, fit_predict
 from .personnel_inputs import club, inputs
+from .personnel_charts import charts, audit
 from .matchup_study import aggregate, profiles, annual as matchup_annual
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,6 +92,7 @@ def create_rows(schedule, baseline, ngs, lines, contacts):
                      qb_both=bool(qh[2] and qa[2]),line_both=bool(nh and na))
             # Actual starters are beyond the cutoff. Used only after the row is built.
             for side,team,opp,prev in (("home",home,away,hprev),("away",away,home,aprev)):
+                row[side+"_previous"]=prev
                 actual=g.get(side+"_qb_id")
                 row[side+"_switch"]=bool(actual!=prev) if actual and prev else None
                 rec=dict(qb=actual,line=lines.get((gid,team)),
@@ -235,10 +237,19 @@ def main():
     if len(preds)!=len([r for r in base.values() if r["season"]>=2019]):
         raise ValueError("Missing predictions")
     results=dict(history=report(hist),replication=report(extra))
+    snapshots,chart_hashes=charts(ROOT)
+    results["chart_diagnostics"]={str(y):audit([r for r in preds if r["season"]==y],schedule,snapshots)
+                                  for y in (2025,2026)}
+    results["final_week_check"]={}
+    for final in (False, True):
+        sample=[r for r in hist if (r["week"]==(17 if r["season"]<=2020 else 18))==final]
+        results["final_week_check"]["last" if final else "earlier"]={
+            "all":observed_changes(sample),
+            "strong":observed_changes([r for r in sample if favored(r,"prob_home")>=.70])}
     results["annual"]={str(y):{k:dict(changes=v["changes"],alerts=v["week_alerts"])
                                 for k,v in compare([r for r in preds if r["season"]==y]).items()}
                         for y in range(2019,2027)}
-    results["provenance"]=dict(source=source.name,
+    results["provenance"]=dict(source=source.name,chart_hashes=chart_hashes,
         schedule_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
         predictions_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
         personnel_files={a["name"]:a["sha256"] for a in json.loads((ROOT/"data/archive/personnel-manifest.json").read_text())},
