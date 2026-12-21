@@ -1593,6 +1593,78 @@
       "rosters": {},
       "changes": [],
       "origin": "public/performance/forecasts.jsonl"
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-21T04:19:03.433766+00:00",
+      "kickoff_utc": "2026-12-22T01:15:00+00:00",
+      "source_sha256": "9a1bbc93e30b25c8787b870d8d691c676092fa8eb03c797fe05e945461eaa8e3",
+      "chart_sha256": "1e7c5f152a940b978d02ae128dbc81eb0f60a609522b84c78f6b8595ece350dc",
+      "prob_home": 0.6290233172354945,
+      "home_points": 26.035293323778575,
+      "away_points": 21.240324923070173,
+      "rosters": {
+        "away": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040699",
+              "name": "Will Campbell"
+            },
+            "LG": {
+              "id": "00-0036979",
+              "name": "Alijah Vera-Tucker"
+            },
+            "C": {
+              "id": "00-0040147",
+              "name": "Jared Wilson"
+            },
+            "RG": {
+              "id": "00-0034417",
+              "name": "Matt Pryor"
+            },
+            "RT": {
+              "id": "00-0031330",
+              "name": "Morgan Moses"
+            },
+            "QB": {
+              "id": "00-0038476",
+              "name": "Tommy DeVito"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-20T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036557",
+              "name": "Jaylon Moore"
+            },
+            "LG": {
+              "id": "00-0039844",
+              "name": "Kingsley Suamataia"
+            },
+            "C": {
+              "id": "00-0036623",
+              "name": "Creed Humphrey"
+            },
+            "RG": {
+              "id": "00-0036660",
+              "name": "Trey Smith"
+            },
+            "RT": {
+              "id": "00-0037807",
+              "name": "Joshua Ezeudu"
+            },
+            "QB": {
+              "id": "00-0033873",
+              "name": "Patrick Mahomes"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.7040931707800298
     }
   ],
   "2026_15_NO_TB": [
