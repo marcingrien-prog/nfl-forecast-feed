@@ -80,6 +80,11 @@ jobs:
           python -m nfl_forecast.features --from-season 1999 --through-season 2026
           python -m nfl_forecast.elo_tuned --through-season 2026
           python -m nfl_forecast.tuned_model_backtest --through-season 2026
+      - name: Evaluate personnel and challenge Week 15 generalization
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+        run: python -m nfl_forecast.personnel_study
       - uses: actions/upload-artifact@v4
         with:
           name: favorite-risk-research-report
@@ -87,3 +92,4 @@ jobs:
             public/experiments/favorite-risk-v1/report.json
             public/experiments/favorite-risk-v1/form-challenger.json
             public/experiments/favorite-risk-v1/matchup-study.json
+            public/experiments/favorite-risk-v1/personnel-study.json
