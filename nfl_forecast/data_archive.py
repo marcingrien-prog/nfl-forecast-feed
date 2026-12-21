@@ -1,6 +1,7 @@
 """Download and audit a pinned snapshot of nflverse release assets."""
 import argparse
 import hashlib
+import os
 import json
 import re
 import time
@@ -82,8 +83,17 @@ def main():
     parser.add_argument("--tags", nargs="+", choices=TAGS, default=list(TAGS))
     args = parser.parse_args()
     DEST.mkdir(parents=True, exist_ok=True)
-    releases = get_json(API)
+    metadata = os.environ.get("NFL_PBP_METADATA")
+    if metadata and args.tags == ["pbp"]:
+        release = json.loads(Path(metadata).read_text(encoding="utf-8"))
+        if release.get("tag_name") != "pbp" or not release.get("assets"):
+            raise ValueError("Invalid nflverse pbp release")
+        releases = [release]
+    else:
+        releases = get_json(API)
     assets = select_assets(releases, args.through_season, set(args.tags))
+    if not assets:
+        raise ValueError("No matching assets in release")
     catalog = {"source_api": API, "captured_utc": datetime.now(timezone.utc).isoformat(), "through_season": args.through_season, "assets": assets}
     (DEST / "catalog.json").write_text(json.dumps(catalog, indent=2), encoding="utf-8")
     print(f"Catalog: {len(assets)} assets, {sum(a['size'] for a in assets) / 1e6:.1f} MB", flush=True)

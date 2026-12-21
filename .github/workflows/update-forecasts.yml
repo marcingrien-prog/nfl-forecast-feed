@@ -1,8 +1,11 @@
 name: Update NFL forecasts
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update-forecasts.yml']
   schedule:
-    - cron: '27 9 * * 1,2,5'
+    - cron: '27 5,15 * * *'
 permissions:
   contents: write
 concurrency:
@@ -14,17 +17,69 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check whether today's forecast is already available
+        id: freshness
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          now = datetime.now(timezone.utc)
+          due = True
+          try:
+              stamp = datetime.fromisoformat(json.loads(Path('public/forecast.json').read_text())['source_retrieved_utc'])
+              status = json.loads(Path('public/status.json').read_text())
+              checked = datetime.fromisoformat(status['checked_utc'])
+              current = stamp if status['forecast_published'] else checked
+              due = current > now or current.astimezone(timezone.utc).date() != now.date()
+          except (ValueError, KeyError, TypeError, OSError):
+              pass
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('due=' + str(due or os.environ['GITHUB_EVENT_NAME'] != 'schedule').lower(), file=out)
+          PY
       - uses: actions/setup-python@v5
+        if: steps.freshness.outputs.due == 'true'
         with:
           python-version: '3.12'
       - name: Install free local dependencies
-        run: python -m pip install -r requirements-cloud.txt
+        if: steps.freshness.outputs.due == 'true'
+        run: python -m pip install --retries 5 -r requirements-cloud.txt
       - name: Download nflverse and calculate forecasts
-        run: python -m nfl_forecast.cloud_update
+        if: steps.freshness.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          export NFL_PBP_METADATA="$RUNNER_TEMP/pbp-release.json"
+          for delay in 0 60 180; do
+            sleep "$delay"
+            if gh api repos/nflverse/nflverse-data/releases/tags/pbp > "$NFL_PBP_METADATA" &&
+               env -u GH_TOKEN python -m nfl_forecast.cloud_update; then
+              python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          status = json.loads(Path('public/status.json').read_text())
+          if status['forecast_published']:
+              feed = json.loads(Path('public/forecast.json').read_text())
+              age = datetime.now(timezone.utc) - datetime.fromisoformat(feed['source_retrieved_utc'])
+              if not feed['games'] or not 0 <= age.total_seconds() < 7200:
+                  raise SystemExit('Empty or stale forecast')
+          elif status['upcoming_games_with_known_teams']:
+              raise SystemExit('Missing forecast')
+          PY
+              exit 0
+            fi
+          done
+          exit 1
       - name: Archive pregame context
+        if: steps.freshness.outputs.due == 'true'
         continue-on-error: true
         run: python -m nfl_forecast.pregame
       - name: Publish only derived JSON
+        if: steps.freshness.outputs.due == 'true'
         id: publish_feed
         run: |
           git config user.name "github-actions[bot]"
@@ -36,8 +91,10 @@ jobs:
             git push
           fi
       - name: Record and evaluate experimental forecasts
+        if: steps.publish_feed.outcome == 'success'
         run: python -m nfl_forecast.shadow_update
       - name: Publish the separate experiment archive
+        if: steps.publish_feed.outcome == 'success'
         run: |
           git add public/experiments/shadow-v1
           if ! git diff --cached --quiet; then
