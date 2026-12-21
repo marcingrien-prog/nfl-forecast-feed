@@ -189,6 +189,38 @@ def describe(rows):
     return result
 
 
+def risk_ranking(rows):
+    """Same cohort and same alert count: detect losses, not pick fewer games.
+    The comparator alerts the lowest baseline confidence in each fixed cohort.
+    The new candidate can warn against a favorite without reversing its pick.
+    """
+    output={}
+    for lo,hi in ((.5,.6),(.6,.7),(.7,.8),(.8,1.00001),(.7,1.00001)):
+        sample=[r for r in rows if r["outcome_home"]!=.5 and
+                lo<=max(r["prob_home"],1-r["prob_home"])<hi and pick(r["prob_home"])]
+        losses=sum(pick(r["prob_home"])!=pick(r["outcome_home"]) for r in sample)
+        def aligned(r,k):
+            return r[k] if r["prob_home"]>.5 else 1-r[k]
+        methods={k:(lambda r,k=k:aligned(r,k)) for k in MODELS}
+        # Discrepancy relative to baseline: lower means challenger is more skeptical.
+        methods["pbp_disagreement"] = lambda r:aligned(r,"pbp_logistic")-aligned(r,"prob_home")
+        methods["hybrid_disagreement"] = lambda r:aligned(r,"hybrid_logistic")-aligned(r,"prob_home")
+        block=dict(n=len(sample),losses=losses,alerts={})
+        for fraction in (.2,.3):
+            n=math.ceil(fraction*len(sample))
+            result={}
+            for name,key in methods.items():
+                flags=sorted(sample,key=lambda r:(key(r),r["game_id"]))[:n]
+                flagged=sum(pick(r["prob_home"])!=pick(r["outcome_home"]) for r in flags)
+                result[name]=dict(alerts=n,caught_losses=flagged,false_alarms=n-flagged,
+                                  precision=flagged/n if n else None,
+                                  recall=flagged/losses if losses else None,
+                                  unflagged_loss_rate=(losses-flagged)/(len(sample)-n) if len(sample)>n else None)
+            block["alerts"][str(fraction)]=result
+        output[f"{lo:.1f}-{min(hi,1):.1f}"]=block
+    return output
+
+
 def evaluate(rows):
     result={"all":{k:metrics(rows,k) for k in MODELS},"confidence_bands":{},"own_threshold":{}}
     # Cohorts are fixed by the original baseline, not the challenger.
@@ -232,6 +264,7 @@ def main():
                      "hit-or-sack proxy not full pressure; turnovers only scrimmage plays",
                      "no player availability, market odds or special teams; descriptive postgame stats not predictive inputs"],
         history_2019_2025=evaluate(holdout),historical_diagnostics=describe(holdout),
+        historical_risk_ranking=risk_ranking(holdout),
         historical_by_year={str(y):{k:metrics([r for r in holdout if r["season"]==y],k) for k in MODELS} for y in range(2019,2026)},
         current=evaluate(recent),current_diagnostics=describe(recent),current_games=recent)
     out=root/OUT;out.parent.mkdir(parents=True,exist_ok=True)
@@ -242,6 +275,7 @@ def main():
     digest["bands"]={k:{m:{"metrics":v["metrics"][m]} for m in MODELS}|{"diagnostics":{s:{"n":d["n"],"n_pbp":d["n_pbp"],"challenger_disagrees":d["challenger_disagrees"]} for s,d in v["diagnostics"].items()}} for k,v in report["history_2019_2025"]["confidence_bands"].items()}
     digest["current"]=report["current"]["all"]
     print("MATCHUP_STUDY_RESULT",json.dumps(digest,separators=(",",":"),allow_nan=False))
+    print("MATCHUP_RISK_RESULT",json.dumps({"ranking":report["historical_risk_ranking"],"matched_band_signals":{k:v["diagnostics"] for k,v in report["history_2019_2025"]["confidence_bands"].items()}},separators=(",",":"),allow_nan=False))
 
 
 if __name__=="__main__":
