@@ -8,6 +8,8 @@ on:
       - 'nfl_forecast/personnel_inputs.py'
       - 'nfl_forecast/personnel_charts.py'
       - 'nfl_forecast/personnel_study.py'
+      - 'nfl_forecast/qb_context.py'
+      - 'tests/test_favorite_qb_context.py'
       - 'tests/test_favorite_personnel.py'
       - 'nfl_forecast/matchup_study.py'
       - 'tests/test_favorite_matchup.py'
@@ -86,6 +88,8 @@ jobs:
           OMP_NUM_THREADS: '2'
           OPENBLAS_NUM_THREADS: '2'
         run: python -m nfl_forecast.personnel_study
+      - name: Separate QB changes, prior replacement performance and seeding
+        run: python -m nfl_forecast.qb_context
       - uses: actions/upload-artifact@v4
         with:
           name: favorite-risk-research-report
@@ -94,3 +98,4 @@ jobs:
             public/experiments/favorite-risk-v1/form-challenger.json
             public/experiments/favorite-risk-v1/matchup-study.json
             public/experiments/favorite-risk-v1/personnel-study.json
+            public/experiments/favorite-risk-v1/qb-context.json
