@@ -28,7 +28,11 @@ def download_inputs(folder):
         years = [int(y) for y in re.findall(r"(?<!\d)20\d\d(?!\d)",name)]
         if years and max(years)<2016:
             continue
-        if a["tag"] == "nextgen_stats" and "pass" not in name:
+        # Match nflreadr::load_snap_counts exactly. The release also contains a
+        # parallel snap_counts_new_ series: never merge two revisions of the same play counts.
+        if a["tag"] == "snap_counts" and not re.fullmatch(r"snap_counts_20[0-9]{2}\.parquet",name):
+            continue
+        if a["tag"] == "nextgen_stats" and name != "ngs_passing.parquet":
             continue
         if not re.fullmatch(r"[a-zA-Z0-9._-]+",name):
             raise ValueError(name)
@@ -36,6 +40,8 @@ def download_inputs(folder):
     for tag in tags:
         if not any(a["tag"]==tag for a in assets):
             raise ValueError(str([s["name"] for r in releases if r["tag_name"]==tag for s in r["assets"]])[:1500])
+    if {a["name"] for a in assets if a["tag"]=="snap_counts"} != {f"snap_counts_{y}.parquet" for y in range(2016,2027)}:
+        raise ValueError("Incomplete annual PFR series")
     print("Selected inputs", [a["name"] for a in assets], flush=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
         out = list(pool.map(download, assets))
