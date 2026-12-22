@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths: ['.github/workflows/update-forecasts.yml']
   schedule:
-    - cron: '27 5,15 * * *'
+    - cron: '27 5,9,15 * * *'
+    - cron: '41 4 * 1,9-12 2'
 permissions:
   contents: write
 concurrency:
@@ -19,26 +20,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Check whether today's forecast is already available
+      - name: Test round transitions
+        run: python -m unittest test_rollover
+      - name: Check the forecast date and remaining kickoffs
         id: freshness
-        run: |
-          python - <<'PY'
-          import json, os
-          from datetime import datetime, timezone
-          from pathlib import Path
-          now = datetime.now(timezone.utc)
-          due = True
-          try:
-              stamp = datetime.fromisoformat(json.loads(Path('public/forecast.json').read_text())['source_retrieved_utc'])
-              status = json.loads(Path('public/status.json').read_text())
-              checked = datetime.fromisoformat(status['checked_utc'])
-              current = stamp if status['forecast_published'] else checked
-              due = current > now or current.astimezone(timezone.utc).date() != now.date()
-          except (ValueError, KeyError, TypeError, OSError):
-              pass
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
-              print('due=' + str(due or os.environ['GITHUB_EVENT_NAME'] != 'schedule').lower(), file=out)
-          PY
+        run: python -m nfl_forecast.freshness
       - uses: actions/setup-python@v5
         if: steps.freshness.outputs.due == 'true'
         with:

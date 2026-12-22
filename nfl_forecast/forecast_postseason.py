@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from datetime import datetime
 import json
 import math
 from collections import defaultdict
@@ -13,7 +14,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from .__main__ import ROOT, RAW
-from .kickoff import kickoff_utc
+from .kickoff import is_upcoming, kickoff_utc
 from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
 
@@ -124,7 +125,8 @@ def run(source):
     for row in schedule:
         if row["game_type"] == "REG" and completed(row):
             known_teams[int(row["season"])].update((row["home_team"], row["away_team"]))
-    upcoming = [r for r in schedule if r["game_type"] in POST and not completed(r)
+    snapshot = datetime.fromisoformat(manifest["retrieved_utc"])
+    upcoming = [r for r in schedule if r["game_type"] in POST and is_upcoming(r, snapshot)
                 and r["home_team"] in known_teams[int(r["season"])]
                 and r["away_team"] in known_teams[int(r["season"])]]
     if not upcoming:

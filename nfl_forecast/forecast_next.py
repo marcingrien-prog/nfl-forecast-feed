@@ -15,7 +15,7 @@ from .features import CONTEXTS, game_plays, rate
 from .model_backtest import load_rows, vector
 from .elo_tuned import probability, ratings_before
 from .game_analysis import build as build_analysis
-from .kickoff import kickoff_utc
+from .kickoff import is_upcoming, kickoff_utc
 
 
 def blend_weight(end):
@@ -37,7 +37,8 @@ def main():
     manifest = json.loads(source.with_suffix(".json").read_text(encoding="utf-8-sig"))
     with source.open(encoding="utf-8-sig", newline="") as handle:
         schedule = [r for r in csv.DictReader(handle) if r["game_type"] == "REG"]
-    upcoming = [r for r in schedule if not r["home_score"] and not r["away_score"]]
+    snapshot = datetime.fromisoformat(manifest["retrieved_utc"])
+    upcoming = [r for r in schedule if is_upcoming(r, snapshot)]
     if not upcoming:
         raise ValueError("No upcoming REG games in snapshot")
     season, week = min((int(r["season"]), int(r["week"])) for r in upcoming)
