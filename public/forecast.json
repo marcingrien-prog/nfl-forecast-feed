@@ -1,83 +1,1427 @@
 {
   "schema_version": 2,
   "season": 2026,
-  "week": 15,
-  "source_sha256": "9a1bbc93e30b25c8787b870d8d691c676092fa8eb03c797fe05e945461eaa8e3",
-  "source_retrieved_utc": "2026-12-21T04:18:38.053918+00:00",
+  "week": 16,
+  "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+  "source_retrieved_utc": "2026-12-22T04:48:34.827154+00:00",
   "games": [
     {
-      "game_id": "2026_15_DET_MIN",
+      "game_id": "2026_16_HOU_PHI",
       "season": 2026,
-      "week": 15,
-      "gameday": "2026-12-20",
-      "home_team": "MIN",
-      "away_team": "DET",
-      "prob_home": 0.5448143784560899,
-      "home_points": 22.95230906730089,
-      "away_points": 22.05733466976134,
-      "home_points_80_low": 10.343521071914209,
-      "home_points_80_high": 35.56109706268757,
-      "away_points_80_low": 9.749609136563285,
-      "away_points_80_high": 34.36506020295939,
-      "kickoff_utc": "2026-12-21T01:20:00+00:00",
-      "prob_home_elo": 0.559424724313875,
-      "prob_home_situational": 0.5177832595679267,
+      "week": 16,
+      "gameday": "2026-12-24",
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "prob_home": 0.3626184124620356,
+      "home_points": 20.062000208849405,
+      "away_points": 24.453718703507743,
+      "home_points_80_low": 7.453212213462722,
+      "home_points_80_high": 32.67078820423609,
+      "away_points_80_low": 12.145993170309689,
+      "away_points_80_high": 36.7614442367058,
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "prob_home_elo": 0.3810407247353078,
+      "prob_home_situational": 0.3285346393535196,
       "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
-        "cutoff": "before_2026_week_15",
+        "cutoff": "before_2026_week_16",
         "home": {
           "offense": {
             "all": {
-              "plays": 763,
-              "pass_plays": 437,
-              "successful_plays": 341
+              "plays": 799,
+              "pass_plays": 483,
+              "successful_plays": 327
             },
             "early_down": {
-              "plays": 577,
-              "pass_plays": 290,
-              "successful_plays": 268
+              "plays": 595,
+              "pass_plays": 322,
+              "successful_plays": 258
             },
             "third_short": {
-              "plays": 44,
-              "pass_plays": 27,
-              "successful_plays": 28
+              "plays": 34,
+              "pass_plays": 13,
+              "successful_plays": 14
             },
             "third_long": {
-              "plays": 66,
-              "pass_plays": 57,
-              "successful_plays": 16
+              "plays": 89,
+              "pass_plays": 80,
+              "successful_plays": 20
             },
             "red_zone": {
-              "plays": 96,
-              "pass_plays": 60,
-              "successful_plays": 37
+              "plays": 87,
+              "pass_plays": 31,
+              "successful_plays": 40
             }
           },
           "defense": {
             "all": {
-              "plays_faced": 758,
-              "pass_plays_faced": 428,
-              "successful_plays_allowed": 319
+              "plays_faced": 922,
+              "pass_plays_faced": 487,
+              "successful_plays_allowed": 436
             },
             "early_down": {
-              "plays_faced": 575,
-              "pass_plays_faced": 292,
-              "successful_plays_allowed": 256
+              "plays_faced": 696,
+              "pass_plays_faced": 338,
+              "successful_plays_allowed": 334
             },
             "third_short": {
-              "plays_faced": 41,
-              "pass_plays_faced": 18,
-              "successful_plays_allowed": 19
+              "plays_faced": 64,
+              "pass_plays_faced": 28,
+              "successful_plays_allowed": 43
             },
             "third_long": {
-              "plays_faced": 71,
-              "pass_plays_faced": 64,
-              "successful_plays_allowed": 10
+              "plays_faced": 89,
+              "pass_plays_faced": 68,
+              "successful_plays_allowed": 23
             },
             "red_zone": {
-              "plays_faced": 84,
-              "pass_plays_faced": 43,
+              "plays_faced": 168,
+              "pass_plays_faced": 78,
+              "successful_plays_allowed": 77
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 885,
+              "pass_plays": 551,
+              "successful_plays": 405
+            },
+            "early_down": {
+              "plays": 680,
+              "pass_plays": 391,
+              "successful_plays": 322
+            },
+            "third_short": {
+              "plays": 53,
+              "pass_plays": 28,
+              "successful_plays": 31
+            },
+            "third_long": {
+              "plays": 86,
+              "pass_plays": 79,
+              "successful_plays": 23
+            },
+            "red_zone": {
+              "plays": 119,
+              "pass_plays": 69,
+              "successful_plays": 48
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 860,
+              "pass_plays_faced": 479,
+              "successful_plays_allowed": 383
+            },
+            "early_down": {
+              "plays_faced": 654,
+              "pass_plays_faced": 328,
+              "successful_plays_allowed": 301
+            },
+            "third_short": {
+              "plays_faced": 44,
+              "pass_plays_faced": 14,
+              "successful_plays_allowed": 32
+            },
+            "third_long": {
+              "plays_faced": 76,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 13
+            },
+            "red_zone": {
+              "plays_faced": 118,
+              "pass_plays_faced": 49,
+              "successful_plays_allowed": 51
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje HOU, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 84 pkt Elo. To daje HOU 61,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę HOU o 2,2 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -2.179038535687825,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak PHI zdoła ograniczyć długie trzecie próby. Przed kolejką PHI notowało 43,4% udanych zagrań na pierwszej i drugiej próbie, a obrona HOU pozwalała rywalom na 46,0% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0036389": 0.13602645951362063,
+          "00-0038400": -0.007140807343806457,
+          "00-0039398": 7.710275893139715e-18
+        },
+        "away": {
+          "00-0036898": -0.27150126096936195,
+          "00-0039163": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017147+00:00",
+          "kickoff_utc": "2026-12-25T01:15:00+00:00",
+          "prob_home": 0.3626184124620356,
+          "home_points": 20.062000208849405,
+          "away_points": 24.453718703507743,
+          "changes": [],
+          "scenario_home": 0.3626184124620356,
+          "qb": {
+            "away": "C.J. Stroud",
+            "home": "Joe Milton III"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-25",
+      "home_team": "CHI",
+      "away_team": "GB",
+      "prob_home": 0.7048721314823468,
+      "home_points": 27.209457473343303,
+      "away_points": 19.84033722190965,
+      "home_points_80_low": 14.60066947795662,
+      "home_points_80_high": 39.818245468729984,
+      "away_points_80_low": 7.5326116887115955,
+      "away_points_80_high": 32.1480627551077,
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "prob_home_elo": 0.7156540506688516,
+      "prob_home_situational": 0.684924120517385,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 930,
+              "pass_plays": 506,
+              "successful_plays": 459
+            },
+            "early_down": {
+              "plays": 715,
+              "pass_plays": 357,
+              "successful_plays": 359
+            },
+            "third_short": {
+              "plays": 61,
+              "pass_plays": 26,
+              "successful_plays": 36
+            },
+            "third_long": {
+              "plays": 61,
+              "pass_plays": 54,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 166,
+              "pass_plays": 72,
+              "successful_plays": 84
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 804,
+              "pass_plays_faced": 485,
+              "successful_plays_allowed": 353
+            },
+            "early_down": {
+              "plays_faced": 613,
+              "pass_plays_faced": 333,
+              "successful_plays_allowed": 295
+            },
+            "third_short": {
+              "plays_faced": 33,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 15
+            },
+            "third_long": {
+              "plays_faced": 78,
+              "pass_plays_faced": 67,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 115,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 52
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 839,
+              "pass_plays": 527,
+              "successful_plays": 390
+            },
+            "early_down": {
+              "plays": 645,
+              "pass_plays": 367,
+              "successful_plays": 308
+            },
+            "third_short": {
+              "plays": 50,
+              "pass_plays": 30,
+              "successful_plays": 32
+            },
+            "third_long": {
+              "plays": 67,
+              "pass_plays": 63,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 143,
+              "pass_plays": 71,
+              "successful_plays": 63
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 893,
+              "pass_plays_faced": 488,
+              "successful_plays_allowed": 439
+            },
+            "early_down": {
+              "plays_faced": 686,
+              "pass_plays_faced": 342,
+              "successful_plays_allowed": 346
+            },
+            "third_short": {
+              "plays_faced": 55,
+              "pass_plays_faced": 24,
+              "successful_plays_allowed": 37
+            },
+            "third_long": {
+              "plays_faced": 70,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 19
+            },
+            "red_zone": {
+              "plays_faced": 149,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 72
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje CHI, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 160 pkt Elo. To daje CHI 71,6% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę GB o 0,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.45296499085878467,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak GB zdoła ograniczyć długie trzecie próby. Przed kolejką GB notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona CHI pozwalała rywalom na 48,1% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0028986": -0.4179239184235711,
+          "00-0038416": -0.31796446667610967,
+          "00-0039918": 0.0
+        },
+        "away": {
+          "00-0028118": -0.19516124745230348,
+          "00-0036264": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017227+00:00",
+          "kickoff_utc": "2026-12-25T18:00:00+00:00",
+          "prob_home": 0.7048721314823468,
+          "home_points": 27.209457473343303,
+          "away_points": 19.84033722190965,
+          "changes": [],
+          "scenario_home": 0.7048721314823468,
+          "qb": {
+            "away": "Jordan Love",
+            "home": "Caleb Williams"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-25",
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "prob_home": 0.46141871654051214,
+      "home_points": 21.84908397658175,
+      "away_points": 23.623110423907598,
+      "home_points_80_low": 9.240295981195066,
+      "home_points_80_high": 34.45787197196843,
+      "away_points_80_low": 11.315384890709543,
+      "away_points_80_high": 35.93083595710565,
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "prob_home_elo": 0.44870133767570664,
+      "prob_home_situational": 0.48494759007893007,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 836,
+              "pass_plays": 489,
+              "successful_plays": 380
+            },
+            "early_down": {
+              "plays": 649,
+              "pass_plays": 349,
+              "successful_plays": 310
+            },
+            "third_short": {
+              "plays": 51,
+              "pass_plays": 23,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 63,
+              "pass_plays": 58,
+              "successful_plays": 10
+            },
+            "red_zone": {
+              "plays": 110,
+              "pass_plays": 58,
+              "successful_plays": 52
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 896,
+              "pass_plays_faced": 519,
+              "successful_plays_allowed": 386
+            },
+            "early_down": {
+              "plays_faced": 674,
+              "pass_plays_faced": 362,
+              "successful_plays_allowed": 295
+            },
+            "third_short": {
+              "plays_faced": 62,
+              "pass_plays_faced": 25,
+              "successful_plays_allowed": 37
+            },
+            "third_long": {
+              "plays_faced": 80,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 23
+            },
+            "red_zone": {
+              "plays_faced": 113,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 43
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 871,
+              "pass_plays": 443,
+              "successful_plays": 448
+            },
+            "early_down": {
+              "plays": 688,
+              "pass_plays": 317,
+              "successful_plays": 356
+            },
+            "third_short": {
+              "plays": 46,
+              "pass_plays": 15,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 68,
+              "pass_plays": 58,
+              "successful_plays": 19
+            },
+            "red_zone": {
+              "plays": 167,
+              "pass_plays": 69,
+              "successful_plays": 75
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 856,
+              "pass_plays_faced": 533,
+              "successful_plays_allowed": 410
+            },
+            "early_down": {
+              "plays_faced": 662,
+              "pass_plays_faced": 382,
+              "successful_plays_allowed": 334
+            },
+            "third_short": {
+              "plays_faced": 48,
+              "pass_plays_faced": 26,
+              "successful_plays_allowed": 29
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 125,
+              "pass_plays_faced": 76,
+              "successful_plays_allowed": 62
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje BUF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 36 pkt Elo. To daje BUF 55,1% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DEN o 1,1 pkt proc. Największy wkład w tym kierunku ma grupa cech „udział podań”.",
+        "profile_delta_home_pp": 1.1377500107116876,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak DEN zdoła ograniczyć długie trzecie próby. Przed kolejką DEN notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona BUF pozwalała rywalom na 50,5% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0035264": -0.1536674537334554,
+          "00-0036879": -0.3093515010676837,
+          "00-0039732": 0.0
+        },
+        "away": {
+          "00-0034577": -0.31062334181997664,
+          "00-0034857": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017249+00:00",
+          "kickoff_utc": "2026-12-25T21:30:00+00:00",
+          "prob_home": 0.46141871654051214,
+          "home_points": 21.84908397658175,
+          "away_points": 23.623110423907598,
+          "changes": [],
+          "scenario_home": 0.4614187165405121,
+          "qb": {
+            "away": "Josh Allen",
+            "home": "Bo Nix"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-25",
+      "home_team": "SEA",
+      "away_team": "LA",
+      "prob_home": 0.6363007704436041,
+      "home_points": 24.08806912635771,
+      "away_points": 21.072628230049293,
+      "home_points_80_low": 11.479281130971026,
+      "home_points_80_high": 36.696857121744394,
+      "away_points_80_low": 8.76490269685124,
+      "away_points_80_high": 33.38035376324735,
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "prob_home_elo": 0.6426861526913881,
+      "prob_home_situational": 0.6244869483502521,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 833,
+              "pass_plays": 427,
+              "successful_plays": 399
+            },
+            "early_down": {
+              "plays": 650,
+              "pass_plays": 296,
+              "successful_plays": 320
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 20,
+              "successful_plays": 26
+            },
+            "third_long": {
+              "plays": 70,
+              "pass_plays": 54,
+              "successful_plays": 24
+            },
+            "red_zone": {
+              "plays": 138,
+              "pass_plays": 60,
+              "successful_plays": 64
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 820,
+              "pass_plays_faced": 466,
+              "successful_plays_allowed": 351
+            },
+            "early_down": {
+              "plays_faced": 610,
+              "pass_plays_faced": 311,
+              "successful_plays_allowed": 271
+            },
+            "third_short": {
+              "plays_faced": 56,
+              "pass_plays_faced": 29,
+              "successful_plays_allowed": 24
+            },
+            "third_long": {
+              "plays_faced": 74,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 18
+            },
+            "red_zone": {
+              "plays_faced": 102,
+              "pass_plays_faced": 49,
+              "successful_plays_allowed": 51
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 905,
+              "pass_plays": 501,
+              "successful_plays": 489
+            },
+            "early_down": {
+              "plays": 725,
+              "pass_plays": 379,
+              "successful_plays": 409
+            },
+            "third_short": {
+              "plays": 52,
+              "pass_plays": 21,
+              "successful_plays": 38
+            },
+            "third_long": {
+              "plays": 50,
+              "pass_plays": 41,
+              "successful_plays": 9
+            },
+            "red_zone": {
+              "plays": 160,
+              "pass_plays": 81,
+              "successful_plays": 88
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 799,
+              "pass_plays_faced": 459,
+              "successful_plays_allowed": 375
+            },
+            "early_down": {
+              "plays_faced": 613,
+              "pass_plays_faced": 314,
+              "successful_plays_allowed": 307
+            },
+            "third_short": {
+              "plays_faced": 52,
+              "pass_plays_faced": 24,
+              "successful_plays_allowed": 30
+            },
+            "third_long": {
+              "plays_faced": 54,
+              "pass_plays_faced": 52,
+              "successful_plays_allowed": 8
+            },
+            "red_zone": {
+              "plays_faced": 116,
+              "pass_plays_faced": 54,
+              "successful_plays_allowed": 50
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje SEA, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 102 pkt Elo. To daje SEA 64,3% w samym Elo. Profile zagrywek mają niewielki łączny wpływ przy tym samym Elo.",
+        "profile_delta_home_pp": -0.18532951161801164,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak LA zdoła ograniczyć długie trzecie próby. Przed kolejką LA notowało 56,4% udanych zagrań na pierwszej i drugiej próbie, a obrona SEA pozwalała rywalom na 44,4% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0033319": 0.05164421854808149,
+          "00-0034869": 0.011414737861480033,
+          "00-0035704": -0.05707368930740015,
+          "00-0040673": -0.06491046228427205
+        },
+        "away": {
+          "00-0026498": -1.542055178627943e-17,
+          "00-0039107": -0.127854944513091
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017265+00:00",
+          "kickoff_utc": "2026-12-26T01:15:00+00:00",
+          "prob_home": 0.6363007704436041,
+          "home_points": 24.08806912635771,
+          "away_points": 21.072628230049293,
+          "changes": [],
+          "scenario_home": 0.6389382609055888,
+          "qb": {
+            "away": "Matthew Stafford",
+            "home": "Sam Darnold"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "ATL",
+      "away_team": "TB",
+      "prob_home": 0.48875485909455924,
+      "home_points": 20.561963336066682,
+      "away_points": 22.228220201734526,
+      "home_points_80_low": 7.95317534068,
+      "home_points_80_high": 33.17075133145337,
+      "away_points_80_low": 9.920494668536472,
+      "away_points_80_high": 34.53594573493258,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.5108067254051237,
+      "prob_home_situational": 0.4479559193741055,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 836,
+              "pass_plays": 464,
+              "successful_plays": 372
+            },
+            "early_down": {
+              "plays": 633,
+              "pass_plays": 312,
+              "successful_plays": 302
+            },
+            "third_short": {
+              "plays": 49,
+              "pass_plays": 21,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 72,
+              "pass_plays": 68,
+              "successful_plays": 14
+            },
+            "red_zone": {
+              "plays": 126,
+              "pass_plays": 66,
+              "successful_plays": 55
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 869,
+              "pass_plays_faced": 493,
+              "successful_plays_allowed": 428
+            },
+            "early_down": {
+              "plays_faced": 671,
+              "pass_plays_faced": 347,
+              "successful_plays_allowed": 342
+            },
+            "third_short": {
+              "plays_faced": 55,
+              "pass_plays_faced": 28,
+              "successful_plays_allowed": 39
+            },
+            "third_long": {
+              "plays_faced": 61,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 140,
+              "pass_plays_faced": 76,
+              "successful_plays_allowed": 72
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 887,
+              "pass_plays": 470,
+              "successful_plays": 424
+            },
+            "early_down": {
+              "plays": 666,
+              "pass_plays": 314,
+              "successful_plays": 332
+            },
+            "third_short": {
+              "plays": 65,
+              "pass_plays": 32,
+              "successful_plays": 43
+            },
+            "third_long": {
+              "plays": 85,
+              "pass_plays": 68,
+              "successful_plays": 18
+            },
+            "red_zone": {
+              "plays": 153,
+              "pass_plays": 72,
+              "successful_plays": 82
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 796,
+              "pass_plays_faced": 481,
+              "successful_plays_allowed": 361
+            },
+            "early_down": {
+              "plays_faced": 610,
+              "pass_plays_faced": 342,
+              "successful_plays_allowed": 287
+            },
+            "third_short": {
+              "plays_faced": 49,
+              "pass_plays_faced": 27,
+              "successful_plays_allowed": 30
+            },
+            "third_long": {
+              "plays_faced": 62,
+              "pass_plays_faced": 55,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 125,
+              "pass_plays_faced": 63,
+              "successful_plays_allowed": 54
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo ocenia siłę obu drużyn podobnie po uwzględnieniu stadionu. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę TB o 2,1 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”. Pełna prognoza minimalną przewagę przypisuje drugiej drużynie.",
+        "profile_delta_home_pp": -2.144173628819518,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak ATL zdoła ograniczyć długie trzecie próby. Przed kolejką ATL notowało 47,7% udanych zagrań na pierwszej i drugiej próbie, a obrona TB pozwalała rywalom na 47,0% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0027973": -0.038603793745316715,
+          "00-0035710": -0.18343421348915462,
+          "00-0039917": 0.019301896872658365,
+          "00-0041194": -0.06201531653490787
+        },
+        "away": {
+          "00-0034855": 0.0,
+          "00-0035282": -0.013762252723778819,
+          "00-0041251": -0.05436477025537555
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017280+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.48875485909455924,
+          "home_points": 20.561963336066682,
+          "away_points": 22.228220201734526,
+          "changes": [],
+          "scenario_home": 0.4791141745266908,
+          "qb": {
+            "away": "Baker Mayfield",
+            "home": "Andy Dalton"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "BAL",
+      "away_team": "CLE",
+      "prob_home": 0.49676333396129496,
+      "home_points": 22.358247786748944,
+      "away_points": 22.572771488276597,
+      "home_points_80_low": 9.749459791362261,
+      "home_points_80_high": 34.967035782135625,
+      "away_points_80_low": 10.265045955078543,
+      "away_points_80_high": 34.88049702147465,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.5075020452506793,
+      "prob_home_situational": 0.47689526345875194,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 825,
+              "pass_plays": 454,
+              "successful_plays": 397
+            },
+            "early_down": {
+              "plays": 646,
+              "pass_plays": 319,
+              "successful_plays": 333
+            },
+            "third_short": {
+              "plays": 41,
+              "pass_plays": 18,
+              "successful_plays": 18
+            },
+            "third_long": {
+              "plays": 72,
+              "pass_plays": 67,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 123,
+              "pass_plays": 52,
+              "successful_plays": 59
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 894,
+              "pass_plays_faced": 502,
+              "successful_plays_allowed": 418
+            },
+            "early_down": {
+              "plays_faced": 675,
+              "pass_plays_faced": 341,
+              "successful_plays_allowed": 331
+            },
+            "third_short": {
+              "plays_faced": 47,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 24
+            },
+            "third_long": {
+              "plays_faced": 78,
+              "pass_plays_faced": 68,
+              "successful_plays_allowed": 21
+            },
+            "red_zone": {
+              "plays_faced": 147,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 70
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 852,
+              "pass_plays": 488,
+              "successful_plays": 399
+            },
+            "early_down": {
+              "plays": 654,
+              "pass_plays": 351,
+              "successful_plays": 324
+            },
+            "third_short": {
+              "plays": 45,
+              "pass_plays": 15,
+              "successful_plays": 28
+            },
+            "third_long": {
+              "plays": 69,
+              "pass_plays": 58,
+              "successful_plays": 11
+            },
+            "red_zone": {
+              "plays": 103,
+              "pass_plays": 46,
+              "successful_plays": 47
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 849,
+              "pass_plays_faced": 494,
+              "successful_plays_allowed": 378
+            },
+            "early_down": {
+              "plays_faced": 648,
+              "pass_plays_faced": 347,
+              "successful_plays_allowed": 302
+            },
+            "third_short": {
+              "plays_faced": 53,
+              "pass_plays_faced": 24,
+              "successful_plays_allowed": 31
+            },
+            "third_long": {
+              "plays_faced": 87,
+              "pass_plays_faced": 71,
+              "successful_plays_allowed": 17
+            },
+            "red_zone": {
+              "plays_faced": 124,
+              "pass_plays_faced": 71,
+              "successful_plays_allowed": 56
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo ocenia siłę obu drużyn podobnie po uwzględnieniu stadionu. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę CLE o 1,0 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”. Pełna prognoza minimalną przewagę przypisuje drugiej drużynie.",
+        "profile_delta_home_pp": -1.0232639008931712,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak BAL zdoła ograniczyć długie trzecie próby. Przed kolejką BAL notowało 51,5% udanych zagrań na pierwszej i drugiej próbie, a obrona CLE pozwalała rywalom na 46,6% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0033119": 0.03460355207257044,
+          "00-0034796": 0.19031648142275406,
+          "00-0035993": 0.011498372505528376,
+          "00-0037327": -0.18240179552839614,
+          "00-0040981": -0.14991258079581019
+        },
+        "away": {
+          "00-0033537": 0.06982966675735933,
+          "00-0040668": -0.03491483337867968,
+          "00-0040704": -0.0647660363581587
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017292+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.49676333396129496,
+          "home_points": 22.358247786748944,
+          "away_points": 22.572771488276597,
+          "changes": [],
+          "scenario_home": 0.514139114484124,
+          "qb": {
+            "away": "Shedeur Sanders",
+            "home": "Jacoby Brissett"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-26",
+      "home_team": "IND",
+      "away_team": "CIN",
+      "prob_home": 0.30471341149665393,
+      "home_points": 20.323389171194847,
+      "away_points": 27.05625812556113,
+      "home_points_80_low": 7.7146011758081645,
+      "home_points_80_high": 32.93217716658153,
+      "away_points_80_low": 14.748532592363075,
+      "away_points_80_high": 39.36398365875918,
+      "kickoff_utc": "2026-12-26T21:30:00+00:00",
+      "prob_home_elo": 0.3436323618803169,
+      "prob_home_situational": 0.23270808150217207,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 871,
+              "pass_plays": 474,
+              "successful_plays": 397
+            },
+            "early_down": {
+              "plays": 661,
+              "pass_plays": 329,
+              "successful_plays": 317
+            },
+            "third_short": {
+              "plays": 53,
+              "pass_plays": 17,
+              "successful_plays": 30
+            },
+            "third_long": {
+              "plays": 72,
+              "pass_plays": 60,
+              "successful_plays": 12
+            },
+            "red_zone": {
+              "plays": 118,
+              "pass_plays": 47,
+              "successful_plays": 56
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 815,
+              "pass_plays_faced": 443,
+              "successful_plays_allowed": 377
+            },
+            "early_down": {
+              "plays_faced": 631,
+              "pass_plays_faced": 303,
+              "successful_plays_allowed": 314
+            },
+            "third_short": {
+              "plays_faced": 33,
+              "pass_plays_faced": 18,
+              "successful_plays_allowed": 15
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 60,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 100,
+              "pass_plays_faced": 57,
+              "successful_plays_allowed": 39
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 848,
+              "pass_plays": 544,
+              "successful_plays": 449
+            },
+            "early_down": {
+              "plays": 670,
+              "pass_plays": 407,
+              "successful_plays": 364
+            },
+            "third_short": {
+              "plays": 56,
+              "pass_plays": 29,
+              "successful_plays": 36
+            },
+            "third_long": {
+              "plays": 56,
+              "pass_plays": 48,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 133,
+              "pass_plays": 78,
+              "successful_plays": 75
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 851,
+              "pass_plays_faced": 496,
+              "successful_plays_allowed": 408
+            },
+            "early_down": {
+              "plays_faced": 656,
+              "pass_plays_faced": 351,
+              "successful_plays_allowed": 319
+            },
+            "third_short": {
+              "plays_faced": 50,
+              "pass_plays_faced": 20,
               "successful_plays_allowed": 36
+            },
+            "third_long": {
+              "plays_faced": 74,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 22
+            },
+            "red_zone": {
+              "plays_faced": 141,
+              "pass_plays_faced": 70,
+              "successful_plays_allowed": 49
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje CIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 112 pkt Elo. To daje CIN 65,6% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę CIN o 4,3 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -4.331348451856002,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak IND zdoła ograniczyć długie trzecie próby. Przed kolejką IND notowało 48,0% udanych zagrań na pierwszej i drugiej próbie, a obrona CIN pozwalała rywalom na 48,6% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0036679": 0.13640150232986367,
+          "00-0039164": 0.028522493621418964,
+          "00-0040206": 0.06566562645647574
+        },
+        "away": {
+          "00-0026158": -0.3998267094269881,
+          "00-0036442": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017307+00:00",
+          "kickoff_utc": "2026-12-26T21:30:00+00:00",
+          "prob_home": 0.30471341149665393,
+          "home_points": 20.323389171194847,
+          "away_points": 27.05625812556113,
+          "changes": [],
+          "scenario_home": 0.3107897102120492,
+          "qb": {
+            "away": "Joe Burrow",
+            "home": "Anthony Richardson Sr."
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "prob_home": 0.4425309508588216,
+      "home_points": 18.7939534535776,
+      "away_points": 21.718102367602405,
+      "home_points_80_low": 6.185165458190918,
+      "home_points_80_high": 31.402741448964285,
+      "away_points_80_low": 9.410376834404351,
+      "away_points_80_high": 34.02582790080046,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.46990625136169584,
+      "prob_home_situational": 0.39188293679431585,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 788,
+              "pass_plays": 439,
+              "successful_plays": 298
+            },
+            "early_down": {
+              "plays": 584,
+              "pass_plays": 299,
+              "successful_plays": 228
+            },
+            "third_short": {
+              "plays": 37,
+              "pass_plays": 15,
+              "successful_plays": 22
+            },
+            "third_long": {
+              "plays": 90,
+              "pass_plays": 69,
+              "successful_plays": 15
+            },
+            "red_zone": {
+              "plays": 92,
+              "pass_plays": 40,
+              "successful_plays": 32
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 825,
+              "pass_plays_faced": 419,
+              "successful_plays_allowed": 434
+            },
+            "early_down": {
+              "plays_faced": 634,
+              "pass_plays_faced": 290,
+              "successful_plays_allowed": 337
+            },
+            "third_short": {
+              "plays_faced": 65,
+              "pass_plays_faced": 31,
+              "successful_plays_allowed": 47
+            },
+            "third_long": {
+              "plays_faced": 59,
+              "pass_plays_faced": 48,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 157,
+              "pass_plays_faced": 79,
+              "successful_plays_allowed": 85
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 843,
+              "pass_plays": 461,
+              "successful_plays": 350
+            },
+            "early_down": {
+              "plays": 625,
+              "pass_plays": 294,
+              "successful_plays": 267
+            },
+            "third_short": {
+              "plays": 43,
+              "pass_plays": 19,
+              "successful_plays": 27
+            },
+            "third_long": {
+              "plays": 89,
+              "pass_plays": 74,
+              "successful_plays": 18
+            },
+            "red_zone": {
+              "plays": 114,
+              "pass_plays": 55,
+              "successful_plays": 46
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 862,
+              "pass_plays_faced": 458,
+              "successful_plays_allowed": 417
+            },
+            "early_down": {
+              "plays_faced": 673,
+              "pass_plays_faced": 324,
+              "successful_plays_allowed": 333
+            },
+            "third_short": {
+              "plays_faced": 48,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 25
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 60,
+              "successful_plays_allowed": 23
+            },
+            "red_zone": {
+              "plays_faced": 145,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 64
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje LAC, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 21 pkt Elo. To daje LAC 53,0% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę LAC o 2,8 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -2.805309263704175,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak MIA zdoła ograniczyć długie trzecie próby. Przed kolejką MIA notowało 39,0% udanych zagrań na pierwszej i drugiej próbie, a obrona LAC pozwalała rywalom na 49,5% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0038128": 0.2554240949810786,
+          "00-0040014": -3.084110357255886e-17,
+          "00-0040398": -0.10760207361877207
+        },
+        "away": {
+          "00-0035100": 0.06523621555827376,
+          "00-0036355": -0.0005806007628812444,
+          "00-0037012": -0.13221353060751176,
+          "00-0040464": 0.0029030038144062377
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017319+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.4425309508588216,
+          "home_points": 18.7939534535776,
+          "away_points": 21.718102367602405,
+          "changes": [],
+          "scenario_home": 0.5062766999162686,
+          "qb": {
+            "away": "Justin Herbert",
+            "home": "Malik Willis"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-26",
+      "home_team": "MIN",
+      "away_team": "WAS",
+      "prob_home": 0.7604573806446011,
+      "home_points": 25.905486658019107,
+      "away_points": 17.65241317497956,
+      "home_points_80_low": 13.296698662632425,
+      "home_points_80_high": 38.51427465340579,
+      "away_points_80_low": 5.344687641781507,
+      "away_points_80_high": 29.960138708177617,
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "prob_home_elo": 0.7584034473947904,
+      "prob_home_situational": 0.7642574353732443,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 831,
+              "pass_plays": 487,
+              "successful_plays": 380
+            },
+            "early_down": {
+              "plays": 631,
+              "pass_plays": 329,
+              "successful_plays": 301
+            },
+            "third_short": {
+              "plays": 47,
+              "pass_plays": 28,
+              "successful_plays": 29
+            },
+            "third_long": {
+              "plays": 73,
+              "pass_plays": 64,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 100,
+              "pass_plays": 64,
+              "successful_plays": 41
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 813,
+              "pass_plays_faced": 455,
+              "successful_plays_allowed": 341
+            },
+            "early_down": {
+              "plays_faced": 616,
+              "pass_plays_faced": 309,
+              "successful_plays_allowed": 272
+            },
+            "third_short": {
+              "plays_faced": 43,
+              "pass_plays_faced": 18,
+              "successful_plays_allowed": 21
+            },
+            "third_long": {
+              "plays_faced": 77,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 11
+            },
+            "red_zone": {
+              "plays_faced": 88,
+              "pass_plays_faced": 45,
+              "successful_plays_allowed": 37
             }
           }
         },
@@ -85,213 +1429,337 @@
           "offense": {
             "all": {
               "plays": 829,
-              "pass_plays": 458,
-              "successful_plays": 445
+              "pass_plays": 461,
+              "successful_plays": 383
             },
             "early_down": {
-              "plays": 655,
-              "pass_plays": 326,
-              "successful_plays": 370
+              "plays": 636,
+              "pass_plays": 318,
+              "successful_plays": 312
             },
             "third_short": {
               "plays": 44,
-              "pass_plays": 22,
-              "successful_plays": 24
+              "pass_plays": 20,
+              "successful_plays": 26
             },
             "third_long": {
-              "plays": 59,
-              "pass_plays": 51,
+              "plays": 70,
+              "pass_plays": 56,
               "successful_plays": 15
             },
             "red_zone": {
-              "plays": 160,
-              "pass_plays": 80,
-              "successful_plays": 79
+              "plays": 105,
+              "pass_plays": 47,
+              "successful_plays": 50
             }
           },
           "defense": {
             "all": {
-              "plays_faced": 835,
-              "pass_plays_faced": 540,
-              "successful_plays_allowed": 398
+              "plays_faced": 917,
+              "pass_plays_faced": 537,
+              "successful_plays_allowed": 438
             },
             "early_down": {
-              "plays_faced": 635,
-              "pass_plays_faced": 378,
-              "successful_plays_allowed": 306
+              "plays_faced": 690,
+              "pass_plays_faced": 372,
+              "successful_plays_allowed": 333
             },
             "third_short": {
-              "plays_faced": 53,
-              "pass_plays_faced": 26,
-              "successful_plays_allowed": 37
+              "plays_faced": 69,
+              "pass_plays_faced": 31,
+              "successful_plays_allowed": 41
             },
             "third_long": {
-              "plays_faced": 71,
-              "pass_plays_faced": 66,
-              "successful_plays_allowed": 13
+              "plays_faced": 73,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 15
             },
             "red_zone": {
-              "plays_faced": 122,
-              "pass_plays_faced": 73,
-              "successful_plays_allowed": 60
+              "plays_faced": 146,
+              "pass_plays_faced": 74,
+              "successful_plays_allowed": 77
             }
           }
         }
       },
       "analysis": {
-        "model_reason": "Elo wskazuje MIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 41 pkt Elo. To daje MIN 55,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DET o 1,2 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -1.2485990734538943,
+        "model_reason": "Elo wskazuje MIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 199 pkt Elo. To daje MIN 75,8% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę MIN o 0,9 pkt proc. Największy wkład w tym kierunku ma grupa cech „udział podań”.",
+        "profile_delta_home_pp": 0.9043353254024898,
         "version": "attribution-v1",
-        "watch": "Zwróć uwagę, czy atak DET zdoła ograniczyć długie trzecie próby. Przed kolejką DET notowało 56,5% udanych zagrań na pierwszej i drugiej próbie, a obrona MIN pozwalała rywalom na 44,5% w tych samych sytuacjach."
+        "watch": "Zwróć uwagę, czy atak WAS zdoła ograniczyć długie trzecie próby. Przed kolejką WAS notowało 49,1% udanych zagrań na pierwszej i drugiej próbie, a obrona MIN pozwalała rywalom na 44,2% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0029604": 0.034639259414479644,
-          "00-0032950": -0.17319629707239823,
-          "00-0035228": -0.0845805627661315,
-          "00-0040494": -0.4868489683815689
+          "00-0029604": 0.0,
+          "00-0032950": -0.17016218572271005,
+          "00-0035228": -0.08154645141644334,
+          "00-0040494": -0.4838148570318807
         },
         "away": {
-          "00-0033106": 0.0,
-          "00-0033949": -0.5618396976338126
+          "00-0032268": 0.15903536847894625,
+          "00-0039910": 0.0,
+          "00-0041117": -0.03544542190931103
         }
       },
       "intel_history": [
         {
           "stage": "opening",
-          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
-          "kickoff_utc": "2026-12-21T01:20:00+00:00",
-          "prob_home": 0.5448143784560899,
-          "home_points": 22.95230906730095,
-          "away_points": 22.05733466976139,
+          "recorded_utc": "2026-12-22T04:49:02.017330+00:00",
+          "kickoff_utc": "2026-12-27T01:00:00+00:00",
+          "prob_home": 0.7604573806446011,
+          "home_points": 25.905486658019107,
+          "away_points": 17.65241317497956,
           "changes": [],
-          "origin": "public/performance/forecasts.jsonl",
-          "qb": {}
-        },
-        {
-          "stage": "day",
-          "recorded_utc": "2026-12-20T01:27:31.875885+00:00",
-          "kickoff_utc": "2026-12-21T01:20:00+00:00",
-          "prob_home": 0.5448143784560899,
-          "home_points": 22.95230906730095,
-          "away_points": 22.05733466976139,
-          "changes": [],
+          "scenario_home": 0.7604573806446011,
           "qb": {
-            "away": "Jared Goff",
-            "home": "Kirk Cousins"
-          }
-        },
-        {
-          "stage": "official",
-          "recorded_utc": "2026-12-21T00:36:35.022572+00:00",
-          "kickoff_utc": "2026-12-21T01:20:00+00:00",
-          "prob_home": 0.5448143784560899,
-          "home_points": 22.95230906730095,
-          "away_points": 22.05733466976139,
-          "changes": [
-            {
-              "side": "away",
-              "role": "LT",
-              "before": "Larry Borom",
-              "after": "Chris Hubbard"
-            },
-            {
-              "side": "away",
-              "role": "RT",
-              "before": "Chris Hubbard",
-              "after": "Larry Borom"
-            }
-          ],
-          "official": {
-            "url": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
-            "published_utc": "2026-12-20T16:40:00.495000+00:00",
-            "counts": {
-              "DET": 7,
-              "MIN": 6
-            },
-            "sha256": "f4c8ae7bf516edffb16bd1a20a172c747aa1bfe23f71f27738bdcfea877863a6"
-          },
-          "inactive_roles": [],
-          "qb": {
-            "away": "Jared Goff",
+            "away": "Jayden Daniels",
             "home": "Kirk Cousins"
           }
         }
       ]
     },
     {
-      "game_id": "2026_15_NE_KC",
+      "game_id": "2026_16_ARI_NO",
       "season": 2026,
-      "week": 15,
-      "gameday": "2026-12-21",
-      "home_team": "KC",
-      "away_team": "NE",
-      "prob_home": 0.6290233172354945,
-      "home_points": 26.035293323778575,
-      "away_points": 21.240324923070173,
-      "home_points_80_low": 13.426505328391892,
-      "home_points_80_high": 38.64408131916526,
-      "away_points_80_low": 8.932599389872118,
-      "away_points_80_high": 33.54805045626823,
-      "kickoff_utc": "2026-12-22T01:15:00+00:00",
-      "prob_home_elo": 0.6289176891156596,
-      "prob_home_situational": 0.6292187435650958,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "prob_home": 0.6634372541909861,
+      "home_points": 23.786713611034454,
+      "away_points": 20.3469128284955,
+      "home_points_80_low": 11.177925615647771,
+      "home_points_80_high": 36.395501606421135,
+      "away_points_80_low": 8.039187295297447,
+      "away_points_80_high": 32.65463836169356,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.6772484500364692,
+      "prob_home_situational": 0.6378846710748218,
       "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
-        "cutoff": "before_2026_week_15",
+        "cutoff": "before_2026_week_16",
         "home": {
           "offense": {
             "all": {
-              "plays": 792,
-              "pass_plays": 458,
-              "successful_plays": 413
+              "plays": 914,
+              "pass_plays": 559,
+              "successful_plays": 408
             },
             "early_down": {
-              "plays": 613,
-              "pass_plays": 331,
-              "successful_plays": 331
+              "plays": 688,
+              "pass_plays": 383,
+              "successful_plays": 304
             },
             "third_short": {
-              "plays": 56,
-              "pass_plays": 26,
+              "plays": 53,
+              "pass_plays": 22,
               "successful_plays": 32
             },
             "third_long": {
-              "plays": 56,
-              "pass_plays": 51,
-              "successful_plays": 16
+              "plays": 71,
+              "pass_plays": 67,
+              "successful_plays": 18
             },
             "red_zone": {
-              "plays": 124,
-              "pass_plays": 69,
-              "successful_plays": 63
+              "plays": 143,
+              "pass_plays": 73,
+              "successful_plays": 71
             }
           },
           "defense": {
             "all": {
-              "plays_faced": 801,
-              "pass_plays_faced": 448,
-              "successful_plays_allowed": 360
+              "plays_faced": 870,
+              "pass_plays_faced": 456,
+              "successful_plays_allowed": 435
             },
             "early_down": {
-              "plays_faced": 601,
-              "pass_plays_faced": 299,
-              "successful_plays_allowed": 283
+              "plays_faced": 676,
+              "pass_plays_faced": 326,
+              "successful_plays_allowed": 346
             },
             "third_short": {
-              "plays_faced": 34,
-              "pass_plays_faced": 10,
-              "successful_plays_allowed": 22
+              "plays_faced": 58,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 37
             },
             "third_long": {
-              "plays_faced": 69,
-              "pass_plays_faced": 58,
-              "successful_plays_allowed": 16
+              "plays_faced": 62,
+              "pass_plays_faced": 54,
+              "successful_plays_allowed": 17
             },
             "red_zone": {
-              "plays_faced": 109,
-              "pass_plays_faced": 59,
-              "successful_plays_allowed": 35
+              "plays_faced": 170,
+              "pass_plays_faced": 79,
+              "successful_plays_allowed": 81
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 883,
+              "pass_plays": 532,
+              "successful_plays": 429
+            },
+            "early_down": {
+              "plays": 666,
+              "pass_plays": 368,
+              "successful_plays": 345
+            },
+            "third_short": {
+              "plays": 71,
+              "pass_plays": 40,
+              "successful_plays": 40
+            },
+            "third_long": {
+              "plays": 62,
+              "pass_plays": 55,
+              "successful_plays": 11
+            },
+            "red_zone": {
+              "plays": 151,
+              "pass_plays": 90,
+              "successful_plays": 60
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 848,
+              "pass_plays_faced": 432,
+              "successful_plays_allowed": 418
+            },
+            "early_down": {
+              "plays_faced": 662,
+              "pass_plays_faced": 309,
+              "successful_plays_allowed": 334
+            },
+            "third_short": {
+              "plays_faced": 46,
+              "pass_plays_faced": 14,
+              "successful_plays_allowed": 28
+            },
+            "third_long": {
+              "plays_faced": 63,
+              "pass_plays_faced": 50,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 159,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 73
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje NO, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 129 pkt Elo. To daje NO 67,7% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę ARI o 0,8 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.8404123835398805,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak ARI zdoła ograniczyć długie trzecie próby. Przed kolejką ARI notowało 51,8% udanych zagrań na pierwszej i drugiej próbie, a obrona NO pozwalała rywalom na 51,2% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0037013": -0.2778993833646433,
+          "00-0039376": -0.10632803321143501,
+          "00-0040743": 0.106328033211435
+        },
+        "away": {
+          "00-0026300": 0.020525470013146314,
+          "00-0035289": -0.005864467822090788,
+          "00-0039577": -0.014661002191055527,
+          "00-0041561": -0.06742250340847344
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017341+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.6634372541909861,
+          "home_points": 23.786713611034454,
+          "away_points": 20.3469128284955,
+          "changes": [],
+          "scenario_home": 0.6898971943340431,
+          "qb": {
+            "away": "Kedon Slovis",
+            "home": "Tyler Shough"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "prob_home": 0.355691430494389,
+      "home_points": 20.844870682378108,
+      "away_points": 24.296877471551504,
+      "home_points_80_low": 8.236082686991425,
+      "home_points_80_high": 33.45365867776479,
+      "away_points_80_low": 11.98915193835345,
+      "away_points_80_high": 36.604603004749556,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.35782754215146295,
+      "prob_home_situational": 0.3517393345807942,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 835,
+              "pass_plays": 455,
+              "successful_plays": 421
+            },
+            "early_down": {
+              "plays": 644,
+              "pass_plays": 318,
+              "successful_plays": 349
+            },
+            "third_short": {
+              "plays": 50,
+              "pass_plays": 20,
+              "successful_plays": 31
+            },
+            "third_long": {
+              "plays": 67,
+              "pass_plays": 63,
+              "successful_plays": 12
+            },
+            "red_zone": {
+              "plays": 129,
+              "pass_plays": 62,
+              "successful_plays": 52
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 862,
+              "pass_plays_faced": 468,
+              "successful_plays_allowed": 439
+            },
+            "early_down": {
+              "plays_faced": 668,
+              "pass_plays_faced": 339,
+              "successful_plays_allowed": 360
+            },
+            "third_short": {
+              "plays_faced": 68,
+              "pass_plays_faced": 32,
+              "successful_plays_allowed": 37
+            },
+            "third_long": {
+              "plays_faced": 52,
+              "pass_plays_faced": 46,
+              "successful_plays_allowed": 13
+            },
+            "red_zone": {
+              "plays_faced": 150,
+              "pass_plays_faced": 68,
+              "successful_plays_allowed": 72
             }
           }
         },
@@ -353,10 +1821,507 @@
         }
       },
       "analysis": {
-        "model_reason": "Elo wskazuje KC, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 92 pkt Elo. To daje KC 62,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę KC o 0,4 pkt proc. Największy wkład w tym kierunku ma grupa cech „udział podań”.",
-        "profile_delta_home_pp": 0.42647445317905847,
+        "model_reason": "Elo wskazuje NE, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 102 pkt Elo. To daje NE 64,2% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę NE o 0,6 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.6151642110961796,
         "version": "attribution-v1",
-        "watch": "Zwróć uwagę, czy atak NE zdoła ograniczyć długie trzecie próby. Przed kolejką NE notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona KC pozwalała rywalom na 47,1% w tych samych sytuacjach."
+        "watch": "Zwróć uwagę, czy atak NYJ zdoła ograniczyć długie trzecie próby. Przed kolejką NYJ notowało 54,2% udanych zagrań na pierwszej i drugiej próbie, a obrona NE pozwalała rywalom na 51,3% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0030565": 0.0,
+          "00-0041056": -0.12337125782655112
+        },
+        "away": {
+          "00-0038476": -0.33883693823407934,
+          "00-0039851": 0.16941846911703964
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017359+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.355691430494389,
+          "home_points": 20.844870682378108,
+          "away_points": 24.296877471551504,
+          "changes": [],
+          "scenario_home": 0.43652502162582324,
+          "qb": {
+            "away": "Tommy DeVito",
+            "home": "Geno Smith"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "prob_home": 0.588538944263407,
+      "home_points": 22.979431053514016,
+      "away_points": 20.49590775103105,
+      "home_points_80_low": 10.370643058127333,
+      "home_points_80_high": 35.5882190489007,
+      "away_points_80_low": 8.188182217832997,
+      "away_points_80_high": 32.80363328422911,
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "prob_home_elo": 0.6002276319279636,
+      "prob_home_situational": 0.5669132887872993,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 849,
+              "pass_plays": 514,
+              "successful_plays": 365
+            },
+            "early_down": {
+              "plays": 640,
+              "pass_plays": 358,
+              "successful_plays": 283
+            },
+            "third_short": {
+              "plays": 52,
+              "pass_plays": 25,
+              "successful_plays": 34
+            },
+            "third_long": {
+              "plays": 75,
+              "pass_plays": 68,
+              "successful_plays": 21
+            },
+            "red_zone": {
+              "plays": 108,
+              "pass_plays": 70,
+              "successful_plays": 39
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 847,
+              "pass_plays_faced": 524,
+              "successful_plays_allowed": 384
+            },
+            "early_down": {
+              "plays_faced": 654,
+              "pass_plays_faced": 371,
+              "successful_plays_allowed": 315
+            },
+            "third_short": {
+              "plays_faced": 41,
+              "pass_plays_faced": 20,
+              "successful_plays_allowed": 21
+            },
+            "third_long": {
+              "plays_faced": 85,
+              "pass_plays_faced": 77,
+              "successful_plays_allowed": 12
+            },
+            "red_zone": {
+              "plays_faced": 91,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 39
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 899,
+              "pass_plays": 540,
+              "successful_plays": 433
+            },
+            "early_down": {
+              "plays": 692,
+              "pass_plays": 394,
+              "successful_plays": 345
+            },
+            "third_short": {
+              "plays": 54,
+              "pass_plays": 28,
+              "successful_plays": 28
+            },
+            "third_long": {
+              "plays": 76,
+              "pass_plays": 65,
+              "successful_plays": 22
+            },
+            "red_zone": {
+              "plays": 160,
+              "pass_plays": 83,
+              "successful_plays": 77
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 896,
+              "pass_plays_faced": 541,
+              "successful_plays_allowed": 438
+            },
+            "early_down": {
+              "plays_faced": 689,
+              "pass_plays_faced": 383,
+              "successful_plays_allowed": 338
+            },
+            "third_short": {
+              "plays_faced": 49,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 34
+            },
+            "third_long": {
+              "plays_faced": 67,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 17
+            },
+            "red_zone": {
+              "plays_faced": 135,
+              "pass_plays_faced": 74,
+              "successful_plays_allowed": 67
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje PIT, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 71 pkt Elo. To daje PIT 60,0% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę CAR o 0,8 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.8342952098511257,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak CAR zdoła ograniczyć długie trzecie próby. Przed kolejką CAR notowało 49,9% udanych zagrań na pierwszej i drugiej próbie, a obrona PIT pozwalała rywalom na 48,2% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0034771": 0.0076426375706577405
+        },
+        "away": {
+          "00-0038102": -0.2979080059047454,
+          "00-0039150": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017369+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.588538944263407,
+          "home_points": 22.979431053514016,
+          "away_points": 20.49590775103105,
+          "changes": [],
+          "scenario_home": 0.590388431417845,
+          "qb": {
+            "away": "Bryce Young",
+            "home": "Mason Rudolph"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "LV",
+      "away_team": "TEN",
+      "prob_home": 0.6091801272562197,
+      "home_points": 23.187055560695143,
+      "away_points": 20.32166137766849,
+      "home_points_80_low": 10.57826756530846,
+      "home_points_80_high": 35.79584355608183,
+      "away_points_80_low": 8.013935844470437,
+      "away_points_80_high": 32.62938691086654,
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "prob_home_elo": 0.6157319376956781,
+      "prob_home_situational": 0.597058390464661,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 859,
+              "pass_plays": 512,
+              "successful_plays": 381
+            },
+            "early_down": {
+              "plays": 645,
+              "pass_plays": 352,
+              "successful_plays": 290
+            },
+            "third_short": {
+              "plays": 48,
+              "pass_plays": 24,
+              "successful_plays": 28
+            },
+            "third_long": {
+              "plays": 87,
+              "pass_plays": 73,
+              "successful_plays": 25
+            },
+            "red_zone": {
+              "plays": 134,
+              "pass_plays": 72,
+              "successful_plays": 50
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 851,
+              "pass_plays_faced": 465,
+              "successful_plays_allowed": 458
+            },
+            "early_down": {
+              "plays_faced": 671,
+              "pass_plays_faced": 331,
+              "successful_plays_allowed": 369
+            },
+            "third_short": {
+              "plays_faced": 63,
+              "pass_plays_faced": 33,
+              "successful_plays_allowed": 39
+            },
+            "third_long": {
+              "plays_faced": 58,
+              "pass_plays_faced": 51,
+              "successful_plays_allowed": 19
+            },
+            "red_zone": {
+              "plays_faced": 138,
+              "pass_plays_faced": 67,
+              "successful_plays_allowed": 79
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 840,
+              "pass_plays": 485,
+              "successful_plays": 393
+            },
+            "early_down": {
+              "plays": 639,
+              "pass_plays": 334,
+              "successful_plays": 311
+            },
+            "third_short": {
+              "plays": 45,
+              "pass_plays": 17,
+              "successful_plays": 30
+            },
+            "third_long": {
+              "plays": 67,
+              "pass_plays": 62,
+              "successful_plays": 12
+            },
+            "red_zone": {
+              "plays": 130,
+              "pass_plays": 60,
+              "successful_plays": 54
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 884,
+              "pass_plays_faced": 491,
+              "successful_plays_allowed": 473
+            },
+            "early_down": {
+              "plays_faced": 702,
+              "pass_plays_faced": 356,
+              "successful_plays_allowed": 390
+            },
+            "third_short": {
+              "plays_faced": 41,
+              "pass_plays_faced": 16,
+              "successful_plays_allowed": 24
+            },
+            "third_long": {
+              "plays_faced": 67,
+              "pass_plays_faced": 60,
+              "successful_plays_allowed": 20
+            },
+            "red_zone": {
+              "plays_faced": 158,
+              "pass_plays_faced": 66,
+              "successful_plays_allowed": 89
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje LV, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 82 pkt Elo. To daje LV 61,6% w samym Elo. Profile zagrywek mają niewielki łączny wpływ przy tym samym Elo.",
+        "profile_delta_home_pp": -0.276091757182258,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak TEN zdoła ograniczyć długie trzecie próby. Przed kolejką TEN notowało 48,7% udanych zagrań na pierwszej i drugiej próbie, a obrona LV pozwalała rywalom na 55,0% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0038579": 0.043424947698899985,
+          "00-0041562": -0.02661033398411082
+        },
+        "away": {
+          "00-0033869": 0.2400306540900895,
+          "00-0040676": 0.0
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017395+00:00",
+          "kickoff_utc": "2026-12-27T21:05:00+00:00",
+          "prob_home": 0.6091801272562197,
+          "home_points": 23.187055560695143,
+          "away_points": 20.32166137766849,
+          "changes": [],
+          "scenario_home": 0.6028266629929436,
+          "qb": {
+            "away": "Cam Ward",
+            "home": "Fernando Mendoza"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "KC",
+      "away_team": "SF",
+      "prob_home": 0.3647402672822335,
+      "home_points": 22.82463102476532,
+      "away_points": 26.801091287345677,
+      "home_points_80_low": 10.215843029378638,
+      "home_points_80_high": 35.433419020152,
+      "away_points_80_low": 14.493365754147623,
+      "away_points_80_high": 39.10881682054373,
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "prob_home_elo": 0.3706129393055562,
+      "prob_home_situational": 0.35387502855353914,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 792,
+              "pass_plays": 458,
+              "successful_plays": 413
+            },
+            "early_down": {
+              "plays": 613,
+              "pass_plays": 331,
+              "successful_plays": 331
+            },
+            "third_short": {
+              "plays": 56,
+              "pass_plays": 26,
+              "successful_plays": 32
+            },
+            "third_long": {
+              "plays": 56,
+              "pass_plays": 51,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 124,
+              "pass_plays": 69,
+              "successful_plays": 63
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 801,
+              "pass_plays_faced": 448,
+              "successful_plays_allowed": 360
+            },
+            "early_down": {
+              "plays_faced": 601,
+              "pass_plays_faced": 299,
+              "successful_plays_allowed": 283
+            },
+            "third_short": {
+              "plays_faced": 34,
+              "pass_plays_faced": 10,
+              "successful_plays_allowed": 22
+            },
+            "third_long": {
+              "plays_faced": 69,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 109,
+              "pass_plays_faced": 59,
+              "successful_plays_allowed": 35
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 830,
+              "pass_plays": 440,
+              "successful_plays": 468
+            },
+            "early_down": {
+              "plays": 662,
+              "pass_plays": 322,
+              "successful_plays": 379
+            },
+            "third_short": {
+              "plays": 65,
+              "pass_plays": 36,
+              "successful_plays": 42
+            },
+            "third_long": {
+              "plays": 46,
+              "pass_plays": 36,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 151,
+              "pass_plays": 72,
+              "successful_plays": 84
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 856,
+              "pass_plays_faced": 544,
+              "successful_plays_allowed": 391
+            },
+            "early_down": {
+              "plays_faced": 649,
+              "pass_plays_faced": 381,
+              "successful_plays_allowed": 305
+            },
+            "third_short": {
+              "plays_faced": 48,
+              "pass_plays_faced": 26,
+              "successful_plays_allowed": 32
+            },
+            "third_long": {
+              "plays_faced": 74,
+              "pass_plays_faced": 67,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 124,
+              "pass_plays_faced": 69,
+              "successful_plays_allowed": 50
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje SF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 92 pkt Elo. To daje SF 62,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę SF o 1,0 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.9535522338409791,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak KC zdoła ograniczyć długie trzecie próby. Przed kolejką KC notowało 54,0% udanych zagrań na pierwszej i drugiej próbie, a obrona SF pozwalała rywalom na 47,0% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
@@ -364,44 +2329,356 @@
           "00-0036945": -0.2563847775340903
         },
         "away": {
-          "00-0038476": -0.33883693823407934,
-          "00-0039851": 0.16941846911703964
+          "00-0036972": -0.24492956185732526,
+          "00-0037834": 0.048985912371465025
         }
-      },
-      "splot_seven_v1": {
-        "game_id": "2026_15_NE_KC",
-        "v1": "KC",
-        "v4": "KC",
-        "v5": "KC",
-        "v6": "KC",
-        "v7": "KC",
-        "v8": "KC",
-        "v12": "KC"
       },
       "intel_history": [
         {
           "stage": "opening",
-          "recorded_utc": "2026-12-16T19:26:55.478182+00:00",
-          "kickoff_utc": "2026-12-22T01:15:00+00:00",
-          "prob_home": 0.6290233172354945,
-          "home_points": 26.03529332377863,
-          "away_points": 21.240324923070183,
+          "recorded_utc": "2026-12-22T04:49:02.017407+00:00",
+          "kickoff_utc": "2026-12-27T21:25:00+00:00",
+          "prob_home": 0.3647402672822335,
+          "home_points": 22.82463102476532,
+          "away_points": 26.801091287345677,
           "changes": [],
-          "origin": "public/performance/forecasts.jsonl",
-          "qb": {}
-        },
-        {
-          "stage": "day",
-          "recorded_utc": "2026-12-21T04:19:03.433766+00:00",
-          "kickoff_utc": "2026-12-22T01:15:00+00:00",
-          "prob_home": 0.6290233172354945,
-          "home_points": 26.035293323778575,
-          "away_points": 21.240324923070173,
-          "changes": [],
-          "scenario_home": 0.7040931707800298,
+          "scenario_home": 0.3534669452582757,
           "qb": {
-            "away": "Tommy DeVito",
+            "away": "Brock Purdy",
             "home": "Patrick Mahomes"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-27",
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "prob_home": 0.28375924892487076,
+      "home_points": 20.515220611018492,
+      "away_points": 26.849316392450653,
+      "home_points_80_low": 7.906432615631809,
+      "home_points_80_high": 33.12400860640518,
+      "away_points_80_low": 14.541590859252599,
+      "away_points_80_high": 39.157041925648706,
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "prob_home_elo": 0.2904163692440563,
+      "prob_home_situational": 0.2714426745910177,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 894,
+              "pass_plays": 523,
+              "successful_plays": 466
+            },
+            "early_down": {
+              "plays": 694,
+              "pass_plays": 374,
+              "successful_plays": 367
+            },
+            "third_short": {
+              "plays": 62,
+              "pass_plays": 35,
+              "successful_plays": 40
+            },
+            "third_long": {
+              "plays": 58,
+              "pass_plays": 49,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 171,
+              "pass_plays": 82,
+              "successful_plays": 81
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 863,
+              "pass_plays_faced": 454,
+              "successful_plays_allowed": 453
+            },
+            "early_down": {
+              "plays_faced": 686,
+              "pass_plays_faced": 327,
+              "successful_plays_allowed": 368
+            },
+            "third_short": {
+              "plays_faced": 49,
+              "pass_plays_faced": 23,
+              "successful_plays_allowed": 31
+            },
+            "third_long": {
+              "plays_faced": 61,
+              "pass_plays_faced": 56,
+              "successful_plays_allowed": 18
+            },
+            "red_zone": {
+              "plays_faced": 167,
+              "pass_plays_faced": 67,
+              "successful_plays_allowed": 91
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 848,
+              "pass_plays": 448,
+              "successful_plays": 404
+            },
+            "early_down": {
+              "plays": 650,
+              "pass_plays": 320,
+              "successful_plays": 317
+            },
+            "third_short": {
+              "plays": 48,
+              "pass_plays": 16,
+              "successful_plays": 31
+            },
+            "third_long": {
+              "plays": 74,
+              "pass_plays": 63,
+              "successful_plays": 17
+            },
+            "red_zone": {
+              "plays": 156,
+              "pass_plays": 77,
+              "successful_plays": 73
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 823,
+              "pass_plays_faced": 509,
+              "successful_plays_allowed": 348
+            },
+            "early_down": {
+              "plays_faced": 620,
+              "pass_plays_faced": 361,
+              "successful_plays_allowed": 283
+            },
+            "third_short": {
+              "plays_faced": 47,
+              "pass_plays_faced": 21,
+              "successful_plays_allowed": 19
+            },
+            "third_long": {
+              "plays_faced": 77,
+              "pass_plays_faced": 70,
+              "successful_plays_allowed": 16
+            },
+            "red_zone": {
+              "plays_faced": 85,
+              "pass_plays_faced": 44,
+              "successful_plays_allowed": 31
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje JAX, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 155 pkt Elo. To daje JAX 71,0% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę JAX o 1,2 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -1.232695620322586,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak DAL zdoła ograniczyć długie trzecie próby. Przed kolejką DAL notowało 52,9% udanych zagrań na pierwszej i drugiej próbie, a obrona JAX pozwalała rywalom na 45,6% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0033077": 0.0,
+          "00-0037077": -0.46728134671013016
+        },
+        "away": {
+          "00-0036971": 0.0,
+          "00-0040234": -0.3659255124235347
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017417+00:00",
+          "kickoff_utc": "2026-12-28T01:20:00+00:00",
+          "prob_home": 0.28375924892487076,
+          "home_points": 20.515220611018492,
+          "away_points": 26.849316392450653,
+          "changes": [],
+          "scenario_home": 0.28375924892487076,
+          "qb": {
+            "away": "Trevor Lawrence",
+            "home": "Dak Prescott"
+          }
+        }
+      ]
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "season": 2026,
+      "week": 16,
+      "gameday": "2026-12-28",
+      "home_team": "DET",
+      "away_team": "NYG",
+      "prob_home": 0.7616969538908117,
+      "home_points": 26.74885960215895,
+      "away_points": 17.808382848548845,
+      "home_points_80_low": 14.140071606772269,
+      "home_points_80_high": 39.357647597545636,
+      "away_points_80_low": 5.500657315350791,
+      "away_points_80_high": 30.116108381746898,
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "prob_home_elo": 0.7532462513053442,
+      "prob_home_situational": 0.7773318983678149,
+      "blend_weight_situational": 0.3508605172013457,
+      "preweek_context": {
+        "cutoff": "before_2026_week_16",
+        "home": {
+          "offense": {
+            "all": {
+              "plays": 884,
+              "pass_plays": 485,
+              "successful_plays": 467
+            },
+            "early_down": {
+              "plays": 696,
+              "pass_plays": 343,
+              "successful_plays": 386
+            },
+            "third_short": {
+              "plays": 46,
+              "pass_plays": 22,
+              "successful_plays": 26
+            },
+            "third_long": {
+              "plays": 65,
+              "pass_plays": 56,
+              "successful_plays": 16
+            },
+            "red_zone": {
+              "plays": 164,
+              "pass_plays": 82,
+              "successful_plays": 80
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 903,
+              "pass_plays_faced": 590,
+              "successful_plays_allowed": 437
+            },
+            "early_down": {
+              "plays_faced": 689,
+              "pass_plays_faced": 417,
+              "successful_plays_allowed": 339
+            },
+            "third_short": {
+              "plays_faced": 56,
+              "pass_plays_faced": 27,
+              "successful_plays_allowed": 38
+            },
+            "third_long": {
+              "plays_faced": 78,
+              "pass_plays_faced": 73,
+              "successful_plays_allowed": 14
+            },
+            "red_zone": {
+              "plays_faced": 126,
+              "pass_plays_faced": 77,
+              "successful_plays_allowed": 64
+            }
+          }
+        },
+        "away": {
+          "offense": {
+            "all": {
+              "plays": 860,
+              "pass_plays": 483,
+              "successful_plays": 382
+            },
+            "early_down": {
+              "plays": 659,
+              "pass_plays": 340,
+              "successful_plays": 295
+            },
+            "third_short": {
+              "plays": 49,
+              "pass_plays": 13,
+              "successful_plays": 27
+            },
+            "third_long": {
+              "plays": 82,
+              "pass_plays": 74,
+              "successful_plays": 20
+            },
+            "red_zone": {
+              "plays": 109,
+              "pass_plays": 50,
+              "successful_plays": 52
+            }
+          },
+          "defense": {
+            "all": {
+              "plays_faced": 832,
+              "pass_plays_faced": 461,
+              "successful_plays_allowed": 388
+            },
+            "early_down": {
+              "plays_faced": 650,
+              "pass_plays_faced": 329,
+              "successful_plays_allowed": 314
+            },
+            "third_short": {
+              "plays_faced": 45,
+              "pass_plays_faced": 18,
+              "successful_plays_allowed": 32
+            },
+            "third_long": {
+              "plays_faced": 72,
+              "pass_plays_faced": 61,
+              "successful_plays_allowed": 15
+            },
+            "red_zone": {
+              "plays_faced": 134,
+              "pass_plays_faced": 70,
+              "successful_plays_allowed": 57
+            }
+          }
+        }
+      },
+      "analysis": {
+        "model_reason": "Elo wskazuje DET, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 194 pkt Elo. To daje DET 75,3% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DET o 1,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
+        "profile_delta_home_pp": 1.5364526959463654,
+        "version": "attribution-v1",
+        "watch": "Zwróć uwagę, czy atak NYG zdoła ograniczyć długie trzecie próby. Przed kolejką NYG notowało 44,8% udanych zagrań na pierwszej i drugiej próbie, a obrona DET pozwalała rywalom na 49,2% w tych samych sytuacjach."
+      },
+      "intel_qb_effects": {
+        "home": {
+          "00-0033106": 0.0,
+          "00-0033949": -0.5536547105177881
+        },
+        "away": {
+          "00-0031503": -0.12489688801242851,
+          "00-0039923": 0.0,
+          "00-0040691": 0.04474836014350404
+        }
+      },
+      "intel_history": [
+        {
+          "stage": "opening",
+          "recorded_utc": "2026-12-22T04:49:02.017427+00:00",
+          "kickoff_utc": "2026-12-29T01:15:00+00:00",
+          "prob_home": 0.7616969538908117,
+          "home_points": 26.74885960215895,
+          "away_points": 17.808382848548845,
+          "changes": [],
+          "scenario_home": 0.7616969538908117,
+          "qb": {
+            "away": "J.J. McCarthy",
+            "home": "Jared Goff"
           }
         }
       ]

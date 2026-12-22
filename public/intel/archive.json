@@ -2026,5 +2026,1189 @@
       "changes": [],
       "origin": "public/performance/forecasts.jsonl"
     }
+  ],
+  "2026_16_HOU_PHI": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017147+00:00",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.3626184124620356,
+      "home_points": 20.062000208849405,
+      "away_points": 24.453718703507743,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040745",
+              "name": "Aireontae Ersery"
+            },
+            "LG": {
+              "id": "00-0041532",
+              "name": "Keylan Rutledge"
+            },
+            "C": {
+              "id": "00-0034495",
+              "name": "Evan Brown"
+            },
+            "RG": {
+              "id": "00-0038131",
+              "name": "Ed Ingram"
+            },
+            "RT": {
+              "id": "00-0034836",
+              "name": "Braden Smith"
+            },
+            "QB": {
+              "id": "00-0039163",
+              "name": "C.J. Stroud"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034429",
+              "name": "Jordan Mailata"
+            },
+            "LG": {
+              "id": "00-0037002",
+              "name": "Landon Dickerson"
+            },
+            "C": {
+              "id": "00-0040631",
+              "name": "Willie Lampkin"
+            },
+            "RG": {
+              "id": "00-0039001",
+              "name": "Tyler Steen"
+            },
+            "RT": {
+              "id": "00-0041554",
+              "name": "Markel Bell"
+            },
+            "QB": {
+              "id": "00-0039398",
+              "name": "Joe Milton III"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.3626184124620356
+    }
+  ],
+  "2026_16_GB_CHI": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017227+00:00",
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.7048721314823468,
+      "home_points": 27.209457473343303,
+      "away_points": 19.84033722190965,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039904",
+              "name": "Jordan Morgan"
+            },
+            "LG": {
+              "id": "00-0032234",
+              "name": "Laken Tomlinson"
+            },
+            "C": {
+              "id": "00-0037076",
+              "name": "Sean Rhyan"
+            },
+            "RG": {
+              "id": "00-0029592",
+              "name": "Kevin Zeitler"
+            },
+            "RT": {
+              "id": "00-0040726",
+              "name": "Anthony Belton"
+            },
+            "QB": {
+              "id": "00-0036264",
+              "name": "Jordan Love"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039459",
+              "name": "Theo Benedet"
+            },
+            "LG": {
+              "id": "00-0032391",
+              "name": "Joe Thuney"
+            },
+            "C": {
+              "id": "00-0035588",
+              "name": "Garrett Bradbury"
+            },
+            "RG": {
+              "id": "00-0036258",
+              "name": "Jonah Jackson"
+            },
+            "RT": {
+              "id": "00-0038932",
+              "name": "Darnell Wright"
+            },
+            "QB": {
+              "id": "00-0039918",
+              "name": "Caleb Williams"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.7048721314823468
+    }
+  ],
+  "2026_16_BUF_DEN": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017249+00:00",
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.46141871654051214,
+      "home_points": 21.84908397658175,
+      "away_points": 23.623110423907598,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0033904",
+              "name": "Dion Dawkins"
+            },
+            "LG": {
+              "id": "00-0037428",
+              "name": "Alec Anderson"
+            },
+            "C": {
+              "id": "00-0035679",
+              "name": "Connor McGovern"
+            },
+            "RG": {
+              "id": "00-0038548",
+              "name": "O'Cyrus Torrence"
+            },
+            "RT": {
+              "id": "00-0036976",
+              "name": "Spencer Brown"
+            },
+            "QB": {
+              "id": "00-0034857",
+              "name": "Josh Allen"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0033538",
+              "name": "Garett Bolles"
+            },
+            "LG": {
+              "id": "00-0034978",
+              "name": "Ben Powers"
+            },
+            "C": {
+              "id": "00-0037278",
+              "name": "Luke Wattenberg"
+            },
+            "RG": {
+              "id": "00-0037001",
+              "name": "Quinn Meinerz"
+            },
+            "RT": {
+              "id": "00-0034847",
+              "name": "Mike McGlinchey"
+            },
+            "QB": {
+              "id": "00-0039732",
+              "name": "Bo Nix"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.4614187165405121
+    }
+  ],
+  "2026_16_LA_SEA": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017265+00:00",
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.6363007704436041,
+      "home_points": 24.08806912635771,
+      "away_points": 21.072628230049293,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036603",
+              "name": "Alaric Jackson"
+            },
+            "LG": {
+              "id": "00-0039058",
+              "name": "Steve Avila"
+            },
+            "C": {
+              "id": "00-0034114",
+              "name": "Coleman Shelton"
+            },
+            "RG": {
+              "id": "00-0036339",
+              "name": "Kevin Dotson"
+            },
+            "RT": {
+              "id": "00-0030097",
+              "name": "David Quessenberry"
+            },
+            "QB": {
+              "id": "00-0026498",
+              "name": "Matthew Stafford"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037821",
+              "name": "Charles Cross"
+            },
+            "LG": {
+              "id": "00-0034342",
+              "name": "Quenton Nelson"
+            },
+            "C": {
+              "id": "00-0039926",
+              "name": "Jalen Sundell"
+            },
+            "RG": {
+              "id": "00-0040639",
+              "name": "Grey Zabel"
+            },
+            "RT": {
+              "id": "00-0037812",
+              "name": "Abraham Lucas"
+            },
+            "QB": {
+              "id": "00-0034869",
+              "name": "Sam Darnold"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.6389382609055888
+    }
+  ],
+  "2026_16_TB_ATL": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017280+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.48875485909455924,
+      "home_points": 20.561963336066682,
+      "away_points": 22.228220201734526,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036406",
+              "name": "Tristan Wirfs"
+            },
+            "LG": {
+              "id": "00-0036132",
+              "name": "Ben Bredeson"
+            },
+            "C": {
+              "id": "00-0039905",
+              "name": "Graham Barton"
+            },
+            "RG": {
+              "id": "00-0039157",
+              "name": "Cody Mauch"
+            },
+            "RT": {
+              "id": "00-0037835",
+              "name": "Luke Goedeke"
+            },
+            "QB": {
+              "id": "00-0034855",
+              "name": "Baker Mayfield"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0031279",
+              "name": "Jake Matthews"
+            },
+            "LG": {
+              "id": "00-0039048",
+              "name": "Matthew Bergeron"
+            },
+            "C": {
+              "id": "00-0033793",
+              "name": "Corey Levin"
+            },
+            "RG": {
+              "id": "00-0035630",
+              "name": "Chris Lindstrom"
+            },
+            "RT": {
+              "id": "00-0035237",
+              "name": "Jawaan Taylor"
+            },
+            "QB": {
+              "id": "00-0027973",
+              "name": "Andy Dalton"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.4791141745266908
+    }
+  ],
+  "2026_16_CLE_BAL": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017292+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.49676333396129496,
+      "home_points": 22.358247786748944,
+      "away_points": 22.572771488276597,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0041030",
+              "name": "Spencer Fano"
+            },
+            "LG": {
+              "id": "00-0037818",
+              "name": "Zion Johnson"
+            },
+            "C": {
+              "id": "00-0035526",
+              "name": "Elgton Jenkins"
+            },
+            "RG": {
+              "id": "00-0041049",
+              "name": "Austin Barber"
+            },
+            "RT": {
+              "id": "00-0035234",
+              "name": "Tytus Howard"
+            },
+            "QB": {
+              "id": "00-0040668",
+              "name": "Shedeur Sanders"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0032965",
+              "name": "Ronnie Stanley"
+            },
+            "LG": {
+              "id": "00-0036369",
+              "name": "John Simpson"
+            },
+            "C": {
+              "id": "00-0038112",
+              "name": "Cam Jurgens"
+            },
+            "RG": {
+              "id": "00-0040866",
+              "name": "Olaivavega Ioane"
+            },
+            "RT": {
+              "id": "00-0039233",
+              "name": "Roger Rosengarten"
+            },
+            "QB": {
+              "id": "00-0033119",
+              "name": "Jacoby Brissett"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.514139114484124
+    }
+  ],
+  "2026_16_CIN_IND": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017307+00:00",
+      "kickoff_utc": "2026-12-26T21:30:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.30471341149665393,
+      "home_points": 20.323389171194847,
+      "away_points": 27.05625812556113,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034752",
+              "name": "Orlando Brown Jr."
+            },
+            "LG": {
+              "id": "00-0040140",
+              "name": "Dylan Fairchild"
+            },
+            "C": {
+              "id": "00-0032445",
+              "name": "Ted Karras"
+            },
+            "RG": {
+              "id": "00-0035702",
+              "name": "Dalton Risner"
+            },
+            "RT": {
+              "id": "00-0039925",
+              "name": "Amarius Mims"
+            },
+            "QB": {
+              "id": "00-0036442",
+              "name": "Joe Burrow"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037757",
+              "name": "Bernhard Raimann"
+            },
+            "LG": {
+              "id": "00-0041517",
+              "name": "Jalen Farmer"
+            },
+            "C": {
+              "id": "00-0039744",
+              "name": "Tanor Bortolini"
+            },
+            "RG": {
+              "id": "00-0039736",
+              "name": "Matt Goncalves"
+            },
+            "RT": {
+              "id": "00-0040163",
+              "name": "Jalen Travis"
+            },
+            "QB": {
+              "id": "00-0039164",
+              "name": "Anthony Richardson Sr."
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.3107897102120492
+    }
+  ],
+  "2026_16_LAC_MIA": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017319+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.4425309508588216,
+      "home_points": 18.7939534535776,
+      "away_points": 21.718102367602405,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039897",
+              "name": "Joe Alt"
+            },
+            "LG": {
+              "id": "00-0041105",
+              "name": "Logan Taylor"
+            },
+            "C": {
+              "id": "00-0041392",
+              "name": "Jake Slaughter"
+            },
+            "RG": {
+              "id": "00-0036736",
+              "name": "Kayode Awosika"
+            },
+            "RT": {
+              "id": "00-0035688",
+              "name": "Trey Pipkins III"
+            },
+            "QB": {
+              "id": "00-0036355",
+              "name": "Justin Herbert"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039899",
+              "name": "Patrick Paul"
+            },
+            "LG": {
+              "id": "00-0041521",
+              "name": "Kadyn Proctor"
+            },
+            "C": {
+              "id": "00-0036171",
+              "name": "Aaron Brewer"
+            },
+            "RG": {
+              "id": "00-0040742",
+              "name": "Jonah Savaiinaea"
+            },
+            "RT": {
+              "id": "00-0036248",
+              "name": "Austin Jackson"
+            },
+            "QB": {
+              "id": "00-0038128",
+              "name": "Malik Willis"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.5062766999162686
+    }
+  ],
+  "2026_16_WAS_MIN": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017330+00:00",
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.7604573806446011,
+      "home_points": 25.905486658019107,
+      "away_points": 17.65241317497956,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039913",
+              "name": "Brandon Coleman"
+            },
+            "LG": {
+              "id": "00-0037092",
+              "name": "Chris Paul"
+            },
+            "C": {
+              "id": "00-0033082",
+              "name": "Lucas Patrick"
+            },
+            "RG": {
+              "id": "00-0036618",
+              "name": "Sam Cosmi"
+            },
+            "RT": {
+              "id": "00-0040686",
+              "name": "Josh Conerly Jr."
+            },
+            "QB": {
+              "id": "00-0039910",
+              "name": "Jayden Daniels"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036616",
+              "name": "Christian Darrisaw"
+            },
+            "LG": {
+              "id": "00-0040500",
+              "name": "Joe Huber"
+            },
+            "C": {
+              "id": "00-0036347",
+              "name": "Blake Brandel"
+            },
+            "RG": {
+              "id": "00-0036483",
+              "name": "Will Fries"
+            },
+            "RT": {
+              "id": "00-0034158",
+              "name": "Brian O'Neill"
+            },
+            "QB": {
+              "id": "00-0029604",
+              "name": "Kirk Cousins"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.7604573806446011
+    }
+  ],
+  "2026_16_ARI_NO": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017341+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.6634372541909861,
+      "home_points": 23.786713611034454,
+      "away_points": 20.3469128284955,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040382",
+              "name": "Josh Fryar"
+            },
+            "LG": {
+              "id": "00-0032954",
+              "name": "Isaac Seumalo"
+            },
+            "C": {
+              "id": "00-0035258",
+              "name": "Hjalte Froholdt"
+            },
+            "RG": {
+              "id": "00-0039808",
+              "name": "Isaiah Adams"
+            },
+            "RT": {
+              "id": "00-0041113",
+              "name": "Jayden Williams"
+            },
+            "QB": {
+              "id": "00-0039577",
+              "name": "Kedon Slovis"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040125",
+              "name": "Kelvin Banks Jr."
+            },
+            "LG": {
+              "id": "00-0035668",
+              "name": "David Edwards"
+            },
+            "C": {
+              "id": "00-0035242",
+              "name": "Erik McCoy"
+            },
+            "RG": {
+              "id": "00-0036408",
+              "name": "Cesar Ruiz"
+            },
+            "RT": {
+              "id": "00-0039339",
+              "name": "Taliese Fuaga"
+            },
+            "QB": {
+              "id": "00-0040743",
+              "name": "Tyler Shough"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.6898971943340431
+    }
+  ],
+  "2026_16_NE_NYJ": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017359+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.355691430494389,
+      "home_points": 20.844870682378108,
+      "away_points": 24.296877471551504,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040699",
+              "name": "Will Campbell"
+            },
+            "LG": {
+              "id": "00-0036979",
+              "name": "Alijah Vera-Tucker"
+            },
+            "C": {
+              "id": "00-0040147",
+              "name": "Jared Wilson"
+            },
+            "RG": {
+              "id": "00-0034417",
+              "name": "Matt Pryor"
+            },
+            "RT": {
+              "id": "00-0031330",
+              "name": "Morgan Moses"
+            },
+            "QB": {
+              "id": "00-0038476",
+              "name": "Tommy DeVito"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039790",
+              "name": "Olu Fashanu"
+            },
+            "LG": {
+              "id": "00-0037255",
+              "name": "Dylan Parham"
+            },
+            "C": {
+              "id": "00-0036622",
+              "name": "Josh Myers"
+            },
+            "RG": {
+              "id": "00-0039145",
+              "name": "Joe Tippmann"
+            },
+            "RT": {
+              "id": "00-0040123",
+              "name": "Armand Membou"
+            },
+            "QB": {
+              "id": "00-0030565",
+              "name": "Geno Smith"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.43652502162582324
+    }
+  ],
+  "2026_16_CAR_PIT": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017369+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.588538944263407,
+      "home_points": 22.979431053514016,
+      "away_points": 20.49590775103105,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037196",
+              "name": "Rasheed Walker"
+            },
+            "LG": {
+              "id": "00-0036325",
+              "name": "Robert Hunt"
+            },
+            "C": {
+              "id": "00-0037814",
+              "name": "Luke Fortner"
+            },
+            "RG": {
+              "id": "00-0036417",
+              "name": "Damien Lewis"
+            },
+            "RT": {
+              "id": "00-0041034",
+              "name": "Monroe Freeling"
+            },
+            "QB": {
+              "id": "00-0039150",
+              "name": "Bryce Young"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039871",
+              "name": "Troy Fautanu"
+            },
+            "LG": {
+              "id": "00-0038645",
+              "name": "Spencer Anderson"
+            },
+            "C": {
+              "id": "00-0039896",
+              "name": "Zach Frazier"
+            },
+            "RG": {
+              "id": "00-0037336",
+              "name": "Brock Hoffman"
+            },
+            "RT": {
+              "id": "00-0041482",
+              "name": "Max Iheanachor"
+            },
+            "QB": {
+              "id": "00-0034771",
+              "name": "Mason Rudolph"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.590388431417845
+    }
+  ],
+  "2026_16_TEN_LV": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017395+00:00",
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.6091801272562197,
+      "home_points": 23.187055560695143,
+      "away_points": 20.32166137766849,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036869",
+              "name": "Dan Moore Jr."
+            },
+            "LG": {
+              "id": "00-0039034",
+              "name": "Peter Skoronski"
+            },
+            "C": {
+              "id": "00-0034112",
+              "name": "Austin Schlottmann"
+            },
+            "RG": {
+              "id": "00-0038586",
+              "name": "Atonio Mafi"
+            },
+            "RT": {
+              "id": "00-0039731",
+              "name": "JC Latham"
+            },
+            "QB": {
+              "id": "00-0040676",
+              "name": "Cam Ward"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034759",
+              "name": "Kolton Miller"
+            },
+            "LG": {
+              "id": "00-0037829",
+              "name": "Spencer Burford"
+            },
+            "C": {
+              "id": "00-0037825",
+              "name": "Tyler Linderbaum"
+            },
+            "RG": {
+              "id": "00-0040871",
+              "name": "Trey Zuhn III"
+            },
+            "RT": {
+              "id": "00-0039349",
+              "name": "DJ Glaze"
+            },
+            "QB": {
+              "id": "00-0041562",
+              "name": "Fernando Mendoza"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.6028266629929436
+    }
+  ],
+  "2026_16_SF_KC": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017407+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.3647402672822335,
+      "home_points": 22.82463102476532,
+      "away_points": 26.801091287345677,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0027857",
+              "name": "Trent Williams"
+            },
+            "LG": {
+              "id": "00-0040245",
+              "name": "Connor Colby"
+            },
+            "C": {
+              "id": "00-0032701",
+              "name": "Jake Brendel"
+            },
+            "RG": {
+              "id": "00-0039351",
+              "name": "Dominick Puni"
+            },
+            "RT": {
+              "id": "00-0037287",
+              "name": "Vederian Lowe"
+            },
+            "QB": {
+              "id": "00-0037834",
+              "name": "Brock Purdy"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036557",
+              "name": "Jaylon Moore"
+            },
+            "LG": {
+              "id": "00-0039844",
+              "name": "Kingsley Suamataia"
+            },
+            "C": {
+              "id": "00-0036623",
+              "name": "Creed Humphrey"
+            },
+            "RG": {
+              "id": "00-0036660",
+              "name": "Trey Smith"
+            },
+            "RT": {
+              "id": "00-0037807",
+              "name": "Joshua Ezeudu"
+            },
+            "QB": {
+              "id": "00-0033873",
+              "name": "Patrick Mahomes"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.3534669452582757
+    }
+  ],
+  "2026_16_JAX_DAL": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017417+00:00",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.28375924892487076,
+      "home_points": 20.515220611018492,
+      "away_points": 26.849316392450653,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036655",
+              "name": "Cole Van Lanen"
+            },
+            "LG": {
+              "id": "00-0041050",
+              "name": "Emmanuel Pregnon"
+            },
+            "C": {
+              "id": "00-0040227",
+              "name": "Jonah Monheim"
+            },
+            "RG": {
+              "id": "00-0036327",
+              "name": "Ezra Cleveland"
+            },
+            "RT": {
+              "id": "00-0038118",
+              "name": "Daniel Faalele"
+            },
+            "QB": {
+              "id": "00-0036971",
+              "name": "Trevor Lawrence"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039341",
+              "name": "Tyler Guyton"
+            },
+            "LG": {
+              "id": "00-0037243",
+              "name": "Tyler Smith"
+            },
+            "C": {
+              "id": "00-0039348",
+              "name": "Cooper Beebe"
+            },
+            "RG": {
+              "id": "00-0040007",
+              "name": "Tyler Booker"
+            },
+            "RT": {
+              "id": "00-0036036",
+              "name": "Terence Steele"
+            },
+            "QB": {
+              "id": "00-0033077",
+              "name": "Dak Prescott"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.28375924892487076
+    }
+  ],
+  "2026_16_NYG_DET": [
+    {
+      "stage": "opening",
+      "recorded_utc": "2026-12-22T04:49:02.017427+00:00",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
+      "chart_sha256": "06517331a313c1dec62ffa1a67387d6ff07f80943da18223387197d06ff89c5e",
+      "prob_home": 0.7616969538908117,
+      "home_points": 26.74885960215895,
+      "away_points": 17.808382848548845,
+      "rosters": {
+        "away": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036386",
+              "name": "Andrew Thomas"
+            },
+            "LG": {
+              "id": "00-0036246",
+              "name": "Jon Runyan"
+            },
+            "C": {
+              "id": "00-0039019",
+              "name": "John Michael Schmitz Jr."
+            },
+            "RG": {
+              "id": "00-0041505",
+              "name": "Francis Mauigoa"
+            },
+            "RT": {
+              "id": "00-0033290",
+              "name": "Jermaine Eluemunor"
+            },
+            "QB": {
+              "id": "00-0039923",
+              "name": "J.J. McCarthy"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-21T17:01:35+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0029963",
+              "name": "Chris Hubbard"
+            },
+            "LG": {
+              "id": "00-0039408",
+              "name": "Christian Mahogany"
+            },
+            "C": {
+              "id": "00-0038936",
+              "name": "Juice Scruggs"
+            },
+            "RG": {
+              "id": "00-0040728",
+              "name": "Tate Ratledge"
+            },
+            "RT": {
+              "id": "00-0036905",
+              "name": "Larry Borom"
+            },
+            "QB": {
+              "id": "00-0033106",
+              "name": "Jared Goff"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.7616969538908117
+    }
   ]
 }
