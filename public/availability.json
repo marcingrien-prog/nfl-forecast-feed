@@ -1,17 +1,314 @@
 {
-  "2026_15_NE_KC": {
-    "checked": "2026-12-21T18:57:17.382802+00:00",
-    "game_id": "2026_15_NE_KC",
-    "kickoff_utc": "2026-12-22T01:15:00+00:00",
+  "2026_16_ARI_NO": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_ARI_NO",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
-      "KC": {
-        "coverage": true,
+      "ARI": {
+        "coverage": false,
+        "defense": [],
+        "depth": [
+          "Kedon Slovis",
+          "Carson Beck"
+        ],
+        "line": [],
+        "qb": []
+      },
+      "NO": {
+        "coverage": false,
+        "defense": [],
+        "depth": [
+          "Spencer Rattler",
+          "Tyler Shough"
+        ],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_BUF_DEN": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_BUF_DEN",
+    "kickoff_utc": "2026-12-25T21:30:00+00:00",
+    "teams": {
+      "BUF": {
+        "coverage": false,
         "defense": [],
         "line": [],
         "qb": []
       },
+      "DEN": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_CAR_PIT": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_CAR_PIT",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "teams": {
+      "CAR": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "PIT": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_CIN_IND": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_CIN_IND",
+    "kickoff_utc": "2026-12-26T21:30:00+00:00",
+    "teams": {
+      "CIN": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "IND": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_CLE_BAL": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_CLE_BAL",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "teams": {
+      "BAL": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "CLE": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_GB_CHI": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_GB_CHI",
+    "kickoff_utc": "2026-12-25T18:00:00+00:00",
+    "teams": {
+      "CHI": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "GB": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_HOU_PHI": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_HOU_PHI",
+    "kickoff_utc": "2026-12-25T01:15:00+00:00",
+    "teams": {
+      "HOU": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "PHI": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_JAX_DAL": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_JAX_DAL",
+    "kickoff_utc": "2026-12-28T01:20:00+00:00",
+    "teams": {
+      "DAL": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "JAX": {
+        "coverage": false,
+        "defense": [],
+        "depth": [
+          "Quinn Ewers",
+          "Trevor Lawrence"
+        ],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_LAC_MIA": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_LAC_MIA",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "teams": {
+      "LAC": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "MIA": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_LA_SEA": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_LA_SEA",
+    "kickoff_utc": "2026-12-26T01:15:00+00:00",
+    "teams": {
+      "LA": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "SEA": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_NE_NYJ": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_NE_NYJ",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "teams": {
       "NE": {
-        "coverage": true,
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "NYJ": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_NYG_DET": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_NYG_DET",
+    "kickoff_utc": "2026-12-29T01:15:00+00:00",
+    "teams": {
+      "DET": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "NYG": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_SF_KC": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_SF_KC",
+    "kickoff_utc": "2026-12-27T21:25:00+00:00",
+    "teams": {
+      "KC": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "SF": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_TB_ATL": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_TB_ATL",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "teams": {
+      "ATL": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "TB": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_TEN_LV": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_TEN_LV",
+    "kickoff_utc": "2026-12-27T21:05:00+00:00",
+    "teams": {
+      "LV": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "TEN": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      }
+    }
+  },
+  "2026_16_WAS_MIN": {
+    "checked": "2026-12-22T10:13:11.171130+00:00",
+    "game_id": "2026_16_WAS_MIN",
+    "kickoff_utc": "2026-12-27T01:00:00+00:00",
+    "teams": {
+      "MIN": {
+        "coverage": false,
+        "defense": [],
+        "line": [],
+        "qb": []
+      },
+      "WAS": {
+        "coverage": false,
         "defense": [],
         "line": [],
         "qb": []
