@@ -2,8 +2,8 @@
   "schema_version": 2,
   "season": 2026,
   "week": 16,
-  "source_sha256": "fc1178d74cf4dec2ec092da318822dbba410e1c75feab8edabede170772bff20",
-  "source_retrieved_utc": "2026-12-22T04:48:34.827154+00:00",
+  "source_sha256": "c7474175288d8ba1f8c4394b78601b275bbd1d8679ce156a10353c6f6a113fdc",
+  "source_retrieved_utc": "2026-12-23T12:30:34.769539+00:00",
   "games": [
     {
       "game_id": "2026_16_HOU_PHI",
@@ -147,7 +147,7 @@
       "intel_qb_effects": {
         "home": {
           "00-0036389": 0.13602645951362063,
-          "00-0038400": -0.007140807343806457,
+          "00-0038400": -0.007140807343806473,
           "00-0039398": 7.710275893139715e-18
         },
         "away": {
@@ -649,7 +649,7 @@
         "home": {
           "00-0033319": 0.05164421854808149,
           "00-0034869": 0.011414737861480033,
-          "00-0035704": -0.05707368930740015,
+          "00-0035704": -0.05707368930740016,
           "00-0040673": -0.06491046228427205
         },
         "away": {
@@ -815,15 +815,15 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0027973": -0.038603793745316715,
-          "00-0035710": -0.18343421348915462,
+          "00-0027973": -0.03860379374531673,
+          "00-0035710": -0.18343421348915465,
           "00-0039917": 0.019301896872658365,
-          "00-0041194": -0.06201531653490787
+          "00-0041194": -0.06201531653490789
         },
         "away": {
-          "00-0034855": 0.0,
-          "00-0035282": -0.013762252723778819,
-          "00-0041251": -0.05436477025537555
+          "00-0034855": 1.542055178627943e-17,
+          "00-0035282": -0.013762252723778788,
+          "00-0041251": -0.05436477025537552
         }
       },
       "intel_history": [
@@ -984,15 +984,15 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0033119": 0.03460355207257044,
+          "00-0033119": 0.03460355207257045,
           "00-0034796": 0.19031648142275406,
           "00-0035993": 0.011498372505528376,
           "00-0037327": -0.18240179552839614,
-          "00-0040981": -0.14991258079581019
+          "00-0040981": -0.14991258079581016
         },
         "away": {
           "00-0033537": 0.06982966675735933,
-          "00-0040668": -0.03491483337867968,
+          "00-0040668": -0.03491483337867964,
           "00-0040704": -0.0647660363581587
         }
       },
@@ -1155,7 +1155,7 @@
       "intel_qb_effects": {
         "home": {
           "00-0036679": 0.13640150232986367,
-          "00-0039164": 0.028522493621418964,
+          "00-0039164": 0.028522493621418933,
           "00-0040206": 0.06566562645647574
         },
         "away": {
@@ -1326,10 +1326,10 @@
           "00-0040398": -0.10760207361877207
         },
         "away": {
-          "00-0035100": 0.06523621555827376,
+          "00-0035100": 0.06523621555827377,
           "00-0036355": -0.0005806007628812444,
           "00-0037012": -0.13221353060751176,
-          "00-0040464": 0.0029030038144062377
+          "00-0040464": 0.002903003814406253
         }
       },
       "intel_history": [
@@ -1694,16 +1694,16 @@
       "gameday": "2026-12-27",
       "home_team": "NYJ",
       "away_team": "NE",
-      "prob_home": 0.355691430494389,
-      "home_points": 20.844870682378108,
-      "away_points": 24.296877471551504,
-      "home_points_80_low": 8.236082686991425,
-      "home_points_80_high": 33.45365867776479,
-      "away_points_80_low": 11.98915193835345,
-      "away_points_80_high": 36.604603004749556,
+      "prob_home": 0.35670804090461294,
+      "home_points": 20.75053769537987,
+      "away_points": 24.15598756465723,
+      "home_points_80_low": 8.141749699993186,
+      "home_points_80_high": 33.35932569076655,
+      "away_points_80_low": 11.848262031459177,
+      "away_points_80_high": 36.46371309785528,
       "kickoff_utc": "2026-12-27T18:00:00+00:00",
       "prob_home_elo": 0.35782754215146295,
-      "prob_home_situational": 0.3517393345807942,
+      "prob_home_situational": 0.3546368119553731,
       "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_16",
@@ -1766,63 +1766,63 @@
         "away": {
           "offense": {
             "all": {
-              "plays": 768,
-              "pass_plays": 424,
-              "successful_plays": 360
+              "plays": 841,
+              "pass_plays": 464,
+              "successful_plays": 392
             },
             "early_down": {
-              "plays": 598,
-              "pass_plays": 301,
-              "successful_plays": 286
+              "plays": 651,
+              "pass_plays": 328,
+              "successful_plays": 307
             },
             "third_short": {
-              "plays": 48,
-              "pass_plays": 21,
-              "successful_plays": 33
+              "plays": 55,
+              "pass_plays": 23,
+              "successful_plays": 38
             },
             "third_long": {
-              "plays": 56,
-              "pass_plays": 50,
-              "successful_plays": 10
+              "plays": 63,
+              "pass_plays": 56,
+              "successful_plays": 13
             },
             "red_zone": {
-              "plays": 97,
-              "pass_plays": 58,
-              "successful_plays": 44
+              "plays": 103,
+              "pass_plays": 62,
+              "successful_plays": 48
             }
           },
           "defense": {
             "all": {
-              "plays_faced": 786,
-              "pass_plays_faced": 450,
-              "successful_plays_allowed": 381
+              "plays_faced": 849,
+              "pass_plays_faced": 479,
+              "successful_plays_allowed": 410
             },
             "early_down": {
-              "plays_faced": 610,
-              "pass_plays_faced": 323,
-              "successful_plays_allowed": 313
+              "plays_faced": 659,
+              "pass_plays_faced": 344,
+              "successful_plays_allowed": 338
             },
             "third_short": {
-              "plays_faced": 46,
+              "plays_faced": 49,
               "pass_plays_faced": 19,
-              "successful_plays_allowed": 27
+              "successful_plays_allowed": 29
             },
             "third_long": {
-              "plays_faced": 60,
-              "pass_plays_faced": 51,
-              "successful_plays_allowed": 15
+              "plays_faced": 65,
+              "pass_plays_faced": 56,
+              "successful_plays_allowed": 16
             },
             "red_zone": {
-              "plays_faced": 119,
-              "pass_plays_faced": 55,
-              "successful_plays_allowed": 48
+              "plays_faced": 128,
+              "pass_plays_faced": 58,
+              "successful_plays_allowed": 52
             }
           }
         }
       },
       "analysis": {
-        "model_reason": "Elo wskazuje NE, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 102 pkt Elo. To daje NE 64,2% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę NE o 0,6 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.6151642110961796,
+        "model_reason": "Elo wskazuje NE, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 102 pkt Elo. To daje NE 64,2% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę NE o 0,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.5135031700737844,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NYJ zdoła ograniczyć długie trzecie próby. Przed kolejką NYJ notowało 54,2% udanych zagrań na pierwszej i drugiej próbie, a obrona NE pozwalała rywalom na 51,3% w tych samych sytuacjach."
       },
@@ -1832,8 +1832,8 @@
           "00-0041056": -0.12337125782655112
         },
         "away": {
-          "00-0038476": -0.33883693823407934,
-          "00-0039851": 0.16941846911703964
+          "00-0038476": -0.21172970966675164,
+          "00-0039851": 0.21172970966675164
         }
       },
       "intel_history": [
@@ -1994,7 +1994,7 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0034771": 0.0076426375706577405
+          "00-0034771": 0.007642637570657737
         },
         "away": {
           "00-0038102": -0.2979080059047454,
@@ -2159,7 +2159,7 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0038579": 0.043424947698899985,
+          "00-0038579": 0.043424947698899964,
           "00-0041562": -0.02661033398411082
         },
         "away": {
@@ -2191,72 +2191,72 @@
       "gameday": "2026-12-27",
       "home_team": "KC",
       "away_team": "SF",
-      "prob_home": 0.3647402672822335,
-      "home_points": 22.82463102476532,
-      "away_points": 26.801091287345677,
-      "home_points_80_low": 10.215843029378638,
-      "home_points_80_high": 35.433419020152,
-      "away_points_80_low": 14.493365754147623,
-      "away_points_80_high": 39.10881682054373,
+      "prob_home": 0.3672245966741572,
+      "home_points": 22.76253856148603,
+      "away_points": 26.751848888237298,
+      "home_points_80_low": 10.153750566099346,
+      "home_points_80_high": 35.37132655687271,
+      "away_points_80_low": 14.444123355039244,
+      "away_points_80_high": 39.05957442143535,
       "kickoff_utc": "2026-12-27T21:25:00+00:00",
       "prob_home_elo": 0.3706129393055562,
-      "prob_home_situational": 0.35387502855353914,
+      "prob_home_situational": 0.36095570383652636,
       "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_16",
         "home": {
           "offense": {
             "all": {
-              "plays": 792,
-              "pass_plays": 458,
-              "successful_plays": 413
+              "plays": 855,
+              "pass_plays": 487,
+              "successful_plays": 442
             },
             "early_down": {
-              "plays": 613,
-              "pass_plays": 331,
-              "successful_plays": 331
+              "plays": 662,
+              "pass_plays": 352,
+              "successful_plays": 356
             },
             "third_short": {
-              "plays": 56,
+              "plays": 59,
               "pass_plays": 26,
-              "successful_plays": 32
+              "successful_plays": 34
             },
             "third_long": {
-              "plays": 56,
-              "pass_plays": 51,
-              "successful_plays": 16
+              "plays": 61,
+              "pass_plays": 56,
+              "successful_plays": 17
             },
             "red_zone": {
-              "plays": 124,
-              "pass_plays": 69,
-              "successful_plays": 63
+              "plays": 133,
+              "pass_plays": 72,
+              "successful_plays": 67
             }
           },
           "defense": {
             "all": {
-              "plays_faced": 801,
-              "pass_plays_faced": 448,
-              "successful_plays_allowed": 360
+              "plays_faced": 874,
+              "pass_plays_faced": 488,
+              "successful_plays_allowed": 392
             },
             "early_down": {
-              "plays_faced": 601,
-              "pass_plays_faced": 299,
-              "successful_plays_allowed": 283
+              "plays_faced": 654,
+              "pass_plays_faced": 326,
+              "successful_plays_allowed": 304
             },
             "third_short": {
-              "plays_faced": 34,
-              "pass_plays_faced": 10,
-              "successful_plays_allowed": 22
+              "plays_faced": 41,
+              "pass_plays_faced": 12,
+              "successful_plays_allowed": 27
             },
             "third_long": {
-              "plays_faced": 69,
-              "pass_plays_faced": 58,
-              "successful_plays_allowed": 16
+              "plays_faced": 76,
+              "pass_plays_faced": 64,
+              "successful_plays_allowed": 19
             },
             "red_zone": {
-              "plays_faced": 109,
-              "pass_plays_faced": 59,
-              "successful_plays_allowed": 35
+              "plays_faced": 115,
+              "pass_plays_faced": 63,
+              "successful_plays_allowed": 39
             }
           }
         },
@@ -2318,18 +2318,18 @@
         }
       },
       "analysis": {
-        "model_reason": "Elo wskazuje SF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 92 pkt Elo. To daje SF 62,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę SF o 1,0 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.9535522338409791,
+        "model_reason": "Elo wskazuje SF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 92 pkt Elo. To daje SF 62,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę SF o 0,7 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
+        "profile_delta_home_pp": -0.7051192946486109,
         "version": "attribution-v1",
-        "watch": "Zwróć uwagę, czy atak KC zdoła ograniczyć długie trzecie próby. Przed kolejką KC notowało 54,0% udanych zagrań na pierwszej i drugiej próbie, a obrona SF pozwalała rywalom na 47,0% w tych samych sytuacjach."
+        "watch": "Zwróć uwagę, czy atak KC zdoła ograniczyć długie trzecie próby. Przed kolejką KC notowało 53,8% udanych zagrań na pierwszej i drugiej próbie, a obrona SF pozwalała rywalom na 47,0% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
           "00-0033873": 0.0,
-          "00-0036945": -0.2563847775340903
+          "00-0036945": -0.18733443422666532
         },
         "away": {
-          "00-0036972": -0.24492956185732526,
+          "00-0036972": -0.24492956185732528,
           "00-0037834": 0.048985912371465025
         }
       },
@@ -2661,9 +2661,9 @@
           "00-0033949": -0.5536547105177881
         },
         "away": {
-          "00-0031503": -0.12489688801242851,
+          "00-0031503": -0.1248968880124285,
           "00-0039923": 0.0,
-          "00-0040691": 0.04474836014350404
+          "00-0040691": 0.04474836014350409
         }
       },
       "intel_history": [

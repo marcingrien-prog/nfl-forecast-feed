@@ -204,6 +204,27 @@
       "brier": 0.026579105432808905
     },
     {
+      "game_id": "2026_15_NE_KC",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.3956703336259456
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.3956703336259456
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.49574719313907617
+    },
+    {
       "game_id": "2026_15_NO_TB",
       "stage": "opening",
       "model": "prob_home",
@@ -264,18 +285,26 @@
     {
       "stage": "opening",
       "model": "prob_home",
-      "n": 15,
+      "n": 16,
       "hits": 8,
-      "decided": 14,
-      "brier": 0.2036560864665504
+      "decided": 15,
+      "brier": 0.21565697691401262
     },
     {
       "stage": "day",
       "model": "prob_home",
-      "n": 13,
+      "n": 14,
       "hits": 6,
-      "decided": 12,
-      "brier": 0.22067214874071214
+      "decided": 13,
+      "brier": 0.23317201908965737
+    },
+    {
+      "stage": "day",
+      "model": "scenario_home",
+      "n": 1,
+      "hits": 0,
+      "decided": 1,
+      "brier": 0.49574719313907617
     },
     {
       "stage": "official",
@@ -290,10 +319,18 @@
     {
       "stage": "day",
       "model": "prob_home",
-      "n": 13,
+      "n": 14,
       "initial_hits": 6,
       "later_hits": 6,
       "delta_brier": 0.0
+    },
+    {
+      "stage": "day",
+      "model": "scenario_home",
+      "n": 1,
+      "initial_hits": 0,
+      "later_hits": 0,
+      "delta_brier": 0.10007685951313056
     },
     {
       "stage": "official",
