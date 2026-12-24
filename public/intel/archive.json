@@ -2326,6 +2326,78 @@
       },
       "changes": [],
       "scenario_home": 0.4614187165405121
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-24T22:04:50.702744+00:00",
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "source_sha256": "3173d4982061cf97a5fd05486b009371c4b34e8802155ca6bd11bd0aaf00ea57",
+      "chart_sha256": "c15c2838fcc22f912823161726de955e3f777312b8a7951a5181629a8cbf6324",
+      "prob_home": 0.46141871654051214,
+      "home_points": 21.84908397658173,
+      "away_points": 23.623110423907633,
+      "rosters": {
+        "away": {
+          "at": "2026-12-24T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0033904",
+              "name": "Dion Dawkins"
+            },
+            "LG": {
+              "id": "00-0037428",
+              "name": "Alec Anderson"
+            },
+            "C": {
+              "id": "00-0035679",
+              "name": "Connor McGovern"
+            },
+            "RG": {
+              "id": "00-0038548",
+              "name": "O'Cyrus Torrence"
+            },
+            "RT": {
+              "id": "00-0036976",
+              "name": "Spencer Brown"
+            },
+            "QB": {
+              "id": "00-0034857",
+              "name": "Josh Allen"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-24T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0033538",
+              "name": "Garett Bolles"
+            },
+            "LG": {
+              "id": "00-0034978",
+              "name": "Ben Powers"
+            },
+            "C": {
+              "id": "00-0037278",
+              "name": "Luke Wattenberg"
+            },
+            "RG": {
+              "id": "00-0037001",
+              "name": "Quinn Meinerz"
+            },
+            "RT": {
+              "id": "00-0034847",
+              "name": "Mike McGlinchey"
+            },
+            "QB": {
+              "id": "00-0039732",
+              "name": "Bo Nix"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.4614187165405121
     }
   ],
   "2026_16_LA_SEA": [

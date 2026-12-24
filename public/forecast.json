@@ -524,6 +524,20 @@
             "away": "Josh Allen",
             "home": "Bo Nix"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-24T22:04:50.702744+00:00",
+          "kickoff_utc": "2026-12-25T21:30:00+00:00",
+          "prob_home": 0.46141871654051214,
+          "home_points": 21.84908397658173,
+          "away_points": 23.623110423907633,
+          "changes": [],
+          "scenario_home": 0.4614187165405121,
+          "qb": {
+            "away": "Josh Allen",
+            "home": "Bo Nix"
+          }
         }
       ]
     },
