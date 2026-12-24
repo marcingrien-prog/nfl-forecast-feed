@@ -2099,6 +2099,85 @@
       },
       "changes": [],
       "scenario_home": 0.3626184124620356
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-24T02:50:15.945408+00:00",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "source_sha256": "c7474175288d8ba1f8c4394b78601b275bbd1d8679ce156a10353c6f6a113fdc",
+      "chart_sha256": "b7cf82da6aff6cd567d7aff10ea2e8725d54c199dfdac6d8b3f2b7cf2a7d90dc",
+      "prob_home": 0.3626184124620356,
+      "home_points": 20.062000208849405,
+      "away_points": 24.453718703507743,
+      "rosters": {
+        "away": {
+          "at": "2026-12-23T17:01:25+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040745",
+              "name": "Aireontae Ersery"
+            },
+            "LG": {
+              "id": "00-0041532",
+              "name": "Keylan Rutledge"
+            },
+            "C": {
+              "id": "00-0034495",
+              "name": "Evan Brown"
+            },
+            "RG": {
+              "id": "00-0038131",
+              "name": "Ed Ingram"
+            },
+            "RT": {
+              "id": "00-0034836",
+              "name": "Braden Smith"
+            },
+            "QB": {
+              "id": "00-0039163",
+              "name": "C.J. Stroud"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-23T17:01:25+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034429",
+              "name": "Jordan Mailata"
+            },
+            "LG": {
+              "id": "00-0037002",
+              "name": "Landon Dickerson"
+            },
+            "C": {
+              "id": "00-0040631",
+              "name": "Willie Lampkin"
+            },
+            "RG": {
+              "id": "00-0039001",
+              "name": "Tyler Steen"
+            },
+            "RT": {
+              "id": "00-0041554",
+              "name": "Markel Bell"
+            },
+            "QB": {
+              "id": "00-0038400",
+              "name": "Tanner McKee"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "home",
+          "role": "QB",
+          "before": "Joe Milton III",
+          "after": "Tanner McKee"
+        }
+      ],
+      "scenario_home": 0.36096960859415234
     }
   ],
   "2026_16_GB_CHI": [

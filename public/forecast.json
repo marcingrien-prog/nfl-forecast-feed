@@ -169,6 +169,27 @@
             "away": "C.J. Stroud",
             "home": "Joe Milton III"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-24T02:50:15.945408+00:00",
+          "kickoff_utc": "2026-12-25T01:15:00+00:00",
+          "prob_home": 0.3626184124620356,
+          "home_points": 20.062000208849405,
+          "away_points": 24.453718703507743,
+          "changes": [
+            {
+              "side": "home",
+              "role": "QB",
+              "before": "Joe Milton III",
+              "after": "Tanner McKee"
+            }
+          ],
+          "scenario_home": 0.36096960859415234,
+          "qb": {
+            "away": "C.J. Stroud",
+            "home": "Tanner McKee"
+          }
         }
       ]
     },
