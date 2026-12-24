@@ -1,11 +1,11 @@
 {
   "2026_16_ARI_NO": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_ARI_NO",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "ARI": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "depth": [
           "Kedon Slovis",
@@ -15,7 +15,7 @@
         "qb": []
       },
       "NO": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "depth": [
           "Spencer Rattler",
@@ -27,7 +27,7 @@
     }
   },
   "2026_16_BUF_DEN": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_BUF_DEN",
     "kickoff_utc": "2026-12-25T21:30:00+00:00",
     "teams": {
@@ -46,18 +46,18 @@
     }
   },
   "2026_16_CAR_PIT": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_CAR_PIT",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "CAR": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "PIT": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "depth": [
           "Mason Rudolph",
@@ -69,7 +69,7 @@
     }
   },
   "2026_16_CIN_IND": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_CIN_IND",
     "kickoff_utc": "2026-12-26T21:30:00+00:00",
     "teams": {
@@ -88,18 +88,18 @@
     }
   },
   "2026_16_CLE_BAL": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_CLE_BAL",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "BAL": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "CLE": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
@@ -107,7 +107,7 @@
     }
   },
   "2026_16_GB_CHI": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_GB_CHI",
     "kickoff_utc": "2026-12-25T18:00:00+00:00",
     "teams": {
@@ -126,13 +126,16 @@
     }
   },
   "2026_16_HOU_PHI": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_HOU_PHI",
     "kickoff_utc": "2026-12-25T01:15:00+00:00",
     "teams": {
       "HOU": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Tommy Togiai",
+          "Henry To'oTo'o"
+        ],
         "line": [],
         "qb": []
       },
@@ -144,23 +147,25 @@
           "Tanner McKee"
         ],
         "line": [],
-        "qb": []
+        "qb": [
+          "Joe Milton III (poprzedni QB) poza grą"
+        ]
       }
     }
   },
   "2026_16_JAX_DAL": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_JAX_DAL",
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "teams": {
       "DAL": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "JAX": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "depth": [
           "Quinn Ewers",
@@ -172,18 +177,18 @@
     }
   },
   "2026_16_LAC_MIA": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_LAC_MIA",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "LAC": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "MIA": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
@@ -191,7 +196,7 @@
     }
   },
   "2026_16_LA_SEA": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_LA_SEA",
     "kickoff_utc": "2026-12-26T01:15:00+00:00",
     "teams": {
@@ -210,18 +215,18 @@
     }
   },
   "2026_16_NE_NYJ": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_NE_NYJ",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "NE": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "NYJ": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
@@ -229,7 +234,7 @@
     }
   },
   "2026_16_NYG_DET": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_NYG_DET",
     "kickoff_utc": "2026-12-29T01:15:00+00:00",
     "teams": {
@@ -248,18 +253,18 @@
     }
   },
   "2026_16_SF_KC": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_SF_KC",
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "teams": {
       "KC": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "SF": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
@@ -267,12 +272,12 @@
     }
   },
   "2026_16_TB_ATL": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_TB_ATL",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "ATL": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "depth": [
           "Andy Dalton",
@@ -290,18 +295,18 @@
     }
   },
   "2026_16_TEN_LV": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_TEN_LV",
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "teams": {
       "LV": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
       },
       "TEN": {
-        "coverage": false,
+        "coverage": true,
         "defense": [],
         "line": [],
         "qb": []
@@ -309,7 +314,7 @@
     }
   },
   "2026_16_WAS_MIN": {
-    "checked": "2026-12-24T02:38:22.224929+00:00",
+    "checked": "2026-12-24T10:23:07.319126+00:00",
     "game_id": "2026_16_WAS_MIN",
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "teams": {
