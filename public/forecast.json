@@ -169,6 +169,30 @@
             "away": "Jordan Love",
             "home": "Caleb Williams"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-25T16:43:26.671139+00:00",
+          "kickoff_utc": "2026-12-25T18:00:00+00:00",
+          "prob_home": 0.7048730222030773,
+          "home_points": 27.209457473343306,
+          "away_points": 19.84033722190968,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/week-16-christmas-inactives-green-bay-packers-at-chicago-bears-buffalo-bills-at-denver-broncos-los-angeles-rams-at-seattle-seahawks",
+            "published_utc": "2026-12-25T16:35:13.953000+00:00",
+            "counts": {
+              "GB": 6,
+              "CHI": 6
+            },
+            "sha256": "847d8a15e766561b3f58b0d002df3dab7a4633b31cd84a26b98b63ef6b83e030"
+          },
+          "inactive_roles": [],
+          "scenario_home": 0.7048730222030773,
+          "qb": {
+            "away": "Jordan Love",
+            "home": "Caleb Williams"
+          }
         }
       ]
     },

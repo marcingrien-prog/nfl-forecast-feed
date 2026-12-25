@@ -2252,6 +2252,88 @@
       },
       "changes": [],
       "scenario_home": 0.7048721314823468
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-25T16:43:26.671139+00:00",
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "source_sha256": "f877a866dc59a9f59464e48534ea10d328e03d37af61f48278dd0d271afec3d3",
+      "chart_sha256": "b2b94d1362fccd62cfea8a1ea58501b0c67a6061abd04b73da5da584b29ef692",
+      "prob_home": 0.7048730222030773,
+      "home_points": 27.209457473343306,
+      "away_points": 19.84033722190968,
+      "rosters": {
+        "away": {
+          "at": "2026-12-25T07:01:16+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039904",
+              "name": "Jordan Morgan"
+            },
+            "LG": {
+              "id": "00-0032234",
+              "name": "Laken Tomlinson"
+            },
+            "C": {
+              "id": "00-0037076",
+              "name": "Sean Rhyan"
+            },
+            "RG": {
+              "id": "00-0029592",
+              "name": "Kevin Zeitler"
+            },
+            "RT": {
+              "id": "00-0040726",
+              "name": "Anthony Belton"
+            },
+            "QB": {
+              "id": "00-0036264",
+              "name": "Jordan Love"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-25T07:01:16+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039459",
+              "name": "Theo Benedet"
+            },
+            "LG": {
+              "id": "00-0032391",
+              "name": "Joe Thuney"
+            },
+            "C": {
+              "id": "00-0035588",
+              "name": "Garrett Bradbury"
+            },
+            "RG": {
+              "id": "00-0036258",
+              "name": "Jonah Jackson"
+            },
+            "RT": {
+              "id": "00-0038932",
+              "name": "Darnell Wright"
+            },
+            "QB": {
+              "id": "00-0039918",
+              "name": "Caleb Williams"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/week-16-christmas-inactives-green-bay-packers-at-chicago-bears-buffalo-bills-at-denver-broncos-los-angeles-rams-at-seattle-seahawks",
+        "published_utc": "2026-12-25T16:35:13.953000+00:00",
+        "counts": {
+          "GB": 6,
+          "CHI": 6
+        },
+        "sha256": "847d8a15e766561b3f58b0d002df3dab7a4633b31cd84a26b98b63ef6b83e030"
+      },
+      "inactive_roles": [],
+      "scenario_home": 0.7048730222030773
     }
   ],
   "2026_16_BUF_DEN": [
