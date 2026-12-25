@@ -2472,6 +2472,78 @@
       },
       "changes": [],
       "scenario_home": 0.6389382609055888
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-25T02:26:41.000072+00:00",
+      "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "source_sha256": "3173d4982061cf97a5fd05486b009371c4b34e8802155ca6bd11bd0aaf00ea57",
+      "chart_sha256": "c15c2838fcc22f912823161726de955e3f777312b8a7951a5181629a8cbf6324",
+      "prob_home": 0.6363007704436041,
+      "home_points": 24.08806912635773,
+      "away_points": 21.07262823004934,
+      "rosters": {
+        "away": {
+          "at": "2026-12-24T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036603",
+              "name": "Alaric Jackson"
+            },
+            "LG": {
+              "id": "00-0039058",
+              "name": "Steve Avila"
+            },
+            "C": {
+              "id": "00-0034114",
+              "name": "Coleman Shelton"
+            },
+            "RG": {
+              "id": "00-0036339",
+              "name": "Kevin Dotson"
+            },
+            "RT": {
+              "id": "00-0030097",
+              "name": "David Quessenberry"
+            },
+            "QB": {
+              "id": "00-0026498",
+              "name": "Matthew Stafford"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-24T17:01:17+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037821",
+              "name": "Charles Cross"
+            },
+            "LG": {
+              "id": "00-0034342",
+              "name": "Quenton Nelson"
+            },
+            "C": {
+              "id": "00-0039926",
+              "name": "Jalen Sundell"
+            },
+            "RG": {
+              "id": "00-0040639",
+              "name": "Grey Zabel"
+            },
+            "RT": {
+              "id": "00-0037812",
+              "name": "Abraham Lucas"
+            },
+            "QB": {
+              "id": "00-0034869",
+              "name": "Sam Darnold"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.6389382609055888
     }
   ],
   "2026_16_TB_ATL": [

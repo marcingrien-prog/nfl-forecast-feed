@@ -706,6 +706,20 @@
             "away": "Matthew Stafford",
             "home": "Sam Darnold"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-25T02:26:41.000072+00:00",
+          "kickoff_utc": "2026-12-26T01:15:00+00:00",
+          "prob_home": 0.6363007704436041,
+          "home_points": 24.08806912635773,
+          "away_points": 21.07262823004934,
+          "changes": [],
+          "scenario_home": 0.6389382609055888,
+          "qb": {
+            "away": "Matthew Stafford",
+            "home": "Sam Darnold"
+          }
         }
       ]
     },
