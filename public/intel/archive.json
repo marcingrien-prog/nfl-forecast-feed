@@ -2848,6 +2848,78 @@
       },
       "changes": [],
       "scenario_home": 0.3107897102120492
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-25T21:39:13.511709+00:00",
+      "kickoff_utc": "2026-12-26T21:30:00+00:00",
+      "source_sha256": "f877a866dc59a9f59464e48534ea10d328e03d37af61f48278dd0d271afec3d3",
+      "chart_sha256": "3d620ab031c9353204adcc5e3668b7596a63c05f1f2df4d84a6281294738dc00",
+      "prob_home": 0.30471663395689974,
+      "home_points": 20.32338917119487,
+      "away_points": 27.056258125561122,
+      "rosters": {
+        "away": {
+          "at": "2026-12-25T17:01:07+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034752",
+              "name": "Orlando Brown Jr."
+            },
+            "LG": {
+              "id": "00-0040140",
+              "name": "Dylan Fairchild"
+            },
+            "C": {
+              "id": "00-0032445",
+              "name": "Ted Karras"
+            },
+            "RG": {
+              "id": "00-0035702",
+              "name": "Dalton Risner"
+            },
+            "RT": {
+              "id": "00-0039925",
+              "name": "Amarius Mims"
+            },
+            "QB": {
+              "id": "00-0036442",
+              "name": "Joe Burrow"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-25T17:01:07+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0037757",
+              "name": "Bernhard Raimann"
+            },
+            "LG": {
+              "id": "00-0041517",
+              "name": "Jalen Farmer"
+            },
+            "C": {
+              "id": "00-0039744",
+              "name": "Tanor Bortolini"
+            },
+            "RG": {
+              "id": "00-0039736",
+              "name": "Matt Goncalves"
+            },
+            "RT": {
+              "id": "00-0040163",
+              "name": "Jalen Travis"
+            },
+            "QB": {
+              "id": "00-0039164",
+              "name": "Anthony Richardson Sr."
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.3107930490105052
     }
   ],
   "2026_16_LAC_MIA": [
