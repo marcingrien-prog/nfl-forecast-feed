@@ -171,6 +171,33 @@
             "away": "Baker Mayfield",
             "home": "Andy Dalton"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565009+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.48875668265517447,
+          "home_points": 20.561963336066622,
+          "away_points": 22.22822020173449,
+          "changes": [
+            {
+              "side": "away",
+              "role": "LT",
+              "before": "Tristan Wirfs",
+              "after": "Benjamin Chukwuma"
+            },
+            {
+              "side": "home",
+              "role": "QB",
+              "before": "Andy Dalton",
+              "after": "Daniel Jones"
+            }
+          ],
+          "scenario_home": 0.44314262145344535,
+          "qb": {
+            "away": "Baker Mayfield",
+            "home": "Daniel Jones"
+          }
         }
       ]
     },
@@ -337,6 +364,20 @@
           "away_points": 22.572771488276597,
           "changes": [],
           "scenario_home": 0.514139114484124,
+          "qb": {
+            "away": "Shedeur Sanders",
+            "home": "Jacoby Brissett"
+          }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565081+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.49676422761924166,
+          "home_points": 22.35824778674898,
+          "away_points": 22.572771488276658,
+          "changes": [],
+          "scenario_home": 0.5141402371381737,
           "qb": {
             "away": "Shedeur Sanders",
             "home": "Jacoby Brissett"
@@ -687,6 +728,20 @@
           "away_points": 21.718102367602405,
           "changes": [],
           "scenario_home": 0.5062766999162686,
+          "qb": {
+            "away": "Justin Herbert",
+            "home": "Malik Willis"
+          }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565107+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.4425332117079183,
+          "home_points": 18.793953453577704,
+          "away_points": 21.718102367602416,
+          "changes": [],
+          "scenario_home": 0.5062798369967039,
           "qb": {
             "away": "Justin Herbert",
             "home": "Malik Willis"
@@ -1043,6 +1098,39 @@
             "away": "Kedon Slovis",
             "home": "Tyler Shough"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565142+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.6634383857251389,
+          "home_points": 23.78671361103449,
+          "away_points": 20.346912828495537,
+          "changes": [
+            {
+              "side": "away",
+              "role": "QB",
+              "before": "Kedon Slovis",
+              "after": "Carson Beck"
+            },
+            {
+              "side": "away",
+              "role": "C",
+              "before": "Hjalte Froholdt",
+              "after": "Jon Gaines II"
+            },
+            {
+              "side": "away",
+              "role": "RT",
+              "before": "Jayden Williams",
+              "after": "Elijah Wilkinson"
+            }
+          ],
+          "scenario_home": 0.7010719445518295,
+          "qb": {
+            "away": "Carson Beck",
+            "home": "Tyler Shough"
+          }
         }
       ]
     },
@@ -1205,6 +1293,20 @@
           "away_points": 24.296877471551504,
           "changes": [],
           "scenario_home": 0.43652502162582324,
+          "qb": {
+            "away": "Tommy DeVito",
+            "home": "Geno Smith"
+          }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565161+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.3567081250386673,
+          "home_points": 20.75053769537982,
+          "away_points": 24.15598756465724,
+          "changes": [],
+          "scenario_home": 0.40662186923338745,
           "qb": {
             "away": "Tommy DeVito",
             "home": "Geno Smith"
@@ -1373,6 +1475,26 @@
           "qb": {
             "away": "Bryce Young",
             "home": "Mason Rudolph"
+          }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T19:22:32.565176+00:00",
+          "kickoff_utc": "2026-12-27T18:00:00+00:00",
+          "prob_home": 0.5885399072833711,
+          "home_points": 22.979431053514023,
+          "away_points": 20.49590775103098,
+          "changes": [
+            {
+              "side": "home",
+              "role": "QB",
+              "before": "Mason Rudolph",
+              "after": "Will Howard"
+            }
+          ],
+          "qb": {
+            "away": "Bryce Young",
+            "home": "Will Howard"
           }
         }
       ]
