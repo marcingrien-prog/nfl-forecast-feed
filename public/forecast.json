@@ -1662,6 +1662,20 @@
             "away": "Cam Ward",
             "home": "Fernando Mendoza"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T22:54:47.327526+00:00",
+          "kickoff_utc": "2026-12-27T21:05:00+00:00",
+          "prob_home": 0.6091806648040209,
+          "home_points": 23.18705556069515,
+          "away_points": 20.321661377668462,
+          "changes": [],
+          "scenario_home": 0.6028271193182134,
+          "qb": {
+            "away": "Cam Ward",
+            "home": "Fernando Mendoza"
+          }
         }
       ]
     },
@@ -1824,6 +1838,20 @@
           "away_points": 26.801091287345677,
           "changes": [],
           "scenario_home": 0.3534669452582757,
+          "qb": {
+            "away": "Brock Purdy",
+            "home": "Patrick Mahomes"
+          }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T22:54:47.327597+00:00",
+          "kickoff_utc": "2026-12-27T21:25:00+00:00",
+          "prob_home": 0.3672248673039124,
+          "home_points": 22.76253856148603,
+          "away_points": 26.751848888237383,
+          "changes": [],
+          "scenario_home": 0.35591762843579355,
           "qb": {
             "away": "Brock Purdy",
             "home": "Patrick Mahomes"
