@@ -307,74 +307,146 @@
       "model": "scenario_home",
       "status": "hit",
       "brier": 0.13029905832861555
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.08710045877577317
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.08710045877577317
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "stage": "official",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.08709993302354528
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "stage": "official",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.08709993302354528
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.2129072319738935
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.21290723197389344
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.2129072319738935
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.21290723197389344
     }
   ],
   "summary": [
     {
       "stage": "opening",
       "model": "prob_home",
-      "n": 17,
-      "hits": 9,
-      "decided": 16,
-      "brier": 0.2107061025694523
+      "n": 19,
+      "hits": 11,
+      "decided": 18,
+      "brier": 0.2043163912858082
     },
     {
       "stage": "opening",
       "model": "scenario_home",
-      "n": 1,
-      "hits": 1,
-      "decided": 1,
-      "brier": 0.13149211305648695
+      "n": 3,
+      "hits": 3,
+      "decided": 3,
+      "brier": 0.1438332679353845
     },
     {
       "stage": "day",
       "model": "prob_home",
-      "n": 15,
-      "hits": 7,
-      "decided": 14,
-      "brier": 0.226393358687446
+      "n": 16,
+      "hits": 8,
+      "decided": 15,
+      "brier": 0.225550475767849
     },
     {
       "stage": "day",
       "model": "scenario_home",
-      "n": 2,
-      "hits": 1,
-      "decided": 2,
-      "brier": 0.31302312573384583
+      "n": 3,
+      "hits": 2,
+      "decided": 3,
+      "brier": 0.27965116114719507
     },
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 9,
-      "hits": 3,
-      "decided": 8,
-      "brier": 0.27035329131364194
+      "n": 10,
+      "hits": 4,
+      "decided": 9,
+      "brier": 0.2520279554846323
+    },
+    {
+      "stage": "official",
+      "model": "scenario_home",
+      "n": 1,
+      "hits": 1,
+      "decided": 1,
+      "brier": 0.08709993302354528
     }
   ],
   "paired": [
     {
       "stage": "day",
       "model": "prob_home",
-      "n": 15,
-      "initial_hits": 7,
-      "later_hits": 7,
+      "n": 16,
+      "initial_hits": 8,
+      "later_hits": 8,
       "delta_brier": 0.0
     },
     {
       "stage": "day",
       "model": "scenario_home",
-      "n": 2,
-      "initial_hits": 1,
-      "later_hits": 1,
-      "delta_brier": 0.04944190239262958
+      "n": 3,
+      "initial_hits": 2,
+      "later_hits": 2,
+      "delta_brier": 0.03296126826175303
     },
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 9,
-      "initial_hits": 3,
-      "later_hits": 3,
-      "delta_brier": 0.0
+      "n": 10,
+      "initial_hits": 4,
+      "later_hits": 4,
+      "delta_brier": -5.2575222789230655e-08
+    },
+    {
+      "stage": "official",
+      "model": "scenario_home",
+      "n": 1,
+      "initial_hits": 1,
+      "later_hits": 1,
+      "delta_brier": -5.257522278923066e-07
     }
   ]
 }
