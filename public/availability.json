@@ -1,6 +1,6 @@
 {
   "2026_16_ARI_NO": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_ARI_NO",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
@@ -12,22 +12,22 @@
           "Carson Beck"
         ],
         "line": [],
-        "qb": []
+        "qb": [
+          "Kedon Slovis (poprzedni QB) poza grą"
+        ]
       },
       "NO": {
         "coverage": true,
         "defense": [],
-        "depth": [
-          "Spencer Rattler",
-          "Tyler Shough"
-        ],
         "line": [],
-        "qb": []
+        "qb": [
+          "Tyler Shough (QB z listy) poza grą"
+        ]
       }
     }
   },
   "2026_16_CAR_PIT": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_CAR_PIT",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
@@ -45,12 +45,14 @@
           "Will Howard"
         ],
         "line": [],
-        "qb": []
+        "qb": [
+          "Mason Rudolph (poprzedni QB) poza grą"
+        ]
       }
     }
   },
   "2026_16_CIN_IND": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_CIN_IND",
     "kickoff_utc": "2026-12-26T21:30:00+00:00",
     "teams": {
@@ -71,26 +73,30 @@
     }
   },
   "2026_16_CLE_BAL": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_CLE_BAL",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
       "BAL": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Mike Green"
+        ],
         "line": [],
         "qb": []
       },
       "CLE": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Tyson Campbell"
+        ],
         "line": [],
         "qb": []
       }
     }
   },
   "2026_16_JAX_DAL": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_JAX_DAL",
     "kickoff_utc": "2026-12-28T01:20:00+00:00",
     "teams": {
@@ -113,7 +119,7 @@
     }
   },
   "2026_16_LAC_MIA": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_LAC_MIA",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
@@ -126,13 +132,15 @@
       "MIA": {
         "coverage": true,
         "defense": [],
-        "line": [],
+        "line": [
+          "Jonah Savaiinaea"
+        ],
         "qb": []
       }
     }
   },
   "2026_16_NE_NYJ": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_NE_NYJ",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
@@ -151,7 +159,7 @@
     }
   },
   "2026_16_NYG_DET": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_NYG_DET",
     "kickoff_utc": "2026-12-29T01:15:00+00:00",
     "teams": {
@@ -170,7 +178,7 @@
     }
   },
   "2026_16_SF_KC": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_SF_KC",
     "kickoff_utc": "2026-12-27T21:25:00+00:00",
     "teams": {
@@ -182,14 +190,18 @@
       },
       "SF": {
         "coverage": true,
-        "defense": [],
-        "line": [],
+        "defense": [
+          "Deommodore Lenoir"
+        ],
+        "line": [
+          "Dominick Puni"
+        ],
         "qb": []
       }
     }
   },
   "2026_16_TB_ATL": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_TB_ATL",
     "kickoff_utc": "2026-12-27T18:00:00+00:00",
     "teams": {
@@ -212,13 +224,15 @@
     }
   },
   "2026_16_TEN_LV": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_TEN_LV",
     "kickoff_utc": "2026-12-27T21:05:00+00:00",
     "teams": {
       "LV": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Jeremy Chinn"
+        ],
         "line": [],
         "qb": []
       },
@@ -231,7 +245,7 @@
     }
   },
   "2026_16_WAS_MIN": {
-    "checked": "2026-12-26T02:20:55.936280+00:00",
+    "checked": "2026-12-26T09:58:14.559157+00:00",
     "game_id": "2026_16_WAS_MIN",
     "kickoff_utc": "2026-12-27T01:00:00+00:00",
     "teams": {
