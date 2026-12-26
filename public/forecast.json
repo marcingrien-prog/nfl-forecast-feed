@@ -1414,6 +1414,20 @@
             "away": "Jayden Daniels",
             "home": "Kirk Cousins"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-26T01:48:42.016219+00:00",
+          "kickoff_utc": "2026-12-27T01:00:00+00:00",
+          "prob_home": 0.760457208567587,
+          "home_points": 25.905486658019058,
+          "away_points": 17.652413174979504,
+          "changes": [],
+          "scenario_home": 0.760457208567587,
+          "qb": {
+            "away": "Jayden Daniels",
+            "home": "Kirk Cousins"
+          }
         }
       ]
     },

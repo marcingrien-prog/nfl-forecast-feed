@@ -3068,6 +3068,78 @@
       },
       "changes": [],
       "scenario_home": 0.7604573806446011
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-26T01:48:42.016219+00:00",
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "source_sha256": "f877a866dc59a9f59464e48534ea10d328e03d37af61f48278dd0d271afec3d3",
+      "chart_sha256": "3d620ab031c9353204adcc5e3668b7596a63c05f1f2df4d84a6281294738dc00",
+      "prob_home": 0.760457208567587,
+      "home_points": 25.905486658019058,
+      "away_points": 17.652413174979504,
+      "rosters": {
+        "away": {
+          "at": "2026-12-25T17:01:07+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039913",
+              "name": "Brandon Coleman"
+            },
+            "LG": {
+              "id": "00-0037092",
+              "name": "Chris Paul"
+            },
+            "C": {
+              "id": "00-0033082",
+              "name": "Lucas Patrick"
+            },
+            "RG": {
+              "id": "00-0036618",
+              "name": "Sam Cosmi"
+            },
+            "RT": {
+              "id": "00-0040686",
+              "name": "Josh Conerly Jr."
+            },
+            "QB": {
+              "id": "00-0039910",
+              "name": "Jayden Daniels"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-25T17:01:07+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036616",
+              "name": "Christian Darrisaw"
+            },
+            "LG": {
+              "id": "00-0040500",
+              "name": "Joe Huber"
+            },
+            "C": {
+              "id": "00-0036347",
+              "name": "Blake Brandel"
+            },
+            "RG": {
+              "id": "00-0036483",
+              "name": "Will Fries"
+            },
+            "RT": {
+              "id": "00-0034158",
+              "name": "Brian O'Neill"
+            },
+            "QB": {
+              "id": "00-0029604",
+              "name": "Kirk Cousins"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.760457208567587
     }
   ],
   "2026_16_ARI_NO": [
