@@ -1313,6 +1313,30 @@
             "away": "Cam Ward",
             "home": "Fernando Mendoza"
           }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-27T20:51:15.957188+00:00",
+          "kickoff_utc": "2026-12-27T21:05:00+00:00",
+          "prob_home": 0.6091801272562197,
+          "home_points": 23.18705556069513,
+          "away_points": 20.321661377668498,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-27T16:41:03.006000+00:00",
+            "counts": {
+              "TEN": 7,
+              "LV": 7
+            },
+            "sha256": "6095ef9a43f00526662f5a83e1bd7d799e80547cfbb787e10848a72fd1b71bb7"
+          },
+          "inactive_roles": [],
+          "scenario_home": 0.6028266629929436,
+          "qb": {
+            "away": "Cam Ward",
+            "home": "Fernando Mendoza"
+          }
         }
       ]
     },
@@ -1489,6 +1513,36 @@
           "away_points": 26.751848888237383,
           "changes": [],
           "scenario_home": 0.35591762843579355,
+          "qb": {
+            "away": "Brock Purdy",
+            "home": "Patrick Mahomes"
+          }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-27T20:51:15.981840+00:00",
+          "kickoff_utc": "2026-12-27T21:25:00+00:00",
+          "prob_home": 0.3672245966741572,
+          "home_points": 22.762538561486043,
+          "away_points": 26.75184888823727,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+            "published_utc": "2026-12-27T16:41:03.006000+00:00",
+            "counts": {
+              "SF": 6,
+              "KC": 7
+            },
+            "sha256": "6095ef9a43f00526662f5a83e1bd7d799e80547cfbb787e10848a72fd1b71bb7"
+          },
+          "inactive_roles": [
+            {
+              "side": "away",
+              "role": "RG",
+              "name": "Dominick Puni"
+            }
+          ],
+          "scenario_home": 0.35591750997041444,
           "qb": {
             "away": "Brock Purdy",
             "home": "Patrick Mahomes"

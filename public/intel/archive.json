@@ -3978,6 +3978,88 @@
       },
       "changes": [],
       "scenario_home": 0.6028271193182134
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-27T20:51:15.957188+00:00",
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "source_sha256": "2d4fca14bc8d32884e5f0acc8fbd349f9770ff3b309b7040c57b804fbc6b8af1",
+      "chart_sha256": "b4a363ff3923a79096484ba8b74c21532b977914f7de8c1d37f17810451ac1a3",
+      "prob_home": 0.6091801272562197,
+      "home_points": 23.18705556069513,
+      "away_points": 20.321661377668498,
+      "rosters": {
+        "away": {
+          "at": "2026-12-27T17:01:14+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036869",
+              "name": "Dan Moore Jr."
+            },
+            "LG": {
+              "id": "00-0039034",
+              "name": "Peter Skoronski"
+            },
+            "C": {
+              "id": "00-0034112",
+              "name": "Austin Schlottmann"
+            },
+            "RG": {
+              "id": "00-0038586",
+              "name": "Atonio Mafi"
+            },
+            "RT": {
+              "id": "00-0039731",
+              "name": "JC Latham"
+            },
+            "QB": {
+              "id": "00-0040676",
+              "name": "Cam Ward"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-27T17:01:14+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0034759",
+              "name": "Kolton Miller"
+            },
+            "LG": {
+              "id": "00-0037829",
+              "name": "Spencer Burford"
+            },
+            "C": {
+              "id": "00-0037825",
+              "name": "Tyler Linderbaum"
+            },
+            "RG": {
+              "id": "00-0040871",
+              "name": "Trey Zuhn III"
+            },
+            "RT": {
+              "id": "00-0039349",
+              "name": "DJ Glaze"
+            },
+            "QB": {
+              "id": "00-0041562",
+              "name": "Fernando Mendoza"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-27T16:41:03.006000+00:00",
+        "counts": {
+          "TEN": 7,
+          "LV": 7
+        },
+        "sha256": "6095ef9a43f00526662f5a83e1bd7d799e80547cfbb787e10848a72fd1b71bb7"
+      },
+      "inactive_roles": [],
+      "scenario_home": 0.6028266629929436
     }
   ],
   "2026_16_SF_KC": [
@@ -4124,6 +4206,94 @@
       },
       "changes": [],
       "scenario_home": 0.35591762843579355
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-27T20:51:15.981840+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "source_sha256": "2d4fca14bc8d32884e5f0acc8fbd349f9770ff3b309b7040c57b804fbc6b8af1",
+      "chart_sha256": "b4a363ff3923a79096484ba8b74c21532b977914f7de8c1d37f17810451ac1a3",
+      "prob_home": 0.3672245966741572,
+      "home_points": 22.762538561486043,
+      "away_points": 26.75184888823727,
+      "rosters": {
+        "away": {
+          "at": "2026-12-27T17:01:14+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0027857",
+              "name": "Trent Williams"
+            },
+            "LG": {
+              "id": "00-0040245",
+              "name": "Connor Colby"
+            },
+            "C": {
+              "id": "00-0032701",
+              "name": "Jake Brendel"
+            },
+            "RG": {
+              "id": "00-0039351",
+              "name": "Dominick Puni"
+            },
+            "RT": {
+              "id": "00-0037287",
+              "name": "Vederian Lowe"
+            },
+            "QB": {
+              "id": "00-0037834",
+              "name": "Brock Purdy"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-27T17:01:14+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036557",
+              "name": "Jaylon Moore"
+            },
+            "LG": {
+              "id": "00-0039844",
+              "name": "Kingsley Suamataia"
+            },
+            "C": {
+              "id": "00-0036623",
+              "name": "Creed Humphrey"
+            },
+            "RG": {
+              "id": "00-0036660",
+              "name": "Trey Smith"
+            },
+            "RT": {
+              "id": "00-0037807",
+              "name": "Joshua Ezeudu"
+            },
+            "QB": {
+              "id": "00-0033873",
+              "name": "Patrick Mahomes"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+        "published_utc": "2026-12-27T16:41:03.006000+00:00",
+        "counts": {
+          "SF": 6,
+          "KC": 7
+        },
+        "sha256": "6095ef9a43f00526662f5a83e1bd7d799e80547cfbb787e10848a72fd1b71bb7"
+      },
+      "inactive_roles": [
+        {
+          "side": "away",
+          "role": "RG",
+          "name": "Dominick Puni"
+        }
+      ],
+      "scenario_home": 0.35591750997041444
     }
   ],
   "2026_16_JAX_DAL": [
