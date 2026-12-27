@@ -2022,6 +2022,27 @@
             "away": "Trevor Lawrence",
             "home": "Dak Prescott"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2026-12-27T02:28:00.914856+00:00",
+          "kickoff_utc": "2026-12-28T01:20:00+00:00",
+          "prob_home": 0.28375979996154016,
+          "home_points": 20.515220611018478,
+          "away_points": 26.84931639245069,
+          "changes": [
+            {
+              "side": "away",
+              "role": "LT",
+              "before": "Cole Van Lanen",
+              "after": "Wyatt Milum"
+            }
+          ],
+          "scenario_home": 0.2837597999615402,
+          "qb": {
+            "away": "Trevor Lawrence",
+            "home": "Dak Prescott"
+          }
         }
       ]
     },

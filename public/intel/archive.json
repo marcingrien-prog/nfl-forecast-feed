@@ -4198,6 +4198,85 @@
       },
       "changes": [],
       "scenario_home": 0.28375924892487076
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2026-12-27T02:28:00.914856+00:00",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "source_sha256": "30e77f50302e58755a3ab8e9b0f3c9e14fb096265cc9a6ae4a158369a3d79a15",
+      "chart_sha256": "1aae3bf59bd16a2f0ef8bdef7cc3feef73d4f36d8f33e220e1f774f808d65cd9",
+      "prob_home": 0.28375979996154016,
+      "home_points": 20.515220611018478,
+      "away_points": 26.84931639245069,
+      "rosters": {
+        "away": {
+          "at": "2026-12-26T17:01:09+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0040146",
+              "name": "Wyatt Milum"
+            },
+            "LG": {
+              "id": "00-0041050",
+              "name": "Emmanuel Pregnon"
+            },
+            "C": {
+              "id": "00-0040227",
+              "name": "Jonah Monheim"
+            },
+            "RG": {
+              "id": "00-0036327",
+              "name": "Ezra Cleveland"
+            },
+            "RT": {
+              "id": "00-0038118",
+              "name": "Daniel Faalele"
+            },
+            "QB": {
+              "id": "00-0036971",
+              "name": "Trevor Lawrence"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-26T17:01:09+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039341",
+              "name": "Tyler Guyton"
+            },
+            "LG": {
+              "id": "00-0037243",
+              "name": "Tyler Smith"
+            },
+            "C": {
+              "id": "00-0039348",
+              "name": "Cooper Beebe"
+            },
+            "RG": {
+              "id": "00-0040007",
+              "name": "Tyler Booker"
+            },
+            "RT": {
+              "id": "00-0036036",
+              "name": "Terence Steele"
+            },
+            "QB": {
+              "id": "00-0033077",
+              "name": "Dak Prescott"
+            }
+          }
+        }
+      },
+      "changes": [
+        {
+          "side": "away",
+          "role": "LT",
+          "before": "Cole Van Lanen",
+          "after": "Wyatt Milum"
+        }
+      ],
+      "scenario_home": 0.2837597999615402
     }
   ],
   "2026_16_NYG_DET": [
