@@ -1,29 +1,6 @@
 {
-  "2026_16_JAX_DAL": {
-    "checked": "2026-12-27T20:40:04.661135+00:00",
-    "game_id": "2026_16_JAX_DAL",
-    "kickoff_utc": "2026-12-28T01:20:00+00:00",
-    "teams": {
-      "DAL": {
-        "coverage": true,
-        "defense": [],
-        "line": [],
-        "qb": []
-      },
-      "JAX": {
-        "coverage": true,
-        "defense": [],
-        "depth": [
-          "Quinn Ewers",
-          "Trevor Lawrence"
-        ],
-        "line": [],
-        "qb": []
-      }
-    }
-  },
   "2026_16_NYG_DET": {
-    "checked": "2026-12-27T20:40:04.661135+00:00",
+    "checked": "2026-12-28T02:09:27.316030+00:00",
     "game_id": "2026_16_NYG_DET",
     "kickoff_utc": "2026-12-29T01:15:00+00:00",
     "teams": {
@@ -42,50 +19,6 @@
         "line": [
           "Jon Runyan"
         ],
-        "qb": []
-      }
-    }
-  },
-  "2026_16_SF_KC": {
-    "checked": "2026-12-27T20:40:04.661135+00:00",
-    "game_id": "2026_16_SF_KC",
-    "kickoff_utc": "2026-12-27T21:25:00+00:00",
-    "teams": {
-      "KC": {
-        "coverage": true,
-        "defense": [],
-        "line": [],
-        "qb": []
-      },
-      "SF": {
-        "coverage": true,
-        "defense": [
-          "Deommodore Lenoir"
-        ],
-        "line": [
-          "Dominick Puni"
-        ],
-        "qb": []
-      }
-    }
-  },
-  "2026_16_TEN_LV": {
-    "checked": "2026-12-27T20:40:04.661135+00:00",
-    "game_id": "2026_16_TEN_LV",
-    "kickoff_utc": "2026-12-27T21:05:00+00:00",
-    "teams": {
-      "LV": {
-        "coverage": true,
-        "defense": [
-          "Jeremy Chinn"
-        ],
-        "line": [],
-        "qb": []
-      },
-      "TEN": {
-        "coverage": true,
-        "defense": [],
-        "line": [],
         "qb": []
       }
     }
