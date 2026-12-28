@@ -393,6 +393,62 @@
       "brier": 0.13036557943788066
     },
     {
+      "game_id": "2026_16_TB_ATL",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.23888131228854245
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.22955039223239235
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.23888309484009093
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.19637538294863158
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.2532471420457512
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.2360608000742712
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.2532462426036584
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.23605970916815008
+    },
+    {
       "game_id": "2026_16_CIN_IND",
       "stage": "opening",
       "model": "prob_home",
@@ -421,6 +477,34 @@
       "brier": 0.09659231931324629
     },
     {
+      "game_id": "2026_16_LAC_MIA",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.19583364246801277
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.25631609687810747
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.19583564346452526
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.256319273349409
+    },
+    {
       "game_id": "2026_16_WAS_MIN",
       "stage": "opening",
       "model": "prob_home",
@@ -447,90 +531,279 @@
       "model": "scenario_home",
       "status": "miss",
       "brier": 0.5782951660624066
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.11327448186650291
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.09616375008189826
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.11327372020330038
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.08935798233402448
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.41513353273836673
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.317504051253779
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.413824436391267
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.35209760607207924
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.34637808891468574
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.3485584999520235
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.3463792224651191
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.1527401729314646
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.15774665962932077
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.15273975276302706
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.15774629714906868
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "official",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.1527401729314646
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "stage": "official",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.15774665962932077
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.4035549280126481
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.41800499087366544
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.4004043685585512
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.4148421013597725
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "official",
+      "model": "prob_home",
+      "status": "miss",
+      "brier": 0.400404711054183
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "stage": "official",
+      "model": "scenario_home",
+      "status": "miss",
+      "brier": 0.41484225396271124
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.08051931135040677
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.08051931135040677
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "stage": "day",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.08051962407421329
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "stage": "day",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.08051962407421331
     }
   ],
   "summary": [
     {
       "stage": "opening",
       "model": "prob_home",
-      "n": 22,
-      "hits": 13,
-      "decided": 21,
-      "brier": 0.21297428431513854
+      "n": 31,
+      "hits": 18,
+      "decided": 30,
+      "brier": 0.2220966731467558
     },
     {
       "stage": "opening",
       "model": "scenario_home",
-      "n": 6,
-      "hits": 5,
-      "decided": 6,
-      "brier": 0.2061251758324286
-    },
-    {
-      "stage": "day",
-      "model": "prob_home",
-      "n": 19,
+      "n": 15,
       "hits": 10,
-      "decided": 18,
-      "brier": 0.23222274394410156
+      "decided": 15,
+      "brier": 0.22514504048802905
+    },
+    {
+      "stage": "day",
+      "model": "prob_home",
+      "n": 28,
+      "hits": 15,
+      "decided": 27,
+      "brier": 0.23597636572506006
     },
     {
       "stage": "day",
       "model": "scenario_home",
-      "n": 6,
-      "hits": 4,
-      "decided": 6,
-      "brier": 0.27403442470918643
+      "n": 14,
+      "hits": 9,
+      "decided": 14,
+      "brier": 0.24482318033646197
     },
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 10,
-      "hits": 4,
-      "decided": 9,
-      "brier": 0.2520279554846323
+      "n": 12,
+      "hits": 5,
+      "decided": 11,
+      "brier": 0.25611870323599756
     },
     {
       "stage": "official",
       "model": "scenario_home",
-      "n": 1,
-      "hits": 1,
-      "decided": 1,
-      "brier": 0.08709993302354528
+      "n": 3,
+      "hits": 2,
+      "decided": 3,
+      "brier": 0.21989628220519242
     }
   ],
   "paired": [
     {
       "stage": "day",
       "model": "prob_home",
-      "n": 19,
-      "initial_hits": 10,
-      "later_hits": 10,
-      "delta_brier": 8.958682384015222e-08
+      "n": 28,
+      "initial_hits": 15,
+      "later_hits": 15,
+      "delta_brier": -0.00015910018224913177
     },
     {
       "stage": "day",
       "model": "scenario_home",
-      "n": 6,
-      "initial_hits": 4,
-      "later_hits": 4,
-      "delta_brier": 0.016785674849349973
+      "n": 14,
+      "initial_hits": 9,
+      "later_hits": 9,
+      "delta_brier": 0.0022033929892680856
     },
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 10,
-      "initial_hits": 4,
-      "later_hits": 4,
-      "delta_brier": -5.2575222789230655e-08
+      "n": 12,
+      "initial_hits": 5,
+      "later_hits": 5,
+      "delta_brier": -0.00026256189255774676
     },
     {
       "stage": "official",
       "model": "scenario_home",
-      "n": 1,
-      "initial_hits": 1,
-      "later_hits": 1,
-      "delta_brier": -5.257522278923066e-07
+      "n": 3,
+      "initial_hits": 2,
+      "later_hits": 2,
+      "delta_brier": 0.005431095631897143
     }
   ]
 }
