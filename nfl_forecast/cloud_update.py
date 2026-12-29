@@ -35,6 +35,7 @@ def main():
     public.mkdir(exist_ok=True)
     forecast_type = None
     pending = []
+    missing_plays = []
     if upcoming:
         season, week = min((int(r["season"]), int(r["week"])) for r in upcoming)
         forecast_type = next(r["game_type"] for r in upcoming if (int(r["season"]), int(r["week"])) == (season, week))
@@ -71,10 +72,15 @@ def main():
                 attach(payload)
             except (ValueError, KeyError, TypeError, OSError):
                 print("Skipping invalid optional SPLOT ballots")
+        missing_plays = sorted({game_id for game in payload["games"] for game_id in
+                                game.get("preweek_context", {}).get("pending_play_by_play", [])})
+        if pending or missing_plays:
+            payload["provisional"] = {"pending_previous_results": pending,
+                                      "pending_play_by_play": missing_plays}
         (public / "forecast.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     status = {"checked_utc": datetime.now(timezone.utc).isoformat(), "source_file": source.name,
               "upcoming_games_with_known_teams": len(upcoming), "forecast_game_type": forecast_type,
-              "pending_previous_results": pending,
+              "pending_previous_results": pending, "pending_play_by_play": missing_plays,
               "forecast_published": bool(upcoming)}
     (public / "status.json").write_text(json.dumps(status, indent=2), encoding="utf-8")
     print(json.dumps(status, indent=2))

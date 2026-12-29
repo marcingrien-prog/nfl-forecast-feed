@@ -10,6 +10,7 @@ def refresh_due(public, now):
         status = json.loads((public / "status.json").read_text(encoding="utf-8"))
         stamp = datetime.fromisoformat(feed["source_retrieved_utc"])
         if (not status["forecast_published"] or status.get("pending_previous_results")
+                or status.get("pending_play_by_play")
                 or stamp > now or stamp.astimezone(timezone.utc).date() != now.date()):
             return True
         return not any(datetime.fromisoformat(g["kickoff_utc"]) > now for g in feed["games"])

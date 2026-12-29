@@ -54,6 +54,8 @@ def main():
     # Current-season play fingerprints are updated only through earlier weeks.
     prior = {g["game_id"] for g in completed if g["season"] == season}
     aggregates = game_plays(ROOT / "data" / "archive" / "pbp" / f"play_by_play_{season}.parquet", prior)
+    # Restrict the diagnostic to prior games that ought to have play records.
+    missing_plays = sorted(prior - {key[0] for key in aggregates})
     team = defaultdict(lambda: [0, 0, 0])
     for (_, offense, defense, context), values in aggregates.items():
         for side, club in (("offense", offense), ("defense", defense)):
@@ -112,6 +114,8 @@ def main():
                 defense[context] = {"plays_faced": deff[0], "pass_plays_faced": deff[1], "successful_plays_allowed": deff[2]}
             return {"offense": offense, "defense": defense}
         preweek = {"cutoff": f"before_{season}_week_{week}", "home": profile(g["home_team"]), "away": profile(g["away_team"])}
+        if missing_plays:
+            preweek["pending_play_by_play"] = missing_plays
         output.append({"game_id": g["game_id"], "season": season, "week": week, "gameday": g["gameday"], "home_team": g["home_team"], "away_team": g["away_team"], "prob_home": p, "prob_away": 1 - p, "prob_home_elo": p_elo, "prob_home_situational": p_model, "blend_weight_situational": weight, "home_points": float(points[0]), "away_points": float(points[1]), "home_points_80_low": max(0, float(points[0] - 1.2815515655446004 * sigmas[0])), "home_points_80_high": float(points[0] + 1.2815515655446004 * sigmas[0]), "away_points_80_low": max(0, float(points[1] - 1.2815515655446004 * sigmas[1])), "away_points_80_high": float(points[1] + 1.2815515655446004 * sigmas[1]), "preweek_context": json.dumps(preweek, separators=(",", ":")), "source_sha256": manifest["sha256"], "source_retrieved_utc": manifest["retrieved_utc"]})
         output[-1]["analysis"] = json.dumps(analysis, ensure_ascii=False, separators=(",", ":"))
         output[-1]["kickoff_utc"] = kickoff_utc(g)

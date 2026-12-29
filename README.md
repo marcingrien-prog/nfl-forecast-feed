@@ -62,3 +62,12 @@ Trafiony typ to zwycięstwo drużyny z prawdopodobieństwem powyżej 50%. Remis 
 
 Raport rozlicza również składowe Elo i model sytuacyjny, jeśli obie lub jedna były dostępne przy zapisie prognozy. Podsumowanie skuteczności składowych porównuje mecze, w których obie wskazały faworyta, a mecz zakończył się bez remisu. Osobny licznik obejmuje rozbieżne typy obu modeli. Pierwsze 16 rekordów uzupełniono z przypiętej rewizji feedu opublikowanej przed kolejką. Zachowano oryginalną prognozę aplikacji.
 
+
+
+## Rozliczenia i wstępne prognozy
+
+Archiwum wyniku bazowego zapisuje identyczny zestaw składowych niezależnie od kolejności zadań. Przy uzupełnianiu historycznych porównań wymagane są zgodne dane źródłowe, prawdopodobieństwo i udokumentowana wersja sprzed rozpoczęcia kolejki. Pliki w `component_seeds/` zawierają też prognozy punktów do weryfikacji. Historia typów pozostaje bez zmian.
+
+Sezon regularny jest zamykany całymi kolejkami. W play-offach obowiązuje osobne odcięcie dla każdego spotkania z potwierdzoną parą i czasem rozpoczęcia. Raport dodaje `kickoff_utc`, `game_type` i sekcję `phases`. Wpis zarejestrowany dopiero po skorygowanym czasie startu nie wchodzi do statystyk.
+
+Pole `provisional` sygnalizuje brak wcześniejszych wyników lub plików akcji. Harmonogram ponawia kontrolę także w tym samym dniu. Testy offline uruchamia polecenie `python -B -m unittest discover`.

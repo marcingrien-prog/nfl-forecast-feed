@@ -39,6 +39,10 @@ class RolloverTest(unittest.TestCase):
             status["pending_previous_results"] = ["2026_15_NE_KC"]
             self.assertTrue(due())
             status["pending_previous_results"] = []
+            status["pending_play_by_play"] = ["2026_15_NE_KC"]
+            self.assertTrue(due())
+            status["pending_play_by_play"] = []
+            self.assertFalse(due())
             feed["source_retrieved_utc"] = "2026-12-21T23:59:00+00:00"
             self.assertTrue(due())
             feed["games"] = []
