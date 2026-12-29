@@ -4521,6 +4521,94 @@
       },
       "changes": [],
       "scenario_home": 0.7616969538908117
+    },
+    {
+      "stage": "official",
+      "recorded_utc": "2026-12-29T00:15:13.721401+00:00",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "source_sha256": "09f8f78013bf8f792d164a0e452ff658019e7a31a2a9fdc64388ca2690f1e791",
+      "chart_sha256": "42abac9bf4dec70a59c171851b9135c7190e0f13256893889212c14ba00e4528",
+      "prob_home": 0.7616962558178187,
+      "home_points": 26.748859602158934,
+      "away_points": 17.808382848548835,
+      "rosters": {
+        "away": {
+          "at": "2026-12-28T17:01:20+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0036386",
+              "name": "Andrew Thomas"
+            },
+            "LG": {
+              "id": "00-0036246",
+              "name": "Jon Runyan"
+            },
+            "C": {
+              "id": "00-0039019",
+              "name": "John Michael Schmitz Jr."
+            },
+            "RG": {
+              "id": "00-0041505",
+              "name": "Francis Mauigoa"
+            },
+            "RT": {
+              "id": "00-0033290",
+              "name": "Jermaine Eluemunor"
+            },
+            "QB": {
+              "id": "00-0039923",
+              "name": "J.J. McCarthy"
+            }
+          }
+        },
+        "home": {
+          "at": "2026-12-28T17:01:20+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0029963",
+              "name": "Chris Hubbard"
+            },
+            "LG": {
+              "id": "00-0039408",
+              "name": "Christian Mahogany"
+            },
+            "C": {
+              "id": "00-0038936",
+              "name": "Juice Scruggs"
+            },
+            "RG": {
+              "id": "00-0040728",
+              "name": "Tate Ratledge"
+            },
+            "RT": {
+              "id": "00-0036905",
+              "name": "Larry Borom"
+            },
+            "QB": {
+              "id": "00-0033106",
+              "name": "Jared Goff"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "official": {
+        "url": "https://www.nfl.com/news/week-16-monday-night-inactives-new-york-giants-at-detroit-lions",
+        "published_utc": "2026-12-28T23:52:53.783000+00:00",
+        "counts": {
+          "NYG": 7,
+          "DET": 6
+        },
+        "sha256": "193b360203065de6accb0f6b8b65c2e163e066c4f304edb3a43ad6a8373c486d"
+      },
+      "inactive_roles": [
+        {
+          "side": "away",
+          "role": "LG",
+          "name": "Jon Runyan"
+        }
+      ],
+      "scenario_home": 0.7616962558178187
     }
   ]
 }

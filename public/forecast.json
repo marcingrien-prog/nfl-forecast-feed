@@ -2,8 +2,8 @@
   "schema_version": 2,
   "season": 2026,
   "week": 16,
-  "source_sha256": "fbc69eb6e44e3c7290210656241f1d7422ddf532d561196e51db54b8f96cf9d8",
-  "source_retrieved_utc": "2026-12-28T14:37:20.906224+00:00",
+  "source_sha256": "09f8f78013bf8f792d164a0e452ff658019e7a31a2a9fdc64388ca2690f1e791",
+  "source_retrieved_utc": "2026-12-29T00:14:44.824960+00:00",
   "games": [
     {
       "game_id": "2026_16_NYG_DET",
@@ -12,17 +12,17 @@
       "gameday": "2026-12-28",
       "home_team": "DET",
       "away_team": "NYG",
-      "prob_home": 0.7616969538908117,
-      "home_points": 26.74885960215895,
-      "away_points": 17.808382848548845,
-      "home_points_80_low": 14.140071606772269,
-      "home_points_80_high": 39.357647597545636,
-      "away_points_80_low": 5.500657315350791,
-      "away_points_80_high": 30.116108381746898,
+      "prob_home": 0.7616962558178187,
+      "home_points": 26.748859602158934,
+      "away_points": 17.808382848548835,
+      "home_points_80_low": 14.140071606772251,
+      "home_points_80_high": 39.357647597545615,
+      "away_points_80_low": 5.5006573153507805,
+      "away_points_80_high": 30.11610838174689,
       "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "prob_home_elo": 0.7532462513053442,
-      "prob_home_situational": 0.7773318983678149,
-      "blend_weight_situational": 0.3508605172013457,
+      "prob_home_situational": 0.7773319098585775,
+      "blend_weight_situational": 0.35083136688160954,
       "preweek_context": {
         "cutoff": "before_2026_week_16",
         "home": {
@@ -140,19 +140,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje DET, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 194 pkt Elo. To daje DET 75,3% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DET o 1,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
-        "profile_delta_home_pp": 1.5364526959463654,
+        "profile_delta_home_pp": 1.536325466353758,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NYG zdoła ograniczyć długie trzecie próby. Przed kolejką NYG notowało 44,8% udanych zagrań na pierwszej i drugiej próbie, a obrona DET pozwalała rywalom na 49,2% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
           "00-0033106": 0.0,
-          "00-0033949": -0.5536547105177881
+          "00-0033949": -0.5536620329846101
         },
         "away": {
-          "00-0031503": -0.1248968880124285,
+          "00-0031503": -0.12489853986023415,
           "00-0039923": 0.0,
-          "00-0040691": 0.044748360143504085
+          "00-0040691": 0.04474895197154467
         }
       },
       "intel_history": [
@@ -165,6 +165,36 @@
           "away_points": 17.808382848548845,
           "changes": [],
           "scenario_home": 0.7616969538908117,
+          "qb": {
+            "away": "J.J. McCarthy",
+            "home": "Jared Goff"
+          }
+        },
+        {
+          "stage": "official",
+          "recorded_utc": "2026-12-29T00:15:13.721401+00:00",
+          "kickoff_utc": "2026-12-29T01:15:00+00:00",
+          "prob_home": 0.7616962558178187,
+          "home_points": 26.748859602158934,
+          "away_points": 17.808382848548835,
+          "changes": [],
+          "official": {
+            "url": "https://www.nfl.com/news/week-16-monday-night-inactives-new-york-giants-at-detroit-lions",
+            "published_utc": "2026-12-28T23:52:53.783000+00:00",
+            "counts": {
+              "NYG": 7,
+              "DET": 6
+            },
+            "sha256": "193b360203065de6accb0f6b8b65c2e163e066c4f304edb3a43ad6a8373c486d"
+          },
+          "inactive_roles": [
+            {
+              "side": "away",
+              "role": "LG",
+              "name": "Jon Runyan"
+            }
+          ],
+          "scenario_home": 0.7616962558178187,
           "qb": {
             "away": "J.J. McCarthy",
             "home": "Jared Goff"
