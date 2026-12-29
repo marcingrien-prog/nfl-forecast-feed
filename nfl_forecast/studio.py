@@ -3,7 +3,9 @@ from collections import defaultdict
 import csv
 import io
 import json
-import math
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+from itertools import combinations
 from pathlib import Path
 from statistics import mean
 from urllib.request import urlopen
@@ -125,8 +127,108 @@ def build(rows, with_plays=True):
     return dict(schema=1, past=past, live=live, validation=test, events=replay)
 
 
+# Approximate areas around open-air venues, keyed by venue, never by nominal home team.
+# Only a forecast near kickoff. It must never enter the historical features.
+GROUNDS = {
+    "SEA00":(47.595,-122.332), "CAR00":(35.226,-80.853), "CIN00":(39.095,-84.516),
+    "JAX00":(30.324,-81.638), "PIT00":(40.447,-80.016), "NAS00":(36.166,-86.771),
+    "PHI00":(39.901,-75.168), "NYC01":(40.814,-74.074), "KAN00":(39.049,-94.484),
+    "BUF00":(42.774,-78.79), "BAL00":(39.278,-76.623), "CHI98":(41.862,-87.617),
+    "BOS00":(42.091,-71.264), "TAM00":(27.976,-82.503), "DEN00":(39.744,-105.02),
+    "SFO01":(37.403,-121.97), "GNB00":(44.501,-88.062), "CLE00":(41.506,-81.7),
+    "MIA00":(25.958,-80.239), "WAS00":(38.908,-76.865), "LON02":(51.604,-.067),
+    "LON00":(51.556,-.28), "MEX00":(19.303,-99.151),
+}
+
+
+def at_kickoff(hourly,start,now):
+    if not 0 < (start-now).total_seconds() <= 7*86400:
+        return
+    times=hourly.get("time",[])
+    if not times:
+        return
+    i=min(range(len(times)),key=lambda i:abs(times[i]-start.timestamp()))
+    if abs(times[i]-start.timestamp())>1800:
+        return
+    temp,wind,rain,code=(hourly[key][i] for key in ("temperature_2m","wind_speed_10m",
+                                                   "precipitation_probability","weather_code"))
+    if None in (temp,wind,rain,code) or not (-65<=temp<=60 and 0<=wind<400 and 0<=rain<=100):
+        return
+    return dict(kick=start.isoformat(),at=now.isoformat(),temp=round(temp),wind=round(wind),
+                rain=int(rain),code=int(code))
+
+
+def weather(rows,live):
+    now=datetime.now(timezone.utc)
+    games=[]
+    for r in rows:
+        k=r["game_id"]
+        if k not in live or r["roof"]!="outdoors" or r["stadium_id"] not in GROUNDS or not r["gametime"]:
+            continue
+        start=datetime.fromisoformat(r["gameday"]+"T"+r["gametime"]).replace(
+            tzinfo=ZoneInfo("America/New_York")).astimezone(timezone.utc)
+        if 0<(start-now).total_seconds()<7*86400:
+            games.append((k,start,*GROUNDS[r["stadium_id"]]))
+    if not games:
+        return
+    lat,lon=[",".join(str(g[i]) for g in games) for i in (2,3)]
+    url=("https://api.open-meteo.com/v1/forecast?latitude="+lat+"&longitude="+lon+
+         "&hourly=temperature_2m,wind_speed_10m,precipitation_probability,weather_code"+
+         "&forecast_days=8&timezone=GMT&timeformat=unixtime")
+    with urlopen(url,timeout=20) as res:
+        sites=json.loads(res.read(2_000_000))
+    if isinstance(sites,dict):
+        sites=[sites]
+    for g,site in zip(games,sites):
+        key,kick,x,y=g
+        if abs(x-site["latitude"])>.35 or abs(y-site["longitude"])>.35:
+            continue
+        details=at_kickoff(site["hourly"],kick,now)
+        if details:
+            live[key]["weather"]=details
+
+
+def agreement(rows):
+    names=["v1","v4","v5","v6","v7","v8","v12"]
+    votes=[]
+    for k,r in rows.items():
+        teams=k.split("_")[2:]
+        if k!=r.get("game_id") or not all(r.get(v) in teams for v in names):
+            raise ValueError("Invalid ballot")
+        votes.append([r[v] for v in names])
+    return dict(n=len(votes), unanimous=sum(len(set(s))==1 for s in votes),
+                pairs=[sum(s[i]==s[j] for s in votes) for i,j in combinations(range(7),2)])
+
+
+def ballot_summary(obj):
+    # Publish only aggregate pair agreement for completed weeks, without individual votes.
+    previous=Path("public/studio.json")
+    out=json.loads(previous.read_text()).get("agreement",{}) if previous.exists() else {}
+    finished={r[0] for r in obj["past"]}
+    cutoff=min((k[:7] for k in obj["live"]),default="9999_99")
+    for week in sorted({k[:7] for k in finished if "2026_15"<=k[:7]<cutoff}):
+        if week in out:
+            continue
+        url="https://raw.githubusercontent.com/marcingrien-prog/nfl-forecast-app/main/seven/ballots/"+week+".json"
+        try:
+            with urlopen(url,timeout=10) as res:
+                batch=json.loads(res.read(100000))
+            if batch and all(k in finished and k[:7]==week for k in batch):
+                out[week]=agreement(batch)
+        except (OSError,ValueError):
+            print("No validated ballots",week)
+    obj["agreement"]=out
+
+
 if __name__=="__main__":
-    obj=build(list(csv.DictReader(io.StringIO(get("schedules/games.csv").decode("utf-8-sig")))))
+    rows=list(csv.DictReader(io.StringIO(get("schedules/games.csv").decode("utf-8-sig"))))
+    obj=build(rows)
+    ballot_summary(obj)
+    try:
+        weather(rows,obj["live"])
+    except (OSError,ValueError,TypeError,KeyError,IndexError) as err:
+        print("Weather unavailable",str(err)[:110])
+    print("venues / vote weeks",sum("weather" in v for v in obj["live"].values()),len(obj["agreement"]))
     if len(obj["past"])<3000:
         raise ValueError("Incomplete schedule")
     print("history / profiles / replays",*[len(obj[k]) for k in ("past","live","events")],obj["validation"])
