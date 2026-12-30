@@ -720,24 +720,52 @@
       "model": "scenario_home",
       "status": "hit",
       "brier": 0.08051962407421331
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.05678834178491792
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.05678834178491792
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "stage": "official",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.056788674491246485
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "stage": "official",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.056788674491246485
     }
   ],
   "summary": [
     {
       "stage": "opening",
       "model": "prob_home",
-      "n": 31,
-      "hits": 18,
-      "decided": 30,
-      "brier": 0.2220966731467558
+      "n": 32,
+      "hits": 19,
+      "decided": 31,
+      "brier": 0.21693078779169836
     },
     {
       "stage": "opening",
       "model": "scenario_home",
-      "n": 15,
-      "hits": 10,
-      "decided": 15,
-      "brier": 0.22514504048802905
+      "n": 16,
+      "hits": 11,
+      "decided": 16,
+      "brier": 0.21462274681908464
     },
     {
       "stage": "day",
@@ -758,18 +786,18 @@
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 12,
-      "hits": 5,
-      "decided": 11,
-      "brier": 0.25611870323599756
+      "n": 13,
+      "hits": 6,
+      "decided": 12,
+      "brier": 0.24078562410178592
     },
     {
       "stage": "official",
       "model": "scenario_home",
-      "n": 3,
-      "hits": 2,
-      "decided": 3,
-      "brier": 0.21989628220519242
+      "n": 4,
+      "hits": 3,
+      "decided": 4,
+      "brier": 0.17911938027670593
     }
   ],
   "paired": [
@@ -792,18 +820,18 @@
     {
       "stage": "official",
       "model": "prob_home",
-      "n": 12,
-      "initial_hits": 5,
-      "later_hits": 5,
-      "delta_brier": -0.00026256189255774676
+      "n": 13,
+      "initial_hits": 6,
+      "later_hits": 6,
+      "delta_brier": -0.0002423392311049536
     },
     {
       "stage": "official",
       "model": "scenario_home",
-      "n": 3,
-      "initial_hits": 2,
-      "later_hits": 2,
-      "delta_brier": 0.005431095631897143
+      "n": 4,
+      "initial_hits": 3,
+      "later_hits": 3,
+      "delta_brier": 0.004073404900504998
     }
   ]
 }
