@@ -2,8 +2,8 @@
   "schema_version": 2,
   "season": 2026,
   "week": 17,
-  "source_sha256": "8c9c5667a77006c0faf68dda823a372f85e862cd0a12842a2cefa46e6df13653",
-  "source_retrieved_utc": "2026-12-30T12:58:44.785884+00:00",
+  "source_sha256": "6dd96b76fb3d7116450fc5971609576e78521aecdf966db26af7228857304a14",
+  "source_retrieved_utc": "2026-12-31T13:18:20.810852+00:00",
   "games": [
     {
       "game_id": "2026_17_BAL_CIN",
@@ -12,17 +12,17 @@
       "gameday": "2026-12-31",
       "home_team": "CIN",
       "away_team": "BAL",
-      "prob_home": 0.7348382101132915,
-      "home_points": 27.98281616531165,
-      "away_points": 19.569975194500298,
-      "home_points_80_low": 15.374028169924967,
-      "home_points_80_high": 40.59160416069833,
-      "away_points_80_low": 7.262249661302244,
-      "away_points_80_high": 31.877700727698354,
+      "prob_home": 0.7348385496376357,
+      "home_points": 27.982816165311686,
+      "away_points": 19.569975194500305,
+      "home_points_80_low": 15.374028169925003,
+      "home_points_80_high": 40.59160416069837,
+      "away_points_80_low": 7.262249661302251,
+      "away_points_80_high": 31.87770072769836,
       "kickoff_utc": "2027-01-01T01:15:00+00:00",
       "prob_home_elo": 0.7307492971301068,
-      "prob_home_situational": 0.7424042213164171,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.7424042206881832,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -140,21 +140,21 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje CIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 173 pkt Elo. To daje CIN 73,1% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę CIN o 1,1 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
-        "profile_delta_home_pp": 1.062830405560275,
+        "profile_delta_home_pp": 1.062918634293957,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak BAL zdoła ograniczyć długie trzecie próby. Przed kolejką BAL notowało 50,9% udanych zagrań na pierwszej i drugiej próbie, a obrona CIN pozwalała rywalom na 49,4% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0026158": -0.3961947632725165,
+          "00-0026158": -0.39609095807690137,
           "00-0036442": 0.0
         },
         "away": {
-          "00-0033119": 0.0028331591508759858,
-          "00-0034796": 0.16465467815612567,
-          "00-0035993": -0.014165795754379883,
-          "00-0037327": -0.2080685282522568,
-          "00-0040981": -0.1755788838273149
+          "00-0033119": 0.002833121680880487,
+          "00-0034796": 0.16465250051282332,
+          "00-0035993": -0.014165608404402388,
+          "00-0037327": -0.20806577643832688,
+          "00-0040981": -0.17557656170574096
         }
       },
       "intel_history": [
@@ -181,17 +181,17 @@
       "gameday": "2027-01-03",
       "home_team": "ATL",
       "away_team": "NO",
-      "prob_home": 0.48907356418243464,
-      "home_points": 20.688902949262822,
-      "away_points": 21.909726866289645,
-      "home_points_80_low": 8.080114953876139,
-      "home_points_80_high": 33.2976909446495,
-      "away_points_80_low": 9.602001333091591,
-      "away_points_80_high": 34.2174523994877,
+      "prob_home": 0.48907318544512085,
+      "home_points": 20.688902949262904,
+      "away_points": 21.909726866289727,
+      "home_points_80_low": 8.08011495387622,
+      "home_points_80_high": 33.29769094464959,
+      "away_points_80_low": 9.602001333091673,
+      "away_points_80_high": 34.21745239948778,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.4937579857916446,
-      "prob_home_situational": 0.4804056403304967,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.48040567022222036,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -309,21 +309,21 @@
       },
       "analysis": {
         "model_reason": "Elo ocenia siłę obu drużyn podobnie po uwzględnieniu stadionu. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę NO o 0,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.46115394343748783,
+        "profile_delta_home_pp": -0.4611916940442566,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak ATL zdoła ograniczyć długie trzecie próby. Przed kolejką ATL notowało 48,0% udanych zagrań na pierwszej i drugiej próbie, a obrona NO pozwalała rywalom na 51,1% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0027973": -0.005229935055611148,
-          "00-0035710": -0.14756969410440285,
-          "00-0039917": 0.05267652140520842,
-          "00-0041194": -0.028641767478798163
+          "00-0027973": -0.005232886304988572,
+          "00-0035710": -0.14757076283682766,
+          "00-0039917": 0.052678845148934915,
+          "00-0041194": -0.028644409094579715
         },
         "away": {
-          "00-0037013": -0.2970431266044981,
-          "00-0039376": -0.043594685822575654,
-          "00-0040743": 0.08718937164515131
+          "00-0037013": -0.29703179622922754,
+          "00-0039376": -0.043597810173425365,
+          "00-0040743": 0.08719562034685073
         }
       },
       "intel_history": [
@@ -350,17 +350,17 @@
       "gameday": "2027-01-03",
       "home_team": "CAR",
       "away_team": "SEA",
-      "prob_home": 0.41756190570816104,
-      "home_points": 21.4552294507824,
-      "away_points": 24.79234270762745,
-      "home_points_80_low": 8.846441455395718,
-      "home_points_80_high": 34.06401744616908,
-      "away_points_80_low": 12.484617174429397,
-      "away_points_80_high": 37.10006824082551,
+      "prob_home": 0.4175612037556534,
+      "home_points": 21.45522945078238,
+      "away_points": 24.79234270762735,
+      "home_points_80_low": 8.846441455395697,
+      "home_points_80_high": 34.06401744616906,
+      "away_points_80_low": 12.484617174429294,
+      "away_points_80_high": 37.1000682408254,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.42603541101192444,
-      "prob_home_situational": 0.40188276645485194,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.40188277245382753,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -478,20 +478,20 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje SEA, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 52 pkt Elo. To daje SEA 57,4% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę SEA o 1,1 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -1.0510400435756941,
+        "profile_delta_home_pp": -1.051127744314137,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak CAR zdoła ograniczyć długie trzecie próby. Przed kolejką CAR notowało 49,0% udanych zagrań na pierwszej i drugiej próbie, a obrona SEA pozwalała rywalom na 45,3% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0038102": -0.3349825038159885,
+          "00-0038102": -0.33497807349907305,
           "00-0039150": 0.0
         },
         "away": {
-          "00-0033319": 0.056247873173665836,
-          "00-0034869": 7.71037786687595e-18,
-          "00-0035704": -0.052471472551408764,
-          "00-0040673": -0.06030834917502837
+          "00-0033319": 0.0562468417151273,
+          "00-0034869": 0.0,
+          "00-0035704": -0.05247106614035434,
+          "00-0040673": -0.060307839117226245
         }
       },
       "intel_history": [
@@ -518,17 +518,17 @@
       "gameday": "2027-01-03",
       "home_team": "CLE",
       "away_team": "IND",
-      "prob_home": 0.6861091273250615,
-      "home_points": 23.770486452761507,
-      "away_points": 19.277321636887535,
-      "home_points_80_low": 11.161698457374824,
-      "home_points_80_high": 36.37927444814819,
-      "away_points_80_low": 6.969596103689481,
-      "away_points_80_high": 31.585047170085588,
+      "prob_home": 0.6861080510803489,
+      "home_points": 23.770486452761553,
+      "away_points": 19.277321636887553,
+      "home_points_80_low": 11.16169845737487,
+      "home_points_80_high": 36.37927444814824,
+      "away_points_80_low": 6.969596103689499,
+      "away_points_80_high": 31.58504717008561,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.6990707882436212,
-      "prob_home_situational": 0.6621252293736422,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.6621252314546437,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -646,20 +646,20 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje CLE, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 146 pkt Elo. To daje CLE 69,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę IND o 0,7 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.7056232325809721,
+        "profile_delta_home_pp": -0.7056819058043318,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak IND zdoła ograniczyć długie trzecie próby. Przed kolejką IND notowało 48,8% udanych zagrań na pierwszej i drugiej próbie, a obrona CLE pozwalała rywalom na 46,4% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0033537": 0.07576579924825196,
-          "00-0040668": -0.03788289962412596,
-          "00-0040704": -0.05883168398861558
+          "00-0033537": 0.07576482122965442,
+          "00-0040668": -0.03788241061482721,
+          "00-0040704": -0.0588309179208058
         },
         "away": {
-          "00-0036679": 0.13423606241160804,
-          "00-0039164": 0.014098769298041904,
-          "00-0040206": 0.07103077965860786
+          "00-0036679": 0.13423428707023594,
+          "00-0039164": 0.014098582834523971,
+          "00-0040206": 0.07102984023979926
         }
       },
       "intel_history": [
@@ -686,17 +686,17 @@
       "gameday": "2027-01-03",
       "home_team": "DAL",
       "away_team": "NYG",
-      "prob_home": 0.49057016077116666,
-      "home_points": 22.953710541252864,
-      "away_points": 22.66108217870106,
-      "home_points_80_low": 10.344922545866181,
-      "home_points_80_high": 35.562498536639545,
-      "away_points_80_low": 10.353356645503007,
-      "away_points_80_high": 34.96880771189912,
+      "prob_home": 0.49057057691984246,
+      "home_points": 22.95371054125287,
+      "away_points": 22.661082178701054,
+      "home_points_80_low": 10.344922545866188,
+      "home_points_80_high": 35.56249853663955,
+      "away_points_80_low": 10.353356645503,
+      "away_points_80_high": 34.96880771189911,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.48563093155823817,
-      "prob_home_situational": 0.49970957354749695,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.49970958994079306,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -814,19 +814,19 @@
       },
       "analysis": {
         "model_reason": "Elo ocenia siłę obu drużyn podobnie po uwzględnieniu stadionu. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DAL o 0,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
-        "profile_delta_home_pp": 0.47559936351706056,
+        "profile_delta_home_pp": 0.4756389606983209,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DAL zdoła ograniczyć długie trzecie próby. Przed kolejką DAL notowało 52,7% udanych zagrań na pierwszej i drugiej próbie, a obrona NYG pozwalała rywalom na 47,9% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0033077": 0.0,
-          "00-0037077": -0.4410137513621282
+          "00-0033077": -3.084110357255886e-17,
+          "00-0037077": -0.44101114610924974
         },
         "away": {
-          "00-0031503": -0.1264896290196325,
+          "00-0031503": -0.1264922407333404,
           "00-0039923": 0.0,
-          "00-0040691": 0.031236234354787208
+          "00-0040691": 0.031232882837582278
         }
       },
       "intel_history": [
@@ -853,17 +853,17 @@
       "gameday": "2027-01-02",
       "home_team": "JAX",
       "away_team": "WAS",
-      "prob_home": 0.7827223471281647,
-      "home_points": 27.318521592995637,
-      "away_points": 17.47553125965183,
-      "home_points_80_low": 14.709733597608954,
-      "home_points_80_high": 39.92730958838232,
-      "away_points_80_low": 5.167805726453777,
-      "away_points_80_high": 29.783256792849883,
+      "prob_home": 0.7827225648959688,
+      "home_points": 27.318521592995587,
+      "away_points": 17.475531259651866,
+      "home_points_80_low": 14.709733597608905,
+      "home_points_80_high": 39.92730958838227,
+      "away_points_80_low": 5.167805726453812,
+      "away_points_80_high": 29.78325679284992,
       "kickoff_utc": "2027-01-02T21:30:00+00:00",
       "prob_home_elo": 0.7800729234301431,
-      "prob_home_situational": 0.7876247672734434,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.7876247605161755,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -981,19 +981,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje JAX, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 220 pkt Elo. To daje JAX 78,0% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę JAX o 1,0 pkt proc. Największy wkład w tym kierunku ma grupa cech „udział podań”.",
-        "profile_delta_home_pp": 0.9910119100509618,
+        "profile_delta_home_pp": 0.9910940412936029,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak WAS zdoła ograniczyć długie trzecie próby. Przed kolejką WAS notowało 50,2% udanych zagrań na pierwszej i drugiej próbie, a obrona JAX pozwalała rywalom na 46,0% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
           "00-0036971": 0.0,
-          "00-0040234": -0.3342376848132632
+          "00-0040234": -0.33423357376809376
         },
         "away": {
-          "00-0032268": 0.1644230716792761,
+          "00-0032268": 0.1644202469819941,
           "00-0039910": 0.0,
-          "00-0041117": -0.030060290852066195
+          "00-0041117": -0.030060543406263206
         }
       },
       "intel_history": [
@@ -1020,17 +1020,17 @@
       "gameday": "2027-01-02",
       "home_team": "LAC",
       "away_team": "KC",
-      "prob_home": 0.24720921506665472,
-      "home_points": 17.725147135475478,
-      "away_points": 26.988388796435032,
-      "home_points_80_low": 5.116359140088795,
-      "home_points_80_high": 30.33393513086216,
-      "away_points_80_low": 14.680663263236978,
-      "away_points_80_high": 39.296114329633085,
+      "prob_home": 0.24720694076620173,
+      "home_points": 17.72514713547546,
+      "away_points": 26.98838879643504,
+      "home_points_80_low": 5.116359140088777,
+      "home_points_80_high": 30.333935130862145,
+      "away_points_80_low": 14.680663263236985,
+      "away_points_80_high": 39.29611432963309,
       "kickoff_utc": "2027-01-03T01:00:00+00:00",
       "prob_home_elo": 0.2746869000042732,
-      "prob_home_situational": 0.19636526878339372,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.19636529386498294,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1148,20 +1148,20 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje KC, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 169 pkt Elo. To daje KC 72,5% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę KC o 3,3 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -3.3470361713110797,
+        "profile_delta_home_pp": -3.347314106589635,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak LAC zdoła ograniczyć długie trzecie próby. Przed kolejką LAC notowało 42,3% udanych zagrań na pierwszej i drugiej próbie, a obrona KC pozwalała rywalom na 46,0% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0035100": 0.06183561005098096,
-          "00-0036355": 9.96852185525877e-05,
-          "00-0037012": -0.13561674752438505,
-          "00-0040464": -0.0004984260927629384
+          "00-0035100": 0.06183479224304752,
+          "00-0036355": 9.968390016400041e-05,
+          "00-0037012": -0.135614953922738,
+          "00-0040464": -0.0004984195008200021
         },
         "away": {
           "00-0033873": 0.0,
-          "00-0036945": -0.2358045383322907
+          "00-0036945": -0.23580141969527832
         }
       },
       "intel_history": [
@@ -1188,17 +1188,17 @@
       "gameday": "2027-01-03",
       "home_team": "MIA",
       "away_team": "BUF",
-      "prob_home": 0.09436847724301325,
-      "home_points": 12.049971859886577,
-      "away_points": 30.69887461040402,
+      "prob_home": 0.09436782997211392,
+      "home_points": 12.049971859886494,
+      "away_points": 30.69887461040401,
       "home_points_80_low": 0.0,
-      "home_points_80_high": 24.65875985527326,
-      "away_points_80_low": 18.391149077205966,
-      "away_points_80_high": 43.00660014360207,
+      "home_points_80_high": 24.658759855273175,
+      "away_points_80_low": 18.39114907720596,
+      "away_points_80_high": 43.006600143602064,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.10220796638088264,
-      "prob_home_situational": 0.07986250392251905,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.07986251562653182,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1316,19 +1316,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje BUF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 377 pkt Elo. To daje BUF 89,8% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę BUF o 1,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -1.451494270747159,
+        "profile_delta_home_pp": -1.451615036530953,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak MIA zdoła ograniczyć długie trzecie próby. Przed kolejką MIA notowało 39,5% udanych zagrań na pierwszej i drugiej próbie, a obrona BUF pozwalała rywalom na 50,0% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0038128": 0.21840179454160086,
-          "00-0040014": -3.08415114675038e-17,
-          "00-0040398": -0.10760349673068476
+          "00-0038128": 0.21838776567453755,
+          "00-0040014": 3.084110357255886e-17,
+          "00-0040398": -0.1076126923539232
         },
         "away": {
-          "00-0034577": -0.35820389383464857,
-          "00-0034857": 3.08415114675038e-17
+          "00-0034577": -0.35818509651981384,
+          "00-0034857": 0.0
         }
       },
       "intel_history": [
@@ -1355,17 +1355,17 @@
       "gameday": "2027-01-03",
       "home_team": "NE",
       "away_team": "DEN",
-      "prob_home": 0.4396123766142025,
-      "home_points": 21.349669377916165,
-      "away_points": 23.416145298555467,
-      "home_points_80_low": 8.740881382529482,
-      "home_points_80_high": 33.95845737330285,
-      "away_points_80_low": 11.108419765357413,
-      "away_points_80_high": 35.72387083175352,
+      "prob_home": 0.4396117237545216,
+      "home_points": 21.34966937791616,
+      "away_points": 23.416145298555506,
+      "home_points_80_low": 8.740881382529478,
+      "home_points_80_high": 33.95845737330284,
+      "away_points_80_low": 11.108419765357452,
+      "away_points_80_high": 35.72387083175356,
       "kickoff_utc": "2027-01-04T01:20:00+00:00",
       "prob_home_elo": 0.447580240431425,
-      "prob_home_situational": 0.4248688623467189,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.42486888852308075,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1483,19 +1483,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje DEN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 37 pkt Elo. To daje DEN 55,2% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DEN o 0,9 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.9342403087194349,
+        "profile_delta_home_pp": -0.9343175673310744,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NE zdoła ograniczyć długie trzecie próby. Przed kolejką NE notowało 47,0% udanych zagrań na pierwszej i drugiej próbie, a obrona DEN pozwalała rywalom na 44,1% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0038476": -0.14229819204304694,
-          "00-0039851": 0.2845963840860939,
-          "00-0041123": -0.018803574641657668
+          "00-0038476": -0.1422963100758395,
+          "00-0039851": 0.284592620151679,
+          "00-0041123": -0.018803325954655045
         },
         "away": {
-          "00-0035264": -0.1514567382975352,
-          "00-0036879": -0.307142844661064,
+          "00-0035264": -0.15145408257646464,
+          "00-0036879": -0.30713812991069295,
           "00-0039732": 0.0
         }
       },
@@ -1523,17 +1523,17 @@
       "gameday": "2027-01-03",
       "home_team": "NYJ",
       "away_team": "MIN",
-      "prob_home": 0.40958037844559403,
-      "home_points": 21.419756699012623,
-      "away_points": 23.232650653111733,
-      "home_points_80_low": 8.81096870362594,
-      "home_points_80_high": 34.02854469439931,
-      "away_points_80_low": 10.924925119913679,
-      "away_points_80_high": 35.540376186309786,
+      "prob_home": 0.4095805027654653,
+      "home_points": 21.419756699012662,
+      "away_points": 23.232650653111712,
+      "home_points_80_low": 8.81096870362598,
+      "home_points_80_high": 34.02854469439934,
+      "away_points_80_low": 10.924925119913658,
+      "away_points_80_high": 35.540376186309764,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.40816900484833735,
-      "prob_home_situational": 0.4121919450141549,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.41219196510726536,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1651,20 +1651,20 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje MIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 65 pkt Elo. To daje MIN 59,2% w samym Elo. Profile zagrywek mają niewielki łączny wpływ przy tym samym Elo.",
-        "profile_delta_home_pp": -0.11639772288011949,
+        "profile_delta_home_pp": -0.11640729310712168,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak NYJ zdoła ograniczyć długie trzecie próby. Przed kolejką NYJ notowało 54,3% udanych zagrań na pierwszej i drugiej próbie, a obrona MIN pozwalała rywalom na 45,7% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
           "00-0030565": 0.0,
-          "00-0041056": 0.013492239227819355
+          "00-0041056": 0.013468443217432142
         },
         "away": {
           "00-0029604": 0.0,
-          "00-0032950": -0.16593853360225091,
-          "00-0035228": -0.0773216272915525,
-          "00-0040494": -0.4795953531851302
+          "00-0032950": -0.16593587108039368,
+          "00-0035228": -0.0773258934082687,
+          "00-0040494": -0.47958906679780144
         }
       },
       "intel_history": [
@@ -1691,17 +1691,17 @@
       "gameday": "2027-01-03",
       "home_team": "TB",
       "away_team": "LA",
-      "prob_home": 0.3875212685332421,
-      "home_points": 19.665838094081224,
-      "away_points": 24.313418329091157,
-      "home_points_80_low": 7.057050098694541,
-      "home_points_80_high": 32.27462608946791,
-      "away_points_80_low": 12.005692795893102,
-      "away_points_80_high": 36.62114386228921,
+      "prob_home": 0.38752016730934924,
+      "home_points": 19.66583809408129,
+      "away_points": 24.313418329091178,
+      "home_points_80_low": 7.057050098694608,
+      "home_points_80_high": 32.27462608946797,
+      "away_points_80_low": 12.005692795893124,
+      "away_points_80_high": 36.62114386228923,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.40080378692466506,
-      "prob_home_situational": 0.36294366481105356,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.3629436716820804,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1819,19 +1819,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje LA, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 70 pkt Elo. To daje LA 59,9% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę LA o 1,6 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -1.6076308017990242,
+        "profile_delta_home_pp": -1.6077647503068733,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak TB zdoła ograniczyć długie trzecie próby. Przed kolejką TB notowało 49,7% udanych zagrań na pierwszej i drugiej próbie, a obrona LA pozwalała rywalom na 50,6% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
           "00-0034855": 0.0,
-          "00-0035282": -0.0783222756700721,
-          "00-0041251": -0.11892533019807086
+          "00-0035282": -0.0783185738916554,
+          "00-0041251": -0.11892109142325213
         },
         "away": {
           "00-0026498": 0.0,
-          "00-0039107": -0.11650542116075971
+          "00-0039107": -0.11650388031629104
         }
       },
       "intel_history": [
@@ -1858,17 +1858,17 @@
       "gameday": "2027-01-03",
       "home_team": "TEN",
       "away_team": "PIT",
-      "prob_home": 0.30114163801900595,
-      "home_points": 18.034192158111807,
-      "away_points": 24.166853488257996,
-      "home_points_80_low": 5.425404162725124,
-      "home_points_80_high": 30.642980153498492,
-      "away_points_80_low": 11.859127955059941,
-      "away_points_80_high": 36.47457902145605,
+      "prob_home": 0.3011418159554295,
+      "home_points": 18.03419215811182,
+      "away_points": 24.16685348825801,
+      "home_points_80_low": 5.425404162725139,
+      "home_points_80_high": 30.642980153498506,
+      "away_points_80_low": 11.859127955059956,
+      "away_points_80_high": 36.474579021456066,
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "prob_home_elo": 0.2990694391305185,
-      "prob_home_situational": 0.30497597738251786,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.3049759937962911,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -1986,20 +1986,20 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje PIT, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 148 pkt Elo. To daje PIT 70,1% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę PIT o 0,3 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -0.34077999158693234,
+        "profile_delta_home_pp": -0.3408084332138651,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak TEN zdoła ograniczyć długie trzecie próby. Przed kolejką TEN notowało 47,8% udanych zagrań na pierwszej i drugiej próbie, a obrona PIT pozwalała rywalom na 47,4% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0033869": 0.24244043061872872,
+          "00-0033869": 0.2424446432319797,
           "00-0040676": 0.0
         },
         "away": {
-          "00-0033662": -0.1778126697135184,
-          "00-0034771": 0.04295812822337396,
-          "00-0040203": -0.19186242516737875,
-          "00-0041565": 0.06354176203127142
+          "00-0033662": -0.17780993790173363,
+          "00-0034771": 0.04295754604161113,
+          "00-0040203": -0.19185990172583905,
+          "00-0041565": 0.06354090762030258
         }
       },
       "intel_history": [
@@ -2026,17 +2026,17 @@
       "gameday": "2027-01-03",
       "home_team": "ARI",
       "away_team": "LV",
-      "prob_home": 0.4423346379491937,
-      "home_points": 22.559422483113035,
-      "away_points": 23.740864358261632,
-      "home_points_80_low": 9.950634487726353,
-      "home_points_80_high": 35.16821047849972,
-      "away_points_80_low": 11.433138825063578,
-      "away_points_80_high": 36.048589891459685,
+      "prob_home": 0.4423347144294639,
+      "home_points": 22.559422483113053,
+      "away_points": 23.740864358261714,
+      "home_points_80_low": 9.95063448772637,
+      "home_points_80_high": 35.16821047849974,
+      "away_points_80_low": 11.43313882506366,
+      "away_points_80_high": 36.04858989145977,
       "kickoff_utc": "2027-01-03T21:05:00+00:00",
       "prob_home_elo": 0.44163452465321407,
-      "prob_home_situational": 0.4436301081787198,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.4436301603600612,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -2154,19 +2154,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje LV, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 41 pkt Elo. To daje LV 55,8% w samym Elo. Profile zagrywek mają niewielki łączny wpływ przy tym samym Elo.",
-        "profile_delta_home_pp": -0.08584017984456434,
+        "profile_delta_home_pp": -0.08584604141294556,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak ARI zdoła ograniczyć długie trzecie próby. Przed kolejką ARI notowało 51,7% udanych zagrań na pierwszej i drugiej próbie, a obrona LV pozwalała rywalom na 53,8% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0026300": 0.02199184992823316,
-          "00-0035289": -0.004398436932200612,
-          "00-0039577": -0.013195087641421908,
-          "00-0041561": -0.1950856501987982
+          "00-0026300": 0.021991559074640434,
+          "00-0035289": -0.00439837876059667,
+          "00-0039577": -0.013194913129561394,
+          "00-0041561": -0.19508307009014716
         },
         "away": {
-          "00-0038579": 0.05214568687367493,
+          "00-0038579": 0.05214608346483337,
           "00-0041562": 0.0
         }
       },
@@ -2194,17 +2194,17 @@
       "gameday": "2027-01-03",
       "home_team": "CHI",
       "away_team": "DET",
-      "prob_home": 0.5693256776670045,
-      "home_points": 24.27508358648319,
-      "away_points": 22.082447509900398,
-      "home_points_80_low": 11.666295591096508,
-      "home_points_80_high": 36.883871581869876,
-      "away_points_80_low": 9.774721976702343,
-      "away_points_80_high": 34.39017304309845,
+      "prob_home": 0.5693241734924864,
+      "home_points": 24.27508358648321,
+      "away_points": 22.08244750990039,
+      "home_points_80_low": 11.666295591096526,
+      "home_points_80_high": 36.88387158186989,
+      "away_points_80_low": 9.774721976702336,
+      "away_points_80_high": 34.39017304309844,
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
       "prob_home_elo": 0.5874559718452249,
-      "prob_home_situational": 0.5357778840522978,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.5357778904886575,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -2322,19 +2322,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje CHI, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 61 pkt Elo. To daje CHI 58,7% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę DET o 1,5 pkt proc. Największy wkład w tym kierunku ma grupa cech „skuteczność zagrywek”.",
-        "profile_delta_home_pp": -1.5160147533754984,
+        "profile_delta_home_pp": -1.5161408145580033,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak DET zdoła ograniczyć długie trzecie próby. Przed kolejką DET notowało 54,6% udanych zagrań na pierwszej i drugiej próbie, a obrona CHI pozwalała rywalom na 47,4% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0028986": -0.40952700958680605,
-          "00-0038416": -0.3095662358063969,
+          "00-0028986": -0.4095255342501471,
+          "00-0038416": -0.30956928842879683,
           "00-0039918": 0.0
         },
         "away": {
           "00-0033106": 0.0,
-          "00-0033949": -0.577228695056504
+          "00-0033949": -0.5772055911495921
         }
       },
       "intel_history": [
@@ -2361,17 +2361,17 @@
       "gameday": "2027-01-03",
       "home_team": "SF",
       "away_team": "PHI",
-      "prob_home": 0.905223362013934,
-      "home_points": 32.05128952822288,
-      "away_points": 13.83050317489035,
-      "home_points_80_low": 19.442501532836197,
-      "home_points_80_high": 44.660077523609566,
-      "away_points_80_low": 1.5227776416922953,
-      "away_points_80_high": 26.138228708088405,
+      "prob_home": 0.9052238048809431,
+      "home_points": 32.05128952822291,
+      "away_points": 13.830503174890378,
+      "home_points_80_low": 19.442501532836225,
+      "home_points_80_high": 44.660077523609594,
+      "away_points_80_low": 1.5227776416923238,
+      "away_points_80_high": 26.138228708088434,
       "kickoff_utc": "2027-01-03T21:25:00+00:00",
       "prob_home_elo": 0.8998340525283371,
-      "prob_home_situational": 0.91519559084659,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.9151955768047005,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -2489,19 +2489,19 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje SF, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 381 pkt Elo. To daje SF 90,0% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę SF o 1,2 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
-        "profile_delta_home_pp": 1.225004323020557,
+        "profile_delta_home_pp": 1.22510578713565,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak PHI zdoła ograniczyć długie trzecie próby. Przed kolejką PHI notowało 43,4% udanych zagrań na pierwszej i drugiej próbie, a obrona SF pozwalała rywalom na 47,9% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0036972": -0.16552950883364012,
-          "00-0037834": 0.03310590176672802
+          "00-0036972": -0.16552731962024947,
+          "00-0037834": 0.033105463924049894
         },
         "away": {
-          "00-0036389": 0.13602825855771397,
-          "00-0038400": -0.06180628164081334,
-          "00-0039398": 7.71037786687595e-18
+          "00-0036389": 0.13602645951362063,
+          "00-0038400": -0.06180546422076332,
+          "00-0039398": 0.0
         }
       },
       "intel_history": [
@@ -2528,17 +2528,17 @@
       "gameday": "2027-01-04",
       "home_team": "GB",
       "away_team": "HOU",
-      "prob_home": 0.6054470285151641,
-      "home_points": 24.202738527235667,
-      "away_points": 20.65542445297206,
-      "home_points_80_low": 11.593950531848984,
-      "home_points_80_high": 36.81152652262235,
-      "away_points_80_low": 8.347698919774006,
-      "away_points_80_high": 32.963149986170116,
+      "prob_home": 0.6054466285486745,
+      "home_points": 24.202738527235685,
+      "away_points": 20.65542445297204,
+      "home_points_80_low": 11.593950531849002,
+      "home_points_80_high": 36.811526522622366,
+      "away_points_80_low": 8.347698919773984,
+      "away_points_80_high": 32.963149986170095,
       "kickoff_utc": "2027-01-05T01:15:00+00:00",
       "prob_home_elo": 0.6103356417144529,
-      "prob_home_situational": 0.5964012742069474,
-      "blend_weight_situational": 0.35083136688160954,
+      "prob_home_situational": 0.5964012919484096,
+      "blend_weight_situational": 0.3508605172013457,
       "preweek_context": {
         "cutoff": "before_2026_week_17",
         "home": {
@@ -2656,18 +2656,18 @@
       },
       "analysis": {
         "model_reason": "Elo wskazuje GB, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 78 pkt Elo. To daje GB 61,0% w samym Elo. Profile zagrywek mają niewielki łączny wpływ przy tym samym Elo.",
-        "profile_delta_home_pp": -0.1251548560610849,
+        "profile_delta_home_pp": -0.12516491341208982,
         "version": "attribution-v1",
         "watch": "Zwróć uwagę, czy atak HOU zdoła ograniczyć długie trzecie próby. Przed kolejką HOU notowało 46,7% udanych zagrań na pierwszej i drugiej próbie, a obrona GB pozwalała rywalom na 49,7% w tych samych sytuacjach."
       },
       "intel_qb_effects": {
         "home": {
-          "00-0028118": -0.21379712478432927,
-          "00-0036264": 0.0
+          "00-0028118": -0.21379629704635128,
+          "00-0036264": -3.084110357255886e-17
         },
         "away": {
-          "00-0036898": -0.2767191014914514,
-          "00-0039163": -1.54207557337519e-17
+          "00-0036898": -0.27671544173817425,
+          "00-0039163": -1.542055178627943e-17
         }
       },
       "intel_history": [
