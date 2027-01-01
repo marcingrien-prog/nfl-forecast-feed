@@ -841,6 +841,20 @@
             "away": "Jayden Daniels",
             "home": "Trevor Lawrence"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2027-01-01T22:54:51.087802+00:00",
+          "kickoff_utc": "2027-01-02T21:30:00+00:00",
+          "prob_home": 0.7827225648959688,
+          "home_points": 27.318521592995587,
+          "away_points": 17.475531259651866,
+          "changes": [],
+          "scenario_home": 0.7827225648959688,
+          "qb": {
+            "away": "Jayden Daniels",
+            "home": "Trevor Lawrence"
+          }
         }
       ]
     },
