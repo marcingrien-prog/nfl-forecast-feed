@@ -748,24 +748,38 @@
       "model": "scenario_home",
       "status": "hit",
       "brier": 0.056788674491246485
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "stage": "opening",
+      "model": "prob_home",
+      "status": "hit",
+      "brier": 0.07031077481592293
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "stage": "opening",
+      "model": "scenario_home",
+      "status": "hit",
+      "brier": 0.0706040366085564
     }
   ],
   "summary": [
     {
       "stage": "opening",
       "model": "prob_home",
-      "n": 32,
-      "hits": 19,
-      "decided": 31,
-      "brier": 0.21693078779169836
+      "n": 33,
+      "hits": 20,
+      "decided": 32,
+      "brier": 0.21248775709546272
     },
     {
       "stage": "opening",
       "model": "scenario_home",
-      "n": 16,
-      "hits": 11,
-      "decided": 16,
-      "brier": 0.21462274681908464
+      "n": 17,
+      "hits": 12,
+      "decided": 17,
+      "brier": 0.2061510579831712
     },
     {
       "stage": "day",

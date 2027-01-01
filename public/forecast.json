@@ -2,178 +2,9 @@
   "schema_version": 2,
   "season": 2026,
   "week": 17,
-  "source_sha256": "6dd96b76fb3d7116450fc5971609576e78521aecdf966db26af7228857304a14",
-  "source_retrieved_utc": "2026-12-31T13:18:20.810852+00:00",
+  "source_sha256": "4919ef5a8c53f67f12180d14e8f22a337657262123c76f2b3e0b0b15c409d247",
+  "source_retrieved_utc": "2027-01-01T13:49:42.477086+00:00",
   "games": [
-    {
-      "game_id": "2026_17_BAL_CIN",
-      "season": 2026,
-      "week": 17,
-      "gameday": "2026-12-31",
-      "home_team": "CIN",
-      "away_team": "BAL",
-      "prob_home": 0.7348385496376357,
-      "home_points": 27.982816165311686,
-      "away_points": 19.569975194500305,
-      "home_points_80_low": 15.374028169925003,
-      "home_points_80_high": 40.59160416069837,
-      "away_points_80_low": 7.262249661302251,
-      "away_points_80_high": 31.87770072769836,
-      "kickoff_utc": "2027-01-01T01:15:00+00:00",
-      "prob_home_elo": 0.7307492971301068,
-      "prob_home_situational": 0.7424042206881832,
-      "blend_weight_situational": 0.3508605172013457,
-      "preweek_context": {
-        "cutoff": "before_2026_week_17",
-        "home": {
-          "offense": {
-            "all": {
-              "plays": 905,
-              "pass_plays": 569,
-              "successful_plays": 484
-            },
-            "early_down": {
-              "plays": 717,
-              "pass_plays": 424,
-              "successful_plays": 394
-            },
-            "third_short": {
-              "plays": 62,
-              "pass_plays": 33,
-              "successful_plays": 40
-            },
-            "third_long": {
-              "plays": 57,
-              "pass_plays": 49,
-              "successful_plays": 16
-            },
-            "red_zone": {
-              "plays": 155,
-              "pass_plays": 89,
-              "successful_plays": 89
-            }
-          },
-          "defense": {
-            "all": {
-              "plays_faced": 915,
-              "pass_plays_faced": 531,
-              "successful_plays_allowed": 444
-            },
-            "early_down": {
-              "plays_faced": 712,
-              "pass_plays_faced": 381,
-              "successful_plays_allowed": 352
-            },
-            "third_short": {
-              "plays_faced": 51,
-              "pass_plays_faced": 20,
-              "successful_plays_allowed": 37
-            },
-            "third_long": {
-              "plays_faced": 78,
-              "pass_plays_faced": 67,
-              "successful_plays_allowed": 23
-            },
-            "red_zone": {
-              "plays_faced": 152,
-              "pass_plays_faced": 75,
-              "successful_plays_allowed": 55
-            }
-          }
-        },
-        "away": {
-          "offense": {
-            "all": {
-              "plays": 901,
-              "pass_plays": 494,
-              "successful_plays": 430
-            },
-            "early_down": {
-              "plays": 707,
-              "pass_plays": 346,
-              "successful_plays": 360
-            },
-            "third_short": {
-              "plays": 46,
-              "pass_plays": 21,
-              "successful_plays": 21
-            },
-            "third_long": {
-              "plays": 78,
-              "pass_plays": 73,
-              "successful_plays": 17
-            },
-            "red_zone": {
-              "plays": 125,
-              "pass_plays": 53,
-              "successful_plays": 61
-            }
-          },
-          "defense": {
-            "all": {
-              "plays_faced": 960,
-              "pass_plays_faced": 546,
-              "successful_plays_allowed": 444
-            },
-            "early_down": {
-              "plays_faced": 723,
-              "pass_plays_faced": 370,
-              "successful_plays_allowed": 353
-            },
-            "third_short": {
-              "plays_faced": 49,
-              "pass_plays_faced": 25,
-              "successful_plays_allowed": 24
-            },
-            "third_long": {
-              "plays_faced": 87,
-              "pass_plays_faced": 76,
-              "successful_plays_allowed": 22
-            },
-            "red_zone": {
-              "plays_faced": 153,
-              "pass_plays_faced": 64,
-              "successful_plays_allowed": 73
-            }
-          }
-        }
-      },
-      "analysis": {
-        "model_reason": "Elo wskazuje CIN, bo różnica siły drużyn po uwzględnieniu przewagi własnego boiska wynosi około 173 pkt Elo. To daje CIN 73,1% w samym Elo. W porównaniu z przeciętnymi profilami przy tym samym Elo dane o zagrywkach podnoszą szansę CIN o 1,1 pkt proc. Największy wkład w tym kierunku ma grupa cech „liczba zagrywek”.",
-        "profile_delta_home_pp": 1.062918634293957,
-        "version": "attribution-v1",
-        "watch": "Zwróć uwagę, czy atak BAL zdoła ograniczyć długie trzecie próby. Przed kolejką BAL notowało 50,9% udanych zagrań na pierwszej i drugiej próbie, a obrona CIN pozwalała rywalom na 49,4% w tych samych sytuacjach."
-      },
-      "intel_qb_effects": {
-        "home": {
-          "00-0026158": -0.39609095807690137,
-          "00-0036442": 0.0
-        },
-        "away": {
-          "00-0033119": 0.002833121680880487,
-          "00-0034796": 0.16465250051282332,
-          "00-0035993": -0.014165608404402388,
-          "00-0037327": -0.20806577643832688,
-          "00-0040981": -0.17557656170574096
-        }
-      },
-      "intel_history": [
-        {
-          "stage": "opening",
-          "recorded_utc": "2026-12-29T07:02:52.642291+00:00",
-          "kickoff_utc": "2027-01-01T01:15:00+00:00",
-          "prob_home": 0.7348382101132915,
-          "home_points": 27.98281616531165,
-          "away_points": 19.569975194500298,
-          "changes": [],
-          "scenario_home": 0.7342857990084903,
-          "qb": {
-            "away": "Jacoby Brissett",
-            "home": "Joe Burrow"
-          }
-        }
-      ]
-    },
     {
       "game_id": "2026_17_NO_ATL",
       "season": 2026,
@@ -315,15 +146,15 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0027973": -0.005232886304988572,
-          "00-0035710": -0.14757076283682766,
-          "00-0039917": 0.052678845148934915,
-          "00-0041194": -0.028644409094579715
+          "00-0027973": -0.0052328863049885405,
+          "00-0035710": -0.1475707628368277,
+          "00-0039917": 0.05267884514893492,
+          "00-0041194": -0.028644409094579697
         },
         "away": {
           "00-0037013": -0.29703179622922754,
           "00-0039376": -0.043597810173425365,
-          "00-0040743": 0.08719562034685073
+          "00-0040743": 0.08719562034685072
         }
       },
       "intel_history": [
@@ -490,7 +321,7 @@
         "away": {
           "00-0033319": 0.0562468417151273,
           "00-0034869": 0.0,
-          "00-0035704": -0.05247106614035434,
+          "00-0035704": -0.05247106614035436,
           "00-0040673": -0.060307839117226245
         }
       },
@@ -826,7 +657,7 @@
         "away": {
           "00-0031503": -0.1264922407333404,
           "00-0039923": 0.0,
-          "00-0040691": 0.031232882837582278
+          "00-0040691": 0.03123288283758229
         }
       },
       "intel_history": [
@@ -991,7 +822,7 @@
           "00-0040234": -0.33423357376809376
         },
         "away": {
-          "00-0032268": 0.1644202469819941,
+          "00-0032268": 0.16442024698199406,
           "00-0039910": 0.0,
           "00-0041117": -0.030060543406263206
         }
@@ -1155,7 +986,7 @@
       "intel_qb_effects": {
         "home": {
           "00-0035100": 0.06183479224304752,
-          "00-0036355": 9.968390016400041e-05,
+          "00-0036355": 9.968390016398499e-05,
           "00-0037012": -0.135614953922738,
           "00-0040464": -0.0004984195008200021
         },
@@ -1322,9 +1153,9 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0038128": 0.21838776567453755,
-          "00-0040014": 3.084110357255886e-17,
-          "00-0040398": -0.1076126923539232
+          "00-0038128": 0.21838776567453747,
+          "00-0040014": 0.0,
+          "00-0040398": -0.1076126923539233
         },
         "away": {
           "00-0034577": -0.35818509651981384,
@@ -1658,7 +1489,7 @@
       "intel_qb_effects": {
         "home": {
           "00-0030565": 0.0,
-          "00-0041056": 0.013468443217432142
+          "00-0041056": 0.013468443217432157
         },
         "away": {
           "00-0029604": 0.0,
@@ -1826,8 +1657,8 @@
       "intel_qb_effects": {
         "home": {
           "00-0034855": 0.0,
-          "00-0035282": -0.0783185738916554,
-          "00-0041251": -0.11892109142325213
+          "00-0035282": -0.07831857389165542,
+          "00-0041251": -0.11892109142325218
         },
         "away": {
           "00-0026498": 0.0,
@@ -1998,7 +1829,7 @@
         "away": {
           "00-0033662": -0.17780993790173363,
           "00-0034771": 0.04295754604161113,
-          "00-0040203": -0.19185990172583905,
+          "00-0040203": -0.1918599017258391,
           "00-0041565": 0.06354090762030258
         }
       },
@@ -2160,13 +1991,13 @@
       },
       "intel_qb_effects": {
         "home": {
-          "00-0026300": 0.021991559074640434,
-          "00-0035289": -0.00439837876059667,
-          "00-0039577": -0.013194913129561394,
-          "00-0041561": -0.19508307009014716
+          "00-0026300": 0.02199155907464044,
+          "00-0035289": -0.004398378760596655,
+          "00-0039577": -0.01319491312956141,
+          "00-0041561": -0.1950830700901472
         },
         "away": {
-          "00-0038579": 0.05214608346483337,
+          "00-0038579": 0.052146083464833376,
           "00-0041562": 0.0
         }
       },
@@ -2500,8 +2331,8 @@
         },
         "away": {
           "00-0036389": 0.13602645951362063,
-          "00-0038400": -0.06180546422076332,
-          "00-0039398": 0.0
+          "00-0038400": -0.061805464220763315,
+          "00-0039398": 7.710275893139715e-18
         }
       },
       "intel_history": [
@@ -2667,7 +2498,7 @@
         },
         "away": {
           "00-0036898": -0.27671544173817425,
-          "00-0039163": -1.542055178627943e-17
+          "00-0039163": 0.0
         }
       },
       "intel_history": [
