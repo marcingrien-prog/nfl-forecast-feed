@@ -1,0 +1,101 @@
+name: Favorite risk validation (research only)
+on:
+  pull_request:
+    paths:
+      - 'nfl_forecast/favorite_audit.py'
+      - 'tests/test_favorite_audit.py'
+      - 'nfl_forecast/favorite_form.py'
+      - 'nfl_forecast/personnel_inputs.py'
+      - 'nfl_forecast/personnel_charts.py'
+      - 'nfl_forecast/personnel_study.py'
+      - 'nfl_forecast/qb_context.py'
+      - 'tests/test_favorite_qb_context.py'
+      - 'tests/test_favorite_personnel.py'
+      - 'nfl_forecast/matchup_study.py'
+      - 'tests/test_favorite_matchup.py'
+      - 'tests/test_favorite_form.py'
+      - '.github/workflows/favorite-risk-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: favorite-risk-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing cloud dependencies
+        run: python -m pip install --retries 5 -r requirements-cloud.txt
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p 'test_favorite*.py' -v
+      - name: Check weekly NGS passing and PFR offensive line inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for tag in nextgen_stats snap_counts; do
+            gh api "repos/nflverse/nflverse-data/releases/tags/$tag" > "$RUNNER_TEMP/$tag.json"
+          done
+          env -u GH_TOKEN python -m nfl_forecast.personnel_inputs "$RUNNER_TEMP"
+      - name: Rebuild historical predictions in runner only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          export NFL_PBP_METADATA="$RUNNER_TEMP/pbp-release.json"
+          gh api repos/nflverse/nflverse-data/releases/tags/pbp > "$NFL_PBP_METADATA"
+          env -u GH_TOKEN python -m nfl_forecast.cloud_update
+      - name: Reconstruct expanding-season risk scorecards
+        run: |
+          python -m nfl_forecast.performance
+          python -m nfl_forecast.favorite_audit
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('public/experiments/favorite-risk-v1/report.json').read_text())
+          print('CURRENT_AUDIT_RESULT',json.dumps({'scorecard':x['settled_scorecard'],'misses':[(g['game_id'],g['favorite'],g['actual_home_score'],g['actual_away_score']) for g in x['misses']]}))
+          PY
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('public/experiments/favorite-risk-v1/report.json').read_text())
+          assert x['historical']['status']=='reconstructed'
+          assert set(range(2019,2026)) <= set(x['historical']['years'])
+          print(json.dumps(x['historical']['holdout_2019_2025'],indent=2))
+          PY
+      - name: Evaluate recent form and probability calibration
+        run: python -m nfl_forecast.favorite_form
+      - name: Evaluate independent play-by-play matchup models
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+        run: python -m nfl_forecast.matchup_study
+      - name: Rebuild season 2026 for a second chronological comparison
+        run: |
+          python -m nfl_forecast.features --from-season 1999 --through-season 2026
+          python -m nfl_forecast.elo_tuned --through-season 2026
+          python -m nfl_forecast.tuned_model_backtest --through-season 2026
+      - name: Evaluate personnel and challenge Week 15 generalization
+        env:
+          OMP_NUM_THREADS: '2'
+          OPENBLAS_NUM_THREADS: '2'
+        run: python -m nfl_forecast.personnel_study
+      - name: Separate QB changes, prior replacement performance and seeding
+        run: python -m nfl_forecast.qb_context
+      - uses: actions/upload-artifact@v4
+        with:
+          name: favorite-risk-research-report
+          path: |
+            public/experiments/favorite-risk-v1/report.json
+            public/experiments/favorite-risk-v1/form-challenger.json
+            public/experiments/favorite-risk-v1/matchup-study.json
+            public/experiments/favorite-risk-v1/personnel-study.json
+            public/experiments/favorite-risk-v1/qb-context.json

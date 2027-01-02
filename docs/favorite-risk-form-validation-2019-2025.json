@@ -1,0 +1,729 @@
+{
+  "source": "GitHub Actions 50777469473 / job 156695166495 (success)",
+  "status": "research_only",
+  "current_frozen_audit": {
+    "scorecard": [
+      {
+        "threshold": 0.5,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 15,
+        "hits": 8,
+        "losses": 6,
+        "ties": 1,
+        "coverage": 1,
+        "accuracy_excluding_ties": 0.5714285714285714,
+        "win_rate_including_ties": 0.5333333333333333,
+        "wilson_95_lower_including_ties": 0.30116980025498397,
+        "mean_confidence": 0.6674382674374469,
+        "brier": 0.2036560864665504
+      },
+      {
+        "threshold": 0.5,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 13,
+        "hits": 7,
+        "losses": 5,
+        "ties": 1,
+        "coverage": 0.8666666666666667,
+        "accuracy_excluding_ties": 0.5833333333333334,
+        "win_rate_including_ties": 0.5384615384615384,
+        "wilson_95_lower_including_ties": 0.29143795714506004,
+        "mean_confidence": 0.6918125999358978,
+        "brier": 0.19733713039030626
+      },
+      {
+        "threshold": 0.55,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 12,
+        "hits": 7,
+        "losses": 4,
+        "ties": 1,
+        "coverage": 0.8,
+        "accuracy_excluding_ties": 0.6363636363636364,
+        "win_rate_including_ties": 0.5833333333333334,
+        "wilson_95_lower_including_ties": 0.3195113125495498,
+        "mean_confidence": 0.7040624517258819,
+        "brier": 0.18904666567512382
+      },
+      {
+        "threshold": 0.55,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 12,
+        "hits": 7,
+        "losses": 4,
+        "ties": 1,
+        "coverage": 0.8,
+        "accuracy_excluding_ties": 0.6363636363636364,
+        "win_rate_including_ties": 0.5833333333333334,
+        "wilson_95_lower_including_ties": 0.3195113125495498,
+        "mean_confidence": 0.7040624517258819,
+        "brier": 0.18904666567512382
+      },
+      {
+        "threshold": 0.6,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 9,
+        "hits": 6,
+        "losses": 2,
+        "ties": 1,
+        "coverage": 0.6,
+        "accuracy_excluding_ties": 0.75,
+        "win_rate_including_ties": 0.6666666666666666,
+        "wilson_95_lower_including_ties": 0.35420213558039626,
+        "mean_confidence": 0.7416911265147202,
+        "brier": 0.15693930578961704
+      },
+      {
+        "threshold": 0.6,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 9,
+        "hits": 6,
+        "losses": 2,
+        "ties": 1,
+        "coverage": 0.6,
+        "accuracy_excluding_ties": 0.75,
+        "win_rate_including_ties": 0.6666666666666666,
+        "wilson_95_lower_including_ties": 0.35420213558039626,
+        "mean_confidence": 0.7416911265147202,
+        "brier": 0.15693930578961704
+      },
+      {
+        "threshold": 0.65,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 8,
+        "hits": 5,
+        "losses": 2,
+        "ties": 1,
+        "coverage": 0.5333333333333333,
+        "accuracy_excluding_ties": 0.7142857142857143,
+        "win_rate_including_ties": 0.625,
+        "wilson_95_lower_including_ties": 0.3057423946026273,
+        "mean_confidence": 0.7583973963290987,
+        "brier": 0.15735273366749183
+      },
+      {
+        "threshold": 0.65,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 8,
+        "hits": 5,
+        "losses": 2,
+        "ties": 1,
+        "coverage": 0.5333333333333333,
+        "accuracy_excluding_ties": 0.7142857142857143,
+        "win_rate_including_ties": 0.625,
+        "wilson_95_lower_including_ties": 0.3057423946026273,
+        "mean_confidence": 0.7583973963290987,
+        "brier": 0.15735273366749183
+      },
+      {
+        "threshold": 0.7,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 7,
+        "hits": 5,
+        "losses": 1,
+        "ties": 1,
+        "coverage": 0.4666666666666667,
+        "accuracy_excluding_ties": 0.8333333333333334,
+        "win_rate_including_ties": 0.7142857142857143,
+        "wilson_95_lower_including_ties": 0.35893445183261935,
+        "mean_confidence": 0.769024083176293,
+        "brier": 0.11299305489976354
+      },
+      {
+        "threshold": 0.7,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 7,
+        "hits": 5,
+        "losses": 1,
+        "ties": 1,
+        "coverage": 0.4666666666666667,
+        "accuracy_excluding_ties": 0.8333333333333334,
+        "win_rate_including_ties": 0.7142857142857143,
+        "wilson_95_lower_including_ties": 0.35893445183261935,
+        "mean_confidence": 0.769024083176293,
+        "brier": 0.11299305489976354
+      },
+      {
+        "threshold": 0.75,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 3,
+        "hits": 3,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0.2,
+        "accuracy_excluding_ties": 1,
+        "win_rate_including_ties": 1,
+        "wilson_95_lower_including_ties": 0.4385029682449545,
+        "mean_confidence": 0.8241409846823121,
+        "brier": 0.031623182273832595
+      },
+      {
+        "threshold": 0.75,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 3,
+        "hits": 3,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0.2,
+        "accuracy_excluding_ties": 1,
+        "win_rate_including_ties": 1,
+        "wilson_95_lower_including_ties": 0.4385029682449545,
+        "mean_confidence": 0.8241409846823121,
+        "brier": 0.031623182273832595
+      },
+      {
+        "threshold": 0.8,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 2,
+        "hits": 2,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0.13333333333333333,
+        "accuracy_excluding_ties": 1,
+        "win_rate_including_ties": 1,
+        "wilson_95_lower_including_ties": 0.3423802275066531,
+        "mean_confidence": 0.8425282806478899,
+        "brier": 0.024828247944921167
+      },
+      {
+        "threshold": 0.8,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 2,
+        "hits": 2,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0.13333333333333333,
+        "accuracy_excluding_ties": 1,
+        "win_rate_including_ties": 1,
+        "wilson_95_lower_including_ties": 0.3423802275066531,
+        "mean_confidence": 0.8425282806478899,
+        "brier": 0.024828247944921167
+      },
+      {
+        "threshold": 0.85,
+        "mode": "threshold",
+        "finished": 15,
+        "selected": 0,
+        "hits": 0,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0,
+        "accuracy_excluding_ties": null,
+        "win_rate_including_ties": null,
+        "wilson_95_lower_including_ties": null,
+        "mean_confidence": null,
+        "brier": null
+      },
+      {
+        "threshold": 0.85,
+        "mode": "consensus",
+        "finished": 15,
+        "selected": 0,
+        "hits": 0,
+        "losses": 0,
+        "ties": 0,
+        "coverage": 0,
+        "accuracy_excluding_ties": null,
+        "win_rate_including_ties": null,
+        "wilson_95_lower_including_ties": null,
+        "mean_confidence": null,
+        "brier": null
+      }
+    ],
+    "misses": [
+      [
+        "2026_15_NYJ_ARI",
+        "ARI",
+        14,
+        35
+      ],
+      [
+        "2026_15_NO_TB",
+        "TB",
+        20,
+        32
+      ],
+      [
+        "2026_15_IND_TEN",
+        "IND",
+        20,
+        14
+      ],
+      [
+        "2026_15_DET_MIN",
+        "MIN",
+        24,
+        27
+      ],
+      [
+        "2026_15_CIN_CAR",
+        "CIN",
+        45,
+        20
+      ],
+      [
+        "2026_15_ATL_WAS",
+        "WAS",
+        21,
+        22
+      ]
+    ]
+  },
+  "form_experiment": {
+    "history_rows": 5455,
+    "holdout": {
+      "all": {
+        "prob_home": {
+          "games": 1871,
+          "hits": 1183,
+          "losses": 682,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6343163538873995,
+          "win_rate": 0.6322822020309995,
+          "brier": 0.22236455544243927,
+          "log_loss": 0.6374257830155978,
+          "wilson_lower": 0.6101832547756038
+        },
+        "calibrated": {
+          "games": 1871,
+          "hits": 1186,
+          "losses": 679,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6359249329758713,
+          "win_rate": 0.6338856226616782,
+          "brier": 0.22235517695205892,
+          "log_loss": 0.6375372190976607,
+          "wilson_lower": 0.6118033887306021
+        },
+        "form": {
+          "games": 1871,
+          "hits": 1182,
+          "losses": 683,
+          "ties": 6,
+          "no_pick": 0,
+          "accuracy": 0.6337801608579089,
+          "win_rate": 0.6317477284874399,
+          "brier": 0.2224504558467602,
+          "log_loss": 0.6375198608515129,
+          "wilson_lower": 0.609643267697536
+        }
+      },
+      "same_baseline_subset": {
+        "0.65": {
+          "prob_home": {
+            "games": 761,
+            "hits": 565,
+            "losses": 195,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.743421052631579,
+            "win_rate": 0.7424441524310118,
+            "brier": 0.19038477099516624,
+            "log_loss": 0.5695153605392655,
+            "wilson_lower": 0.7102119496413611
+          },
+          "calibrated": {
+            "games": 761,
+            "hits": 565,
+            "losses": 195,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.743421052631579,
+            "win_rate": 0.7424441524310118,
+            "brier": 0.19062319446816148,
+            "log_loss": 0.57029345595253,
+            "wilson_lower": 0.7102119496413611
+          },
+          "form": {
+            "games": 761,
+            "hits": 565,
+            "losses": 195,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.743421052631579,
+            "win_rate": 0.7424441524310118,
+            "brier": 0.19078582565739244,
+            "log_loss": 0.5701379295553842,
+            "wilson_lower": 0.7102119496413611
+          }
+        },
+        "0.7": {
+          "prob_home": {
+            "games": 512,
+            "hits": 383,
+            "losses": 128,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7495107632093934,
+            "win_rate": 0.748046875,
+            "brier": 0.1860307775730835,
+            "log_loss": 0.5602287824068286,
+            "wilson_lower": 0.7086901555300429
+          },
+          "calibrated": {
+            "games": 512,
+            "hits": 383,
+            "losses": 128,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7495107632093934,
+            "win_rate": 0.748046875,
+            "brier": 0.18636570853431464,
+            "log_loss": 0.5613451397183645,
+            "wilson_lower": 0.7086901555300429
+          },
+          "form": {
+            "games": 512,
+            "hits": 383,
+            "losses": 128,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7495107632093934,
+            "win_rate": 0.748046875,
+            "brier": 0.18585206647250052,
+            "log_loss": 0.5594497303148652,
+            "wilson_lower": 0.7086901555300429
+          }
+        },
+        "0.75": {
+          "prob_home": {
+            "games": 303,
+            "hits": 235,
+            "losses": 67,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7781456953642384,
+            "win_rate": 0.7755775577557755,
+            "brier": 0.17222651671662148,
+            "log_loss": 0.531254239240364,
+            "wilson_lower": 0.7253195408499755
+          },
+          "calibrated": {
+            "games": 303,
+            "hits": 235,
+            "losses": 67,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7781456953642384,
+            "win_rate": 0.7755775577557755,
+            "brier": 0.17251927656480232,
+            "log_loss": 0.5324311854150936,
+            "wilson_lower": 0.7253195408499755
+          },
+          "form": {
+            "games": 303,
+            "hits": 235,
+            "losses": 67,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7781456953642384,
+            "win_rate": 0.7755775577557755,
+            "brier": 0.17141166751295295,
+            "log_loss": 0.5285579775464663,
+            "wilson_lower": 0.7253195408499755
+          }
+        },
+        "0.8": {
+          "prob_home": {
+            "games": 149,
+            "hits": 117,
+            "losses": 31,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7905405405405406,
+            "win_rate": 0.785234899328859,
+            "brier": 0.16685643840524303,
+            "log_loss": 0.5233029314843524,
+            "wilson_lower": 0.7125681731170069
+          },
+          "calibrated": {
+            "games": 149,
+            "hits": 117,
+            "losses": 31,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7905405405405406,
+            "win_rate": 0.785234899328859,
+            "brier": 0.1672513589204293,
+            "log_loss": 0.5251480076840176,
+            "wilson_lower": 0.7125681731170069
+          },
+          "form": {
+            "games": 149,
+            "hits": 117,
+            "losses": 31,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7905405405405406,
+            "win_rate": 0.785234899328859,
+            "brier": 0.16571184627715124,
+            "log_loss": 0.5194002944631375,
+            "wilson_lower": 0.7125681731170069
+          }
+        },
+        "0.85": {
+          "prob_home": {
+            "games": 57,
+            "hits": 47,
+            "losses": 10,
+            "ties": 0,
+            "no_pick": 0,
+            "accuracy": 0.8245614035087719,
+            "win_rate": 0.8245614035087719,
+            "brier": 0.14835431389430545,
+            "log_loss": 0.48040708573780283,
+            "wilson_lower": 0.7063264717030607
+          },
+          "calibrated": {
+            "games": 57,
+            "hits": 47,
+            "losses": 10,
+            "ties": 0,
+            "no_pick": 0,
+            "accuracy": 0.8245614035087719,
+            "win_rate": 0.8245614035087719,
+            "brier": 0.1489957114923264,
+            "log_loss": 0.4837305964570438,
+            "wilson_lower": 0.7063264717030607
+          },
+          "form": {
+            "games": 57,
+            "hits": 47,
+            "losses": 10,
+            "ties": 0,
+            "no_pick": 0,
+            "accuracy": 0.8245614035087719,
+            "win_rate": 0.8245614035087719,
+            "brier": 0.1480950413307642,
+            "log_loss": 0.47929227108544437,
+            "wilson_lower": 0.7063264717030607
+          }
+        }
+      },
+      "own_threshold": {
+        "0.65": {
+          "prob_home": {
+            "games": 761,
+            "hits": 565,
+            "losses": 195,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.743421052631579,
+            "win_rate": 0.7424441524310118,
+            "brier": 0.19038477099516624,
+            "log_loss": 0.5695153605392655,
+            "wilson_lower": 0.7102119496413611,
+            "coverage": 0.4067343666488509
+          },
+          "calibrated": {
+            "games": 764,
+            "hits": 565,
+            "losses": 198,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7404980340760158,
+            "win_rate": 0.7395287958115183,
+            "brier": 0.191544038642643,
+            "log_loss": 0.5721992427247425,
+            "wilson_lower": 0.707263897562966,
+            "coverage": 0.4083377872795297
+          },
+          "form": {
+            "games": 778,
+            "hits": 571,
+            "losses": 206,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7348777348777349,
+            "win_rate": 0.7339331619537275,
+            "brier": 0.19353075247474927,
+            "log_loss": 0.5758463013443889,
+            "wilson_lower": 0.7017873735653984,
+            "coverage": 0.415820416889364
+          }
+        },
+        "0.7": {
+          "prob_home": {
+            "games": 512,
+            "hits": 383,
+            "losses": 128,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7495107632093934,
+            "win_rate": 0.748046875,
+            "brier": 0.1860307775730835,
+            "log_loss": 0.5602287824068286,
+            "wilson_lower": 0.7086901555300429,
+            "coverage": 0.273650454302512
+          },
+          "calibrated": {
+            "games": 514,
+            "hits": 384,
+            "losses": 129,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7485380116959064,
+            "win_rate": 0.7470817120622568,
+            "brier": 0.1867547030091309,
+            "log_loss": 0.5621632098405879,
+            "wilson_lower": 0.7077650004619069,
+            "coverage": 0.2747194013896312
+          },
+          "form": {
+            "games": 507,
+            "hits": 382,
+            "losses": 124,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7549407114624506,
+            "win_rate": 0.7534516765285996,
+            "brier": 0.18356912527295244,
+            "log_loss": 0.5545872062191879,
+            "wilson_lower": 0.7141219706522477,
+            "coverage": 0.27097808658471406
+          }
+        },
+        "0.75": {
+          "prob_home": {
+            "games": 303,
+            "hits": 235,
+            "losses": 67,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7781456953642384,
+            "win_rate": 0.7755775577557755,
+            "brier": 0.17222651671662148,
+            "log_loss": 0.531254239240364,
+            "wilson_lower": 0.7253195408499755,
+            "coverage": 0.1619454836985569
+          },
+          "calibrated": {
+            "games": 304,
+            "hits": 235,
+            "losses": 68,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7755775577557755,
+            "win_rate": 0.7730263157894737,
+            "brier": 0.17385806043412363,
+            "log_loss": 0.5353891975478463,
+            "wilson_lower": 0.7227036671239271,
+            "coverage": 0.1624799572421165
+          },
+          "form": {
+            "games": 311,
+            "hits": 240,
+            "losses": 70,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7741935483870968,
+            "win_rate": 0.7717041800643086,
+            "brier": 0.17370837587873003,
+            "log_loss": 0.5337095204062937,
+            "wilson_lower": 0.7219071454214123,
+            "coverage": 0.16622127204703366
+          }
+        },
+        "0.8": {
+          "prob_home": {
+            "games": 149,
+            "hits": 117,
+            "losses": 31,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7905405405405406,
+            "win_rate": 0.785234899328859,
+            "brier": 0.16685643840524303,
+            "log_loss": 0.5233029314843524,
+            "wilson_lower": 0.7125681731170069,
+            "coverage": 0.07963655799037947
+          },
+          "calibrated": {
+            "games": 151,
+            "hits": 119,
+            "losses": 31,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.7933333333333333,
+            "win_rate": 0.7880794701986755,
+            "brier": 0.16554868642413495,
+            "log_loss": 0.521093977925567,
+            "wilson_lower": 0.7161680745479758,
+            "coverage": 0.08070550507749866
+          },
+          "form": {
+            "games": 159,
+            "hits": 128,
+            "losses": 30,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.810126582278481,
+            "win_rate": 0.8050314465408805,
+            "brier": 0.15397409688576003,
+            "log_loss": 0.49183686392056475,
+            "wilson_lower": 0.7365625888926903,
+            "coverage": 0.08498129342597542
+          }
+        },
+        "0.85": {
+          "prob_home": {
+            "games": 57,
+            "hits": 47,
+            "losses": 10,
+            "ties": 0,
+            "no_pick": 0,
+            "accuracy": 0.8245614035087719,
+            "win_rate": 0.8245614035087719,
+            "brier": 0.14835431389430545,
+            "log_loss": 0.48040708573780283,
+            "wilson_lower": 0.7063264717030607,
+            "coverage": 0.030464991982896848
+          },
+          "calibrated": {
+            "games": 58,
+            "hits": 47,
+            "losses": 11,
+            "ties": 0,
+            "no_pick": 0,
+            "accuracy": 0.8103448275862069,
+            "win_rate": 0.8103448275862069,
+            "brier": 0.15884894073152028,
+            "log_loss": 0.5079621708289129,
+            "wilson_lower": 0.6914762612950076,
+            "coverage": 0.03099946552645644
+          },
+          "form": {
+            "games": 63,
+            "hits": 52,
+            "losses": 10,
+            "ties": 1,
+            "no_pick": 0,
+            "accuracy": 0.8387096774193549,
+            "win_rate": 0.8253968253968254,
+            "brier": 0.13771130523883152,
+            "log_loss": 0.4628319973853112,
+            "wilson_lower": 0.7137857247924103,
+            "coverage": 0.03367183324425441
+          }
+        }
+      }
+    }
+  },
+  "decision": "Do not promote. Overall Brier and directional accuracy did not improve, calibration-only had mixed metrics. Form model's >=80% acceptance group had 128 wins, 30 losses, 1 tie out of 159, baseline 117 wins, 31 losses, 1 tie out of 149. Groups differ, and on the same baseline >=80% subset both had identical 117 wins/31 losses/1 tie; form slightly improved Brier. Freeze and prospectively validate before choosing a rule."
+}
