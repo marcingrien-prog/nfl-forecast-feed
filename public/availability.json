@@ -1,6 +1,6 @@
 {
   "2026_17_BUF_MIA": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_BUF_MIA",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -23,7 +23,7 @@
     }
   },
   "2026_17_DEN_NE": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_DEN_NE",
     "kickoff_utc": "2027-01-04T01:20:00+00:00",
     "teams": {
@@ -36,17 +36,15 @@
       "NE": {
         "coverage": true,
         "defense": [],
-        "depth": [
-          "Tommy DeVito",
-          "Drake Maye"
-        ],
         "line": [],
-        "qb": []
+        "qb": [
+          "Drake Maye (QB z listy) poza grą"
+        ]
       }
     }
   },
   "2026_17_DET_CHI": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_DET_CHI",
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "teams": {
@@ -58,14 +56,17 @@
       },
       "DET": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Kerby Joseph",
+          "Brian Branch"
+        ],
         "line": [],
         "qb": []
       }
     }
   },
   "2026_17_HOU_GB": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_HOU_GB",
     "kickoff_utc": "2027-01-05T01:15:00+00:00",
     "teams": {
@@ -84,13 +85,15 @@
     }
   },
   "2026_17_IND_CLE": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_IND_CLE",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
       "CLE": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Tyson Campbell"
+        ],
         "line": [],
         "qb": []
       },
@@ -103,7 +106,7 @@
     }
   },
   "2026_17_KC_LAC": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_KC_LAC",
     "kickoff_utc": "2027-01-03T01:00:00+00:00",
     "teams": {
@@ -122,7 +125,7 @@
     }
   },
   "2026_17_LA_TB": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_LA_TB",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -134,33 +137,41 @@
       },
       "TB": {
         "coverage": true,
-        "defense": [],
-        "line": [],
+        "defense": [
+          "Jacob Parrish"
+        ],
+        "line": [
+          "Graham Barton"
+        ],
         "qb": []
       }
     }
   },
   "2026_17_LV_ARI": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_LV_ARI",
     "kickoff_utc": "2027-01-03T21:05:00+00:00",
     "teams": {
       "ARI": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Denzel Burke"
+        ],
         "line": [],
         "qb": []
       },
       "LV": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Taron Johnson"
+        ],
         "line": [],
         "qb": []
       }
     }
   },
   "2026_17_MIN_NYJ": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_MIN_NYJ",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -183,7 +194,7 @@
     }
   },
   "2026_17_NO_ATL": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_NO_ATL",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -202,7 +213,7 @@
     }
   },
   "2026_17_NYG_DAL": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_NYG_DAL",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -215,20 +226,30 @@
       "NYG": {
         "coverage": true,
         "defense": [],
+        "depth": [
+          "J.J. McCarthy",
+          "Jameis Winston"
+        ],
         "line": [],
-        "qb": []
+        "qb": [
+          "J.J. McCarthy (poprzedni QB) poza grą"
+        ]
       }
     }
   },
   "2026_17_PHI_SF": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_PHI_SF",
     "kickoff_utc": "2027-01-03T21:25:00+00:00",
     "teams": {
       "PHI": {
         "coverage": true,
-        "defense": [],
-        "line": [],
+        "defense": [
+          "Quinyon Mitchell"
+        ],
+        "line": [
+          "Jordan Mailata"
+        ],
         "qb": []
       },
       "SF": {
@@ -240,7 +261,7 @@
     }
   },
   "2026_17_PIT_TEN": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_PIT_TEN",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
@@ -256,33 +277,39 @@
       },
       "TEN": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Cordale Flott"
+        ],
         "line": [],
         "qb": []
       }
     }
   },
   "2026_17_SEA_CAR": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_SEA_CAR",
     "kickoff_utc": "2027-01-03T18:00:00+00:00",
     "teams": {
       "CAR": {
         "coverage": true,
         "defense": [],
-        "line": [],
+        "line": [
+          "Damien Lewis"
+        ],
         "qb": []
       },
       "SEA": {
         "coverage": true,
-        "defense": [],
+        "defense": [
+          "Josh Jobe"
+        ],
         "line": [],
         "qb": []
       }
     }
   },
   "2026_17_WAS_JAX": {
-    "checked": "2027-01-02T02:41:40.826530+00:00",
+    "checked": "2027-01-02T10:22:58.979090+00:00",
     "game_id": "2026_17_WAS_JAX",
     "kickoff_utc": "2027-01-02T21:30:00+00:00",
     "teams": {
