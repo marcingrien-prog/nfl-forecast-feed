@@ -5199,6 +5199,78 @@
       },
       "changes": [],
       "scenario_home": 0.24722776663620893
+    },
+    {
+      "stage": "day",
+      "recorded_utc": "2027-01-02T03:19:41.782522+00:00",
+      "kickoff_utc": "2027-01-03T01:00:00+00:00",
+      "source_sha256": "4919ef5a8c53f67f12180d14e8f22a337657262123c76f2b3e0b0b15c409d247",
+      "chart_sha256": "ad440b08af37b70230ea9e592fc872d15c77a4252c65fc45d2a9e48a13d694e5",
+      "prob_home": 0.24720694076620173,
+      "home_points": 17.72514713547546,
+      "away_points": 26.98838879643504,
+      "rosters": {
+        "away": {
+          "at": "2027-01-01T17:01:23+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0041019",
+              "name": "Kahlil Benson"
+            },
+            "LG": {
+              "id": "00-0039844",
+              "name": "Kingsley Suamataia"
+            },
+            "C": {
+              "id": "00-0036623",
+              "name": "Creed Humphrey"
+            },
+            "RG": {
+              "id": "00-0036660",
+              "name": "Trey Smith"
+            },
+            "RT": {
+              "id": "00-0036557",
+              "name": "Jaylon Moore"
+            },
+            "QB": {
+              "id": "00-0033873",
+              "name": "Patrick Mahomes"
+            }
+          }
+        },
+        "home": {
+          "at": "2027-01-01T17:01:23+00:00",
+          "slots": {
+            "LT": {
+              "id": "00-0039897",
+              "name": "Joe Alt"
+            },
+            "LG": {
+              "id": "00-0041105",
+              "name": "Logan Taylor"
+            },
+            "C": {
+              "id": "00-0041392",
+              "name": "Jake Slaughter"
+            },
+            "RG": {
+              "id": "00-0036736",
+              "name": "Kayode Awosika"
+            },
+            "RT": {
+              "id": "00-0035688",
+              "name": "Trey Pipkins III"
+            },
+            "QB": {
+              "id": "00-0036355",
+              "name": "Justin Herbert"
+            }
+          }
+        }
+      },
+      "changes": [],
+      "scenario_home": 0.24722549197577548
     }
   ],
   "2026_17_BUF_MIA": [

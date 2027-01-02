@@ -1023,6 +1023,20 @@
             "away": "Patrick Mahomes",
             "home": "Justin Herbert"
           }
+        },
+        {
+          "stage": "day",
+          "recorded_utc": "2027-01-02T03:19:41.782522+00:00",
+          "kickoff_utc": "2027-01-03T01:00:00+00:00",
+          "prob_home": 0.24720694076620173,
+          "home_points": 17.72514713547546,
+          "away_points": 26.98838879643504,
+          "changes": [],
+          "scenario_home": 0.24722549197577548,
+          "qb": {
+            "away": "Patrick Mahomes",
+            "home": "Justin Herbert"
+          }
         }
       ]
     },
